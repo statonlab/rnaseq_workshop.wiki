@@ -13,7 +13,7 @@ Get data files
 cp /lustre/medusa/proj/UT-TNEDU0031/raw_data/large_files .
 ```
 
-* Get tiny dataset files *
+*Get tiny dataset files*
 ```
 cp /lustre/medusa/proj/UT-TNEDU0031/raw_data/*tiny.fastq .
 ```
