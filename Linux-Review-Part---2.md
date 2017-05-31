@@ -474,9 +474,7 @@ permissions using the “ls” command and the “-l” command line argument
 ls -l
 ```
 
-![](Ls_long_listing.jpg "Ls_long_listing.jpg"){width="320"}
-
-The first column in the image above has file permissions. The first
+![wget](http://160.36.205.61:8095/sites/default/files/wget.jpg)The first
 character will either be a “d” if the file is a directory or a “-” if it
 is a not a directory. The rest of the file permissions are defined with
 the following characters:
