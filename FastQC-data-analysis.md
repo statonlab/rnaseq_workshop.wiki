@@ -1,14 +1,10 @@
-- make a directory ``01_fastQC``
+Inside analysis folder
 
 ```
-mkdir 01_fastQC
+mkdir 2_skewer
+cd 2_skewer
 ```
-- change to 01_fastQC work directory
-
-```
-cd 01_fastQC
-```
-- fastQC analysis
+FastQC analysis on each file
 
 ```
 /lustre/medusa/proj/UT-TNEDU0031/software/FastQC/fastqc -o . ../raw_data/lateFlower-rep1.tiny.fastq
