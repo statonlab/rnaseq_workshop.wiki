@@ -6,6 +6,8 @@ Welcome to the rnaseq_workshop wiki!
 
 [[Skewer data analysis]]
 
+[[STAR mapping]]
+
 [[Linux Review Part - 1]]
 
 [[Linux Review Part - 2]]
