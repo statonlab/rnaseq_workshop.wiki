@@ -510,16 +510,16 @@ is the **octal mode**, which uses the eight numbers from the table below
 (taken from [wikipedia](http://en.wikipedia.org/wiki/Chmod#Octal_modes))
 to specify permissions for each class.
 
-  \#   Permission                rwx
-  ---- ------------------------- -----
-  7    read, write and execute   111
-  6    read and write            110
-  5    read and execute          101
-  4    read only                 100
-  3    write and execute         011
-  2    write only                010
-  1    execute only              001
-  0    none                      000
+  | #  | Permission               | rwx  |
+  |----| -------------------------| ---- |
+  |7   | read, write and execute  | 111  |
+  |6   | read and write           | 110  |
+  |5   | read and execute         | 101  |
+  |4   | read only                | 100  |
+  |3   | write and execute        | 011  |
+  |2   | write only               | 010  |
+  |1   | execute only             | 001  |
+  |0   | none                     | 000  |
 
 If you would like to give read/write permissions on a file to yourself
 and your group (and no one else) you could use the following command.
@@ -553,24 +553,24 @@ chmod also has a **symbolic mode**. Commands are constructed from
 options from the following three tables (also taken from
 [wikipedia](http://en.wikipedia.org/wiki/Chmod#Symbolic_modes)).
 
-  Reference   Class    Description
-  ----------- -------- -----------------------------------------------------------------------------
-  ```u```         user     the owner of the file
-  ```g```         group    users who are members of the file's group
-  ```o```         others   users who are neither the owner of the file nor members of the file's group
-  ```a```         all      all three of the above, same as ```ugo```
+|Reference  | Class     | Description
+|-----------| --------  |-----------------------------------------------------------------------------
+|```u```    |     user  | the owner of the file
+|```g```    |     group | users who are members of the file's group
+|```o```    |     others| users who are neither the owner of the file nor members of the file's group
+|```a```    |     all   | all three of the above, same as ```ugo```
 
-  Operator   Description
-  ---------- ------------------------------------------------------------------------------
-  ```+```        adds the specified modes to the specified classes
-  ```-```        removes the specified modes from the specified classes
-  ```=```        the modes specified are to be made the exact modes for the specified classes
+|Operator   |Description
+|---------- |------------------------------------------------------------------------------
+| ```+```   |     adds the specified modes to the specified classes
+|  ```-```  |      removes the specified modes from the specified classes
+|  ```=```  |      the modes specified are to be made the exact modes for the specified classes
 
-  Mode   Name      Description
-  ------ --------- ------------------------------------------------
-  ```r```    read      **r**ead a file or list a directory's contents
-  ```w```    write     **w**rite to a file or directory
-  ```x```    execute   e**x**ecute a file or recurse a directory tree
+|Mode   | Name       | Description
+|------ | ---------  |--------------------------------------------------|
+|```r```|    read    |    **r**ead a file or list a directory's contents|
+|```w```|    write   |    **w**rite to a file or directory              |
+|```x```|    execute |   e**x**ecute a file or recurse a directory tree |
 
 The symbolic chmod command option is built with three components, the
 reference to the class, the operator, and the mode. If you would like to
