@@ -71,7 +71,7 @@ of a file or directory:
     directory of your working directory (“..”) or a file/directory in
     your working directory.
 
-![File Hierarchy ](http://rnaseq.agbioinfo.utk.edu/index.php/File:Path.jpg)
+![File Hierarchy](http://160.36.205.61:8095/sites/default/files/files_chart.jpg)
 
 </div>
 ### pwd - Print Working Directory
