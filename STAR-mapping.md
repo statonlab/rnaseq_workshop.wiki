@@ -7,9 +7,9 @@ Basic STAR workflow consists of 2 steps:
 
 ### Generate genome indexes:
 We need:
-Reference genome fasta: Ppersica_298_v2.0.fa
-Annotation file GFF/GTF: Ppersica_298_v2.1.gene_exons.gff3
-Reference downloaded from Phytozome peach genome v.2.0
+-reference genome fasta: Ppersica_298_v2.0.fa
+-annotation file GFF/GTF: Ppersica_298_v2.1.gene_exons.gff3
+* Reference downloaded from Phytozome peach genome v.2.0
 
 ```
 cd $working dir
