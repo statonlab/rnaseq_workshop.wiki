@@ -208,7 +208,7 @@ cp -r /lustre/projects/rnaseq_ws/linux_tutorial/rhymes/ . 
 ```
 
 To copy all the contents from the source directory at once, the
-[wildcard](#Searching_and_Wildcards "wikilink") character ```*``` selects
+[wildcard](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review-Part---2#searching-and-wildcards "wikilink") character ```*``` selects
 all files and child directories in it.
 
 ```
