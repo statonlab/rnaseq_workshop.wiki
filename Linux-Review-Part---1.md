@@ -263,7 +263,7 @@ cat file.txt
 If you accidentally run cat without giving it a command line argument
 you will notice that the cursor moves to the next line and then nothing
 happens. Because we didn't specify a file, cat instead reads from
-something called STDIN ([\#Piping and
+something called STDIN ([Piping and
 redirection](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review-Part---2#piping-and-redirection "wikilink")) which defaults to the
 keyboard. If you type something then hit <enter> you will see cat mirror
 your input to the screen. To get out of here you may press <Ctrl> + c
