@@ -397,7 +397,8 @@ gzip -r directory
 To download a file you must have the url of the file. To obtain a file
 url, you may right click on a link location and click “Copy Link
 Location”.
-![](Wget_copy_link_location.jpg "fig:Wget_copy_link_location.jpg"){width="470"}
+
+![wget](http://160.36.205.61:8095/sites/default/files/wget.jpg)
 
 ```wget ```[```http://www.hardwoodgenomics.org/sites/default/files/gSSRs/white_ash_gssrs_v4.xlsx```](http://www.hardwoodgenomics.org/sites/default/files/gSSRs/white_ash_gssrs_v4.xlsx)
 
@@ -474,8 +475,7 @@ permissions using the “ls” command and the “-l” command line argument
 ls -l
 ```
 
-![wget](http://160.36.205.61:8095/sites/default/files/wget.jpg)The first
-character will either be a “d” if the file is a directory or a “-” if it
+The first character will either be a “d” if the file is a directory or a “-” if it
 is a not a directory. The rest of the file permissions are defined with
 the following characters:
 
