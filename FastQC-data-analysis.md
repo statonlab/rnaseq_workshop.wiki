@@ -1,8 +1,8 @@
 Inside analysis folder
 
 ```
-mkdir 2_skewer
-cd 2_skewer
+mkdir 01_fastQC
+cd 01_fastQC
 ```
 FastQC analysis on each file
 
