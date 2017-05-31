@@ -73,7 +73,7 @@ of a file or directory:
 
 ![File Hierarchy](http://160.36.205.61:8095/sites/default/files/files_chart.jpg)
 
-</div>
+
 ### pwd - Print Working Directory
 
 When you first log into Newton, you will be dropped into your home
