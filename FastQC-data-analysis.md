@@ -1,14 +1,10 @@
 - make a directory ``01_fastQC``
 
-```
-mkdir 01_fastQC
-
+```mkdir 01_fastQC
 ```
 - change to 01_fastQC work directory
 
-```
-cd 01_fastQC
-
+```cd 01_fastQC
 ```
 - fastQC analysis
 
