@@ -5,3 +5,7 @@ Welcome to the rnaseq_workshop wiki!
 [[FastQC data analysis]]
 
 [[Skewer data analysis]]
+
+[[Linux Review Part - 1]]
+
+[[Linux Review Part - 2]]
