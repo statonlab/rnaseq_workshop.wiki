@@ -16,9 +16,7 @@ mkdir raw_data
 cd raw_data
 ```
 
-Get data files
-
-*Inside* of **raw_data** directory
+Get data files - *Inside* of **raw_data** directory
 ```
 cp /lustre/medusa/proj/UT-TNEDU0031/raw_data/*.tiny.fastq ./
 ls
