@@ -46,18 +46,10 @@ This workshop is a community event intended for networking and collaboration as 
 This demo will use some reads from Jiali Yu's PhD project, which centers around the understanding how trees enter, maintain and exit winter dormancy. This data is not yet in a public database but will be available on the NICS beacon system. If you are following the materials outside the course sessions, feel free email Meg for a copy (mstaton1 at utk dot edu).
 
 ## Schedule
-
-### Monday June 12th
-| Time | Material | Instructor |
-| ------------- | ------------- |
-| 9:00am | [[Introduction]] and [[Syllabus]] | Meg Staton |
-| 9:20am | NICS account set up | Bobby Whitten |
-
-
-| Name     | Character | Instructor |
+| Time     | Material | Instructor |
 | ---      | ---       | --- |
-| 9:00am | [[Introduction]] | Meg Staton |
-| 9:20am     | NICs account set up | Bobby Whitten |
+| Monday 9:00am | [[Introduction]] and [[Syllabus]] | Meg Staton |
+| Monday 9:20am     | NICs account set up | Bobby Whitten |
 
 [[Directory set up]]
 
