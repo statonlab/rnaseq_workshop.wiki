@@ -76,3 +76,6 @@ earlyFlower-rep1.tiny.fastq.out
 >& \
 lateFlower-rep1.tiny.fastq.out
 ```
+## MultiQC analysis
+
+[MultiQC documentation](https://github.com/ewels/MultiQC)
