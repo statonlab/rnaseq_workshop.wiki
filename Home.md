@@ -1,6 +1,4 @@
 # Welcome to the RNAseq short course!
-[Link to license](https://github.com/statonlab/rnaseq_workshop/blob/master/LICENSE)
-
 
 The purpose of this wikipedia page is to provide a resource for students and instructors in the RNASeq workshop. 
 
