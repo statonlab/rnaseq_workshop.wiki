@@ -55,6 +55,14 @@ This demo will use some reads from Jiali Yu's PhD project, which centers around 
 | 9:50am | NICs Introduction | Bobby Whitten |
 | 10:30am | [[Linux Review]] | Meg Staton and Abdullah Almsaeed |
 
+### Tuesday
+| Time     | Material | Instructor |
+| ---      | ---       | --- |
+| 9:00am | [[Basics of RNASeq]] | Meg Staton |
+| 9:20am | Filesystem Game | Miriam Payá Milans |
+| 9:50am | [[Software Overview]] | Meg Staton |
+| 10:10am | [[Lab 1]] - Directory set up, quality assessment, transferring files and trimming | Meg Staton and Fang Liu |
+
 [[Directory set up]]
 
 [[FastQC data analysis]]
