@@ -50,18 +50,37 @@ This demo will use some reads from Jiali Yu's PhD project, which centers around 
 ### Monday
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
-| 9:00am | [[Introduction]] and [[Syllabus]] | Meg Staton |
+| 9:00am | [Slides - Introduction] and [Syllabus] | Meg Staton |
 | 9:20am | NICs account set up | Bobby Whitten |
 | 9:50am | NICs Introduction | Bobby Whitten |
 | 10:30am | [[Linux Review]] | Meg Staton and Abdullah Almsaeed |
-
+ 
 ### Tuesday
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
-| 9:00am | [[Basics of RNASeq]] | Meg Staton |
+| 9:00am | [Slides - Basics of RNASeq] | Meg Staton |
 | 9:20am | Filesystem Game | Miriam Payá Milans |
-| 9:50am | [[Software Overview]] | Meg Staton |
+| 9:50am | [Slides - Software Overview] | Meg Staton |
 | 10:10am | [[Lab 1]] - Directory set up, quality assessment, transferring files and trimming | Meg Staton and Fang Liu |
+ 
+### Wednesday
+| Time     | Material | Instructor |
+| ---      | ---       | --- |
+| 9:00am | [Slides - Transcriptome Project Design] | Meg Staton |
+| 9:30am | [[Lab 2]] - Read Mapping, Visualization and Quantification | Meg Staton and Jiali Yu |
+| 11:00am | [[Lab 3]] - Transcriptome Assembly | Meg Staton |
+ 
+### Thursday
+| Time     | Material | Instructor |
+| ---      | ---       | --- |
+| 9:00am | [[Lab 4]] - _In silico_ Functional Annotation | Meg Staton |
+| 9:30am | [[Introduction to R]] | Ming Chen |
+ 
+### Friday
+| Time     | Material | Instructor |
+| ---      | ---       | --- |
+| 9:00am | [Slides - Differential Gene Expression] | Meg Staton |
+| 9:30am | [[Lab 5]] - Differential Gene Expression | Ming Chen |
 
 [[Directory set up]]
 
