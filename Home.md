@@ -71,6 +71,8 @@ This demo will use some reads from Jiali Yu's PhD project, which centers around 
 
 [[STAR mapping]]
 
+[[HTSeq]]
+
 [[Linux Review Part - 1]]
 
 [[Linux Review Part - 2]]
