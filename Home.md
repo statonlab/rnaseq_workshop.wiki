@@ -60,7 +60,7 @@ This demo will use some reads from Jiali Yu's PhD project, which centers around 
 | ---      | ---       | --- |
 | 9:00am | [Slides - Basics of RNASeq] | Meg Staton |
 | 9:20am | Filesystem Game | Miriam Payá Milans |
-| 9:50am | [Slides - Software Overview] | Meg Staton |
+| 9:50am | [Slides - Software Overview] | Miriam Payá Milans |
 | 10:10am | [[Lab 1]] - Directory set up, quality assessment, transferring files and trimming | Meg Staton and Fang Liu |
  
 ### Wednesday
@@ -80,7 +80,7 @@ This demo will use some reads from Jiali Yu's PhD project, which centers around 
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
 | 9:00am | [Slides - Differential Gene Expression] | Meg Staton |
-| 9:30am | [[Lab 5]] - Differential Gene Expression | Ming Chen |
+| 9:30am | [[Lab 5]] - Differential Gene Expression | Miriam Payá Milans and Meg Staton |
 
 [[Directory set up]]
 
