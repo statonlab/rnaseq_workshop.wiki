@@ -77,5 +77,27 @@ earlyFlower-rep1.tiny.fastq.out
 lateFlower-rep1.tiny.fastq.out
 ```
 ## MultiQC analysis
-
 [MultiQC documentation](https://github.com/ewels/MultiQC)
+
+*Inside* of **analysis** directory
+```
+mkdir 03_multiQC
+cd 03_multiQC
+```
+Link output file from fastqc and skewer to current directory (03_multiQC)
+```
+ln -s ../01_fastQC/* ./
+ls
+ln -s ../02_skewer/* ./
+ls
+```
+multiQC analysis based on those linked file
+
+```
+/lustre/medusa/proj/UT-TNEDU0031/software/anaconda2/bin/multiqc .
+```
+Transfer html output to local computer using **fileZilla**
+
+- Host: ``login.beacon.nics.utk.edu``
+- Username: ``$USER_NAME``
+- Passward: ``PIN+Token``
