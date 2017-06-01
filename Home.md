@@ -42,6 +42,15 @@ This course has been designed and will be taught by a group of students, staff a
 ## Code of Conduct
 This workshop is a community event intended for networking and collaboration as well as learning. We value the participation of every member of the scientific community and want all attendees to have an enjoyable and fulfilling experience. Accordingly, all attendees are expected to show respect and courtesy to other attendees throughout the workshop. To make clear what is expected, everyone taking part —instructors, helpers, organizers, and learners—is required to conform to the [[Code of Conduct]]. Any concerns should be emailed directly to  mestato <at> gmail.com. All communication will be treated as confidential.
 
+## Course data
+This demo will use some reads from Jiali Yu's PhD project, which centers around the understanding how trees enter, maintain and exit winter dormancy. This data is not yet in a public database but will be available on the NICS beacon system. If you are following the materials outside the course sessions, feel free email Meg for a copy (mstaton1 at utk dot edu).
+
+## Schedule
+
+### Monday June 12th
+|9:00am|[[Introduction]] and [[Syllabus]]|Meg Staton|
+|9:20am|NICS account set up|Bobby Whitten|
+
 
 [[Directory set up]]
 
