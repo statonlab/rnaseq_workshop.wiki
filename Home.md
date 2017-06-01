@@ -54,6 +54,11 @@ This demo will use some reads from Jiali Yu's PhD project, which centers around 
 | 9:20am | NICS account set up | Bobby Whitten |
 
 
+| Name     | Character |
+| ---      | ---       |
+| Backtick | `         |
+| Pipe     | \|        |
+
 [[Directory set up]]
 
 [[FastQC data analysis]]
