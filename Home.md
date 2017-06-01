@@ -12,17 +12,17 @@ This workshop is designed to provide a general overview to RNA sequencing data a
 ## Software
 As we will discuss in the course, there are many viable options for almost every step of processing RNA reads. We've picked what we consider to be respected community standards with solid results for Illumina mRNA sequences derived from a eukaryote. 
 
-* [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
-* [MultiQC](http://multiqc.info/)
-* [Skewer](https://github.com/relipmoc/skewer)
-* [STAR](https://github.com/alexdobin/STAR)
-* [samtools](http://www.htslib.org/)
-* [IGV](https://www.broadinstitute.org/igv/)
-* [HTseq-count](http://www-huber.embl.de/users/anders/HTSeq/doc/count.html)
-* [DESeq2](http://www.bioconductor.org/packages/release/bioc/html/DESeq2.html)
-* [Trinity](https://trinityrnaseq.github.io/)
-* [BLAST](http://www.ncbi.nlm.nih.gov/BLAST/blast_program.shtml)
-* [InterProScan](http://www.ebi.ac.uk/interpro/about.html)
+* [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - Examine read quality metrics
+* [MultiQC](http://multiqc.info/) - Combine read quality metrics across libraries
+* [Skewer](https://github.com/relipmoc/skewer) - Trim adapters and low quality bases from reads
+* [STAR](https://github.com/alexdobin/STAR) - Map reads to reference genome
+* [samtools](http://www.htslib.org/) - Manipulate sam/bam files, light weight alignment viewer
+* [IGV](https://www.broadinstitute.org/igv/) - Sophisticated alignment viewer
+* [HTseq-count](http://www-huber.embl.de/users/anders/HTSeq/doc/count.html) - Quantify reads per feature (ie gene)
+* [DESeq2](http://www.bioconductor.org/packages/release/bioc/html/DESeq2.html) - Statistical testing of differential gene expression
+* [Trinity](https://trinityrnaseq.github.io/) - Assemble reads into consensus transcripts
+* [BLAST](http://www.ncbi.nlm.nih.gov/BLAST/blast_program.shtml) - Search reads against a sequence database for sequence similarity 
+* [InterProScan](http://www.ebi.ac.uk/interpro/about.html) - Search reads against protein domain and sequence databases for sequence similarity 
 
 ## Prerequisites
 It is highly recommended that everyone have basic linux experience and a basic understanding of RNA from a biological perspective and RNA sequencing from a laboratory perspective.
