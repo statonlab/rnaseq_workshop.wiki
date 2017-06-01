@@ -29,6 +29,7 @@ It is highly recommended that everyone have basic linux experience and a basic u
 
 **Students are responsible for bringing their own laptop to class each day.**
 
+
 ## Instructors
 This course has been designed and will be taught by a group of students, staff and faculty at UT:
 * [Meg Staton](http://taes.utk.edu/dynamic/show_person.asp?which=6491), Assistant Professor, Entomology and Plant Pathology
@@ -46,6 +47,7 @@ This workshop is a community event intended for networking and collaboration as 
 This demo will use some reads from Jiali Yu's PhD project, which centers around the understanding how trees enter, maintain and exit winter dormancy. This data is not yet in a public database but will be available on the NICS beacon system. If you are following the materials outside the course sessions, feel free email Meg for a copy (mstaton1 at utk dot edu).
 
 ## Schedule
+Class ends at 11:30, but the instructors will have office hours until 12 to help students with their questions.
 
 ### Monday
 | Time     | Material | Instructor |
