@@ -56,8 +56,8 @@ This demo will use some reads from Jiali Yu's PhD project, which centers around 
 
 | Name     | Character | Instructor |
 | ---      | ---       | --- |
-| Backtick | `         | Meg Staton |
-| Pipe     | \|        | Bobby Whitten |
+| 9:00am | [[Introduction]] | Meg Staton |
+| 9:20am     | NICs account set up | Bobby Whitten |
 
 [[Directory set up]]
 
