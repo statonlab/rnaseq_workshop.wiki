@@ -12,17 +12,17 @@ This workshop is designed to provide a general overview to RNA sequencing data a
 ## Software
 As we will discuss in the course, there are many viable options for almost every step of processing RNA reads. We've picked what we consider to be respected community standards with solid results for Illumina mRNA sequences derived from a eukaryote. 
 
-** (FastQC)[http://www.bioinformatics.babraham.ac.uk/projects/fastqc/ FastQC]
-** (MultiQC)[http://multiqc.info/]
-** (Skewer)[https://github.com/relipmoc/skewer]
-** (STAR)[https://github.com/alexdobin/STAR]
-** (samtools)[http://www.htslib.org/]
-** (IGV)([https://www.broadinstitute.org/igv/ IGV]
-** (HTseq-count)[http://www-huber.embl.de/users/anders/HTSeq/doc/count.html]
-** (DESeq2)[http://www.bioconductor.org/packages/release/bioc/html/DESeq2.html]
-** (Trinity)[https://trinityrnaseq.github.io/]
-** (BLAST)[http://www.ncbi.nlm.nih.gov/BLAST/blast_program.shtml BLAST
-** (InterProScan)[http://www.ebi.ac.uk/interpro/about.html]
+* (FastQC)[http://www.bioinformatics.babraham.ac.uk/projects/fastqc/ FastQC]
+* (MultiQC)[http://multiqc.info/]
+* (Skewer)[https://github.com/relipmoc/skewer]
+* (STAR)[https://github.com/alexdobin/STAR]
+* (samtools)[http://www.htslib.org/]
+* (IGV)([https://www.broadinstitute.org/igv/ IGV]
+* (HTseq-count)[http://www-huber.embl.de/users/anders/HTSeq/doc/count.html]
+* (DESeq2)[http://www.bioconductor.org/packages/release/bioc/html/DESeq2.html]
+* (Trinity)[https://trinityrnaseq.github.io/]
+* (BLAST)[http://www.ncbi.nlm.nih.gov/BLAST/blast_program.shtml BLAST
+* (InterProScan)[http://www.ebi.ac.uk/interpro/about.html]
 
 ## Prerequisites
 It is highly recommended that everyone have basic linux experience and a basic understanding of RNA from a biological perspective and RNA sequencing from a laboratory perspective.
@@ -31,16 +31,16 @@ It is highly recommended that everyone have basic linux experience and a basic u
 
 ## Instructors
 This course has been designed and will be taught by a group of students, staff and faculty at UT:
-** (Meg Staton)[http://taes.utk.edu/dynamic/show_person.asp?which=6491], Assistant Professor, Entomology and Plant Pathology
-** (Bobby Whitten)[https://www.nics.tennessee.edu/staff?name=whittenr], Group Leader of the User Assistance Group, National Institute for Computational Sciences (NICS)
-** Abdullah Almsaeed, Research Associate in Bioinformatics, Entomology and Plant Pathology
-** Ming Chen, PhD student in Genome Science and Technology
-** Fang Liu, PhD student in Entomology and Plant Pathology
-** Miriam Payá Milans, Post Doctoral Associate in Bioinformatics, Entomology and Plant Pathology
-** Jiali Yu, PhD student in Genome Science and Technology
+* (Meg Staton)[http://taes.utk.edu/dynamic/show_person.asp?which=6491], Assistant Professor, Entomology and Plant Pathology
+* (Bobby Whitten)[https://www.nics.tennessee.edu/staff?name=whittenr], Group Leader of the User Assistance Group, National Institute for Computational Sciences (NICS)
+* Abdullah Almsaeed, Research Associate in Bioinformatics, Entomology and Plant Pathology
+* Ming Chen, PhD student in Genome Science and Technology
+* Fang Liu, PhD student in Entomology and Plant Pathology
+* Miriam Payá Milans, Post Doctoral Associate in Bioinformatics, Entomology and Plant Pathology
+* Jiali Yu, PhD student in Genome Science and Technology
 
-##Code of Conduct
-This workshop is a community event intended for networking and collaboration as well as learning. We value the participation of every member of the scientific community and want all attendees to have an enjoyable and fulfilling experience. Accordingly, all attendees are expected to show respect and courtesy to other attendees throughout the workshop. To make clear what is expected, everyone taking part —instructors, helpers, organizers, and learners—is required to conform to the [Code of Conduct]. Any concerns should be emailed directly to  mestato <at> gmail.com. All communication will be treated as confidential.
+## Code of Conduct
+This workshop is a community event intended for networking and collaboration as well as learning. We value the participation of every member of the scientific community and want all attendees to have an enjoyable and fulfilling experience. Accordingly, all attendees are expected to show respect and courtesy to other attendees throughout the workshop. To make clear what is expected, everyone taking part —instructors, helpers, organizers, and learners—is required to conform to the [[Code of Conduct]]. Any concerns should be emailed directly to  mestato <at> gmail.com. All communication will be treated as confidential.
 
 
 [[Directory set up]]
@@ -56,7 +56,7 @@ This workshop is a community event intended for networking and collaboration as 
 [[Linux Review Part - 2]]
 
 
-===A thank you to our previous instructors:===
+## A thank you to our previous instructors:
 * Arkadipta Bakshi, PhD student in Genome Science and Technology
 * Jack Davitt, Research Associate in Bioinformatics, Entomology and Plant Pathology
 * Ben Ernest, PhD Graduate Student, Genome Science and Technology
