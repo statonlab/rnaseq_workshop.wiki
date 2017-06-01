@@ -1,11 +1,27 @@
-inside of analysis folder
+Inside of analysis folder
 
 ```
 mkdir 03_multiQC
 cd 03_multiQC
 ```
-Do multiQC analysis on each trimmed fasta file
+
+Link fastQC and skewer output inside this folder
 
 ```
-/lustre/medusa/proj/UT-TNEDU0031/software/anaconda2/bin/multiqc ../02_skewer/*.trimmed.
+ln -s ../02_skewer/ ./
+ln -s ../01_fastQC/ ./
 ```
+
+multiQC analysis inside of analysis
+
+```
+/lustre/medusa/proj/UT-TNEDU0031/software/anaconda2/bin/multiqc .
+```
+transfer multiQC output file onto local computer 
+
+- Host: ``login.beacon.nics.utk.edu``
+- Username: ``$USER_NAME``
+- Passward: ``PIN+Token``
+
+
+
