@@ -48,8 +48,8 @@ This demo will use some reads from Jiali Yu's PhD project, which centers around 
 ## Schedule
 
 ### Monday June 12th
-|9:00am|[[Introduction]] and [[Syllabus]]|Meg Staton|
-|9:20am|NICS account set up|Bobby Whitten|
+| 9:00am | [[Introduction]] and [[Syllabus]] | Meg Staton |
+| 9:20am | NICS account set up | Bobby Whitten |
 
 
 [[Directory set up]]
