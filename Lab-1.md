@@ -49,7 +49,7 @@ mkdir 02_skewer
 cd 02_skewer
 ```
 
-Run Skewer for each file. We'll provide a fasta file with adapter sequences.
+Run Skewer for each fastq file with provided adapter sequences.
 
 - *earlyFlower file*
 
