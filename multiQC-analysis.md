@@ -17,7 +17,7 @@ multiQC analysis inside of analysis
 ```
 /lustre/medusa/proj/UT-TNEDU0031/software/anaconda2/bin/multiqc .
 ```
-transfer multiQC output file onto local computer 
+transfer multiQC output file onto local computer using **fileZilla**
 
 - Host: ``login.beacon.nics.utk.edu``
 - Username: ``$USER_NAME``
