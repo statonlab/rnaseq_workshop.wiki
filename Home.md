@@ -11,6 +11,7 @@ This workshop is designed to provide a general overview to RNA sequencing data a
 
 ## Software
 As we will discuss in the course, there are many viable options for almost every step of processing RNA reads. We've picked what we consider to be respected community standards with solid results for Illumina mRNA sequences derived from a eukaryote. 
+
 ** (FastQC)[http://www.bioinformatics.babraham.ac.uk/projects/fastqc/ FastQC]
 ** (MultiQC)[http://multiqc.info/]
 ** (Skewer)[https://github.com/relipmoc/skewer]
