@@ -53,7 +53,7 @@ This demo will use some reads from Jiali Yu's PhD project, which centers around 
 | 9:00am | [Slides - Introduction] and [Syllabus] | Meg Staton |
 | 9:20am | NICs account set up | Bobby Whitten |
 | 9:50am | NICs Introduction | Bobby Whitten |
-| 10:30am | [[Linux Review]] | Meg Staton and Abdullah Almsaeed |
+| 10:20am | [[Linux Review]] | Meg Staton and Abdullah Almsaeed |
  
 ### Tuesday
 | Time     | Material | Instructor |
