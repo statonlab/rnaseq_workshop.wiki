@@ -22,7 +22,7 @@ cp /lustre/medusa/proj/UT-TNEDU0031/raw_data/*.tiny.fastq ./
 ls
 ```
 
-## Quality Control
+## Quality Control-fastQC
 
 *Inside* of **rnaseq** directory create a **analysis** directory
 
@@ -41,7 +41,7 @@ FastQC analysis on each file
 /lustre/medusa/proj/UT-TNEDU0031/software/FastQC/fastqc -o . ../../raw_data/*
 ```
 
-## Trimming
+## Trimming-skewer
 
 Inside **analysis** directory
 ```
@@ -74,7 +74,9 @@ earlyFlower-rep1.tiny.fastq.out
 >& \
 lateFlower-rep1.tiny.fastq.out
 ```
+
 ## MultiQC analysis
+
 [MultiQC documentation](https://github.com/ewels/MultiQC)
 
 *Inside* of **analysis** directory
