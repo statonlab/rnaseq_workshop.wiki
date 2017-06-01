@@ -20,7 +20,7 @@ do
 done
 ```
 
-Tiny dataset practice
+*Tiny dataset practice - early file*
 
 ```
 /lustre/medusa/proj/UT-TNEDU0031/software/skewer/skewer \
@@ -32,7 +32,7 @@ Tiny dataset practice
 earlyFlower-rep1.out
 ```
 
-And for the late file:
+*Tiny dataset practice -late file*
 ```
 /lustre/medusa/proj/UT-TNEDU0031/software/skewer/skewer \
 -l 30 \
