@@ -54,7 +54,7 @@ Class ends at 11:30, but the instructors will have office hours until 12 to help
 ### Monday
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
-| 9:00am | [Slides - Introduction] and [Syllabus] | Meg Staton |
+| 9:00am | [Slides - Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/1_welcome.pdf) and [Syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/EPP531-2017syllabus.pdf) | Meg Staton |
 | 9:20am | NICs account set up | Bobby Whitten |
 | 9:50am | NICs Introduction | Bobby Whitten |
 | 10:20am | [[Linux Review]] | Meg Staton and Abdullah Almsaeed |
