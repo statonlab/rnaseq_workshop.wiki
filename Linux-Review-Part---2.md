@@ -12,7 +12,7 @@ If you know the exact name of the file you would like to locate, you can
 use the following code:
 
 ```
-find /data/home/NetID -name findme.txt
+find /nics/d/home/username -name findme.txt
 ```
 
 Here, you indicate “find” to search for the file named “findme.txt”
@@ -42,11 +42,11 @@ search for a file with the word “find” in the file name, use the
 following command:
 
 ```
-find . -name '*find*'
+find . -name '*filename*'
 ```
 
-Note that this is **case sensitive**. searching for “find” will not
-return results with “fIND”, “FIND”, “fInD”, etc.
+Note that this is **case sensitive**. searching for “filename” will not
+return results with “fileNAME”, “FILENAME”, “fIlEnAmE”, etc.
 
 ### grep
 
@@ -81,7 +81,7 @@ and all children directories use the following:
 grep -r 'Waldo' search_dir 
 ```
 
-Grep can also be used to search for text in a file stream (see Piping).
+Grep can also be used to search for text in a file stream (see [Piping](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review-Part---2#piping-and-redirection)).
 
 ```
 ls | grep file
@@ -169,7 +169,7 @@ file.
 cat file.txt | python upper.py > file_upper.txt
 ```
 
-We can then view file\_upper.txt to **confirm** that its contents are
+We can then view file_upper.txt to **confirm** that its contents are
 uppercase.
 
 ```
@@ -187,8 +187,7 @@ the option of using a command. FileZilla is cross-platform - available
 for Windows, Linux, and OSX. FileZilla may be downloaded from this
 [link](https://filezilla-project.org/download.php?type=client).
 
-[Other Graphical Methods for transferring
-files](Other_Graphical_Methods_for_transferring_files "wikilink")
+[Other Graphical Methods for Transferring Files](http://rnaseq.agbioinfo.utk.edu/index.php/Other_Graphical_Methods_for_transferring_files)
 
 ### Command Line (Linux/OSX)
 
@@ -203,13 +202,13 @@ computer you will copy to and from Newton. To copy a file from your
 computer to Newton (while logged out) use the following syntax.
 
 ```
-scp filename.tar.gz NetID@newlogin.newton.utk.edu:/data/home/NetID/linux_tutorial
+scp filename.tar.gz username@beacon.nics.utk.edu:/nics/d/home/username/linux_tutorial
 ```
 
 To copy a file from Newton to your computer, use the following syntax.
 
 ```
-scp NetID@newlogin.newton.utk.edu:/data/home/NetID/linux_tutorial/std.py .
+scp username@beacon.nics.utk.edu:/nics/d/home/username/linux_tutorial .
 ```
 
 The above command copies std.py to your current local directory “.”.
