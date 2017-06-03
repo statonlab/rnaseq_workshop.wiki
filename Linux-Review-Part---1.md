@@ -17,11 +17,11 @@ arguments that identify sources or destinations of information.
 In this course we will print commands in a grey box, like below:
 
 ```
-cd /data/home
+cd /nics/d/home/username
 ```
 
-In this command example, the command is “cd” and the command line
-argument is “/data/home”.
+In this command example, the command is `cd` and the command line
+argument is `/nics/d/home/username` (where `username` is your personal username).
 
 A **command-line option** (also known as a flag or switch) modifies the
 operation of a command; the effect is determined by the program. Types
@@ -89,7 +89,7 @@ look like the following:
 
 
 ```
-/data/home/NetID
+/nics/d/home/username
 ```
 
 
@@ -118,30 +118,30 @@ cd ..
 
 When “cd ..” is used in the user directory, we will leave the user
 directory and enter the home directory:
-**```from```**``` /data/home/NetID ```**```to```**``` /data/home```. If we use the ```ls```
+**from** ```/nics/d/home/username``` **to** ```/nics/d/home```. If we use the ```ls```
 command in the home directory we should see the user directories of all
-other users who have an account on Newton. To go back to our home
+other users who have an account on Beacon. To go back to our home
 directory type:
 
 ```
-cd NetID
+cd username
 ```
 
 As long as you know the file path, you can access any directory with cd.
 Using relative paths, you can also navigate to a parent directory and
-enter another of its child directories; for example ```cd ../NetID```. If
+enter another of its child directories; for example ```cd ../username```. If
 you know the absolute path to the directory, you can type it directly;
-for example ```cd /data```. A shortcut to return to your home directory is
+for example ```cd /nics```. A shortcut to return to your home directory is
 to type ```cd``` without any arguments.
 
 ### Tab Complete
 
-On the command line, type ```cd /da``` and then hit tab. This will “tab
-complete” the word “data”. You can try with the rest of folders in the
+On the command line, type ```cd /ni``` and then hit tab. This will “tab
+complete” the word “nics”. You can try with the rest of folders in the
 command:
 
 ```
-cd /data/home/NetID
+cd /nics/d/home/username
 ```
 
 Tab complete will save time when navigating and searching for files.
@@ -160,12 +160,11 @@ cd linux_tutorial
 ```
 
 This will create a child directory in your current directory. For
-instance if you were in ```/data/home/NetID``` you will have created the
+instance if you were in ```/nics/d/home/username``` you will have created the
 directory:
 
-
 ```
-/data/home/NetID/linux_tutorial
+/nics/d/home/username/linux_tutorial
 ```
 
 
@@ -174,14 +173,14 @@ instance you could have created the same directory with the following
 command from any directory:
 
 ```
-mkdir /data/home/NetID/linux_tutorial
+mkdir /nics/d/home/username/linux_tutorial
 ```
 
 ### cp - Copy
 
 We will use ```cp``` to copy files from the rnaseq folder to the directory
 we just created. The command usage is ```cp [OPTION] SOURCE DEST```. First,
-view the files in the linux\_tutorial directory of the rnaseq folder
+view the files in the linux_tutorial directory of the rnaseq folder
 using its *absolute path*.
 
 ```
@@ -208,8 +207,7 @@ cp -r /lustre/projects/rnaseq_ws/linux_tutorial/rhymes/ . 
 ```
 
 To copy all the contents from the source directory at once, the
-[wildcard](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review-Part---2#searching-and-wildcards "wikilink") character ```*``` selects
-all files and child directories in it.
+[wildcard](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review-Part---2#searching-and-wildcards "wikilink") character ```*``` selects all files and child directories in it.
 
 ```
 cp -r /lustre/projects/rnaseq_ws/linux_tutorial/* .
