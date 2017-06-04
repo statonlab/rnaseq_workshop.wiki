@@ -78,7 +78,7 @@ Class ends at 11:30, but the instructors will have office hours until 12 to help
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
 | 9:00am | [[Lab 4]] - _In silico_ Functional Annotation | Meg Staton |
-| 9:30am | [[Introduction to R]] | Ming Chen |
+| 9:30am | Introduction to R: [part I](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-intro-I.Rmd), [part II](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-Intro-II.Rmd) | Ming Chen |
  
 ### Friday
 | Time     | Material | Instructor |
