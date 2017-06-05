@@ -49,6 +49,11 @@ mkdir sorted_bam
 for i in *.sam
 do /lustre/medusa/proj/UT-TNEDU0031/software/samtools-1.4.1/samtools sort ./$i -o ./sorted_bam/$i.sorted.bam
 done 
+
+cd sorted_bam
+for i in *bam
+do /lustre/medusa/proj/UT-TNEDU0031/software/samtools-1.4.1/samtools index $i
+done
 ```
 
 Now, copy the sorted bam files to our own laptop, look at the mapping on IGV [download IGV](https://software.broadinstitute.org/software/igv/download):
@@ -59,6 +64,7 @@ Files we need to upload to IGV:
 ```
 Ppersica_298_v2.0.fa
 Ppersica_298_v2.1.gene_exons.gff3
-earlyFlower-rep1.tiny.Aligned.sortedByCoord.out.bam
+earlyFlower-rep1.tiny.Aligned.out.bam
+earlyFlower-rep1.tiny.Aligned.out.bam.bai
 ```
 
