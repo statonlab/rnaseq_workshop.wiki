@@ -54,10 +54,8 @@ ls --help
 In many programs you can print the usage explanation by typing the name
 of the command followed by “--help” (for some programs “-h” also works).
 
-#file-system-navigation
-File System Navigation
-----------------------
 
+# File System Navigation
 
 In linux, all files are gathered into directories. The first or top
 directory is called **root** and is specified by the “/” symbol. All
