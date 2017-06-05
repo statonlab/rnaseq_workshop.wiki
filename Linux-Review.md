@@ -209,26 +209,26 @@ To **copy a single file** from one directory to the one we're in, using
 ```.``` tells cp to use the working directory as destination.
 
 ```
-cp /lustre/projects/rnaseq_ws/linux_tutorial/file.txt .
+cp /lustre/medusa/proj/UT-TNEDU0031/linux_tutorial/gene_counts.txt .
 ```
 
 To make a copy of a file in the **same directory**, type:
 
 ```
-cp file.txt file_copy.txt
+cp gene_counts.txt gene_counts_copy.txt
 ```
 
 To **copy a directory**, the command requires the recursive option ```-r```.
 
 ```
-cp -r /lustre/projects/rnaseq_ws/linux_tutorial/rhymes/ . 
+cp -r /lustre/medusa/proj/UT-TNEDU0031/linux_tutorial/samples/ .
 ```
 
 To copy all the contents from the source directory at once, the
 [wildcard](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review-Part---2#searching-and-wildcards "wikilink") character ```*``` selects all files and child directories in it.
 
 ```
-cp -r /lustre/projects/rnaseq_ws/linux_tutorial/* .
+cp /lustre/medusa/proj/UT-TNEDU0031/linux_tutorial/samples/* .
 ```
 
 ### mv - Move
