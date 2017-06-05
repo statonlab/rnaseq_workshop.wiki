@@ -41,7 +41,7 @@ cd ../2_skewer/
 --readFilesIn earlyFlower-rep1.tiny.fastq-trimmed.fastq \
 --runThreadN 2 \
 --outFileNamePrefix ./4_star/earlyFlower-rep1.tiny.
-done
+
 ```
 ### Generate bam for visualization
 
