@@ -5,8 +5,6 @@
 
 
 #the-command-line
-The Command Line
-----------------
 
 The **command-line interface** is a traditional way of interacting with
 a computer, using only a keyboard; pointing devices such as a mouse are
