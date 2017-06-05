@@ -235,33 +235,37 @@ cp /lustre/medusa/proj/UT-TNEDU0031/linux_tutorial/samples/* .
 
 There may be time where instead of copying the file in the current
 directory, you would like to move it to another directory. Then, you can
-use the command:
+use the mv command. In this example we will move the gene_counts_copy.txt file 
+from the current directory to the samples directory:
 
 ```
-mv textfile.txt directory/
+mv gene_counts_copy.txt samples/
 ```
 
 The ```mv``` command may also be used to **rename** a file. For example and
 using the *relative path*:
 
 ```
-mv directory/textfile.txt directory/textfile_new_name.txt
+mv gene_counts.txt Gene_Counts.txt
 ```
-
-When moving a **directory**, use ```mv -r```.
 
 ### rm - Remove
 
-To permanently **delete a file** use the following command.
+To permanently **delete a file** use the rm command.
 
 ```
-rm delete_dir/delete_file.txt
+ls samples
+rm samples/gene_counts_copy.txt
+ls samples
 ```
 
-To **delete a directory** you must add the recursive (-r) option.
+To **delete a directory** that has contents you must add the recursive (-r) option.
 
 ```
-rm -r delete_dir
+mkdir temp
+ls
+rm -r temp
+ls
 ```
 
 # Create and View Files
@@ -272,17 +276,17 @@ This command will output all the contents of a file to the screen. It is
 most useful when you would like to combine files to one another.
 
 ```
-cat file.txt
+cat Gene_Counts.txt
 ```
 
 If you accidentally run cat without giving it a command line argument
 you will notice that the cursor moves to the next line and then nothing
 happens. Because we didn't specify a file, cat instead reads from
 something called STDIN ([Piping and
-redirection](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review-Part---2#piping-and-redirection "wikilink")) which defaults to the
+redirection](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review#piping-and-redirection "wikilink")) which defaults to the
 keyboard. If you type something then hit <enter> you will see cat mirror
-your input to the screen. To get out of here you may press <Ctrl> + c
-which is the universal signal for Cancel in Linux.
+your input to the screen. **To get out of here you may press <Ctrl> + c**
+**which is the universal signal for Cancel in Linux.**
 
 ### nano - Simple text editing
 
@@ -309,6 +313,11 @@ if it didn't exist. Some things to consider about nano are:
 -   When you exit **(\^X)** without first saving you will be prompted to
     save or discard changes.
 
+Lets practice
+```
+nano Gene_Counts.txt
+```
+
 ### head
 
 This command will print the first 10 lines of a file to stdout and then
@@ -316,13 +325,13 @@ return the prompt. This is useful when you would like to view the header
 of a file.
 
 ```
-head rhymes/mary.pt1
+head Gene_Counts.txt
 ```
 
 You can modify the number of printed lines with the -n argument.
 
 ```
-head -2 rhymes/mary.pt2
+head -2 Gene_Counts.txt
 ```
 
 ### tail
@@ -333,7 +342,7 @@ especially useful for viewing the most recent entries in a log or error
 file.
 
 ```
-tail rhymes/mary.pt3
+tail Gene_Counts.txt
 ```
 
 # Searching and Wildcards
@@ -349,16 +358,14 @@ If you know the exact name of the file you would like to locate, you can
 use the following code:
 
 ```
-find /nics/d/home/username -name findme.txt
+find -name SampleA.txt
 ```
 
 Here, you indicate “find” to search for the file named “findme.txt”
-(argument for the command option -name) in the PATH /data/home/NetID and
-any child directories. To indicate the directory you are currently in,
-you can use either a ```.``` or nothing as PATH.
+(argument for the command option -name) in the current directory and
+any child directories. 
 
 ### Wildcards
-
 
 The star wildcard character ```*``` can be used to represent zero
 characters, all single characters or any string when you don't know what
@@ -379,7 +386,7 @@ search for a file with the word “find” in the file name, use the
 following command:
 
 ```
-find . -name '*filename*'
+find . -name '*amp*'
 ```
 
 Note that this is **case sensitive**. searching for “filename” will not
@@ -395,33 +402,22 @@ specified in PATTERN.
 To search for text in a **single file** use the following syntax:
 
 ```
-grep text file.txt
+grep 'Leaf' SampleA.txt
 ```
 
 Grep can also be used in **multiple files**. To search for a **phrase**
 add quotation marks around the phrase:
 
 ```
-grep 'the lamb' rhymes/mary.pt*
+grep 'Tissue' *
 ```
 
-To print every line which does **not match** the pattern use “-v”:
-
-```
-grep -v Mary rhymes/mary.pt1
-```
 
 To search for a word or phrase in all files in the current **directory**
 and all children directories use the following:
 
 ```
-grep -r 'Waldo' search_dir 
-```
-
-Grep can also be used to search for text in a file stream (see [Piping](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review-Part---2#piping-and-redirection)).
-
-```
-ls | grep file
+grep -r 'Tissue' *
 ```
 
 # Piping and Redirection
