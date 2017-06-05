@@ -1,6 +1,9 @@
-1. [The Command Line](#the-command-line)
+# Table of Contents:
 
+1. [The Command Line](#the-command-line)
 2. [File System Navigation](#file-system-navigation)
+3. [File Manipulation](#file-manipulation)
+4. [Create and View Files](#create-and-view-files)
 
 
 
@@ -150,8 +153,7 @@ cd /nics/d/home/username
 
 Tab complete will save time when navigating and searching for files.
 
-File Manipulation
------------------
+# File Manipulation
 
 ### mkdir - Make Directory
 
@@ -250,8 +252,7 @@ To **delete a directory** you must add the recursive (-r) option.
 rm -r delete_dir
 ```
 
-Create and View Files
----------------------
+# Create and View Files
 
 ### cat - Concatenate
 
