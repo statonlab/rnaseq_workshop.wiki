@@ -86,7 +86,7 @@ of a file or directory:
 
 ### pwd - Print Working Directory
 
-When you first log into Newton, you will be dropped into your home
+When you first log into Beacon, you will be dropped into your home
 directory. To view your location in the directory structure type the
 following command:
 
@@ -102,6 +102,7 @@ look like the following:
 /nics/d/home/username
 ```
 
+This directory only has a storage capacity of 2Gb. We'll actually want to use a different directory to complete the course work. We'll learn to switch directories in a little while.
 
 ### ls - List Directory
 
@@ -112,9 +113,7 @@ working directory type the following command:
 ls
 ```
 
-When you first log in into newton, the command should return nothing.
-After you completed the homework, you should see the files you
-generated.
+When you first log in into beacon, the command should return nothing. You haven't created any files yet.
 
 ### cd - Change Directory
 
@@ -144,14 +143,22 @@ you know the absolute path to the directory, you can type it directly;
 for example ```cd /nics```. A shortcut to return to your home directory is
 to type ```cd``` without any arguments.
 
+Beacon home directories are limited to 2Gb in size. For this course we are instead
+going to use the medusa directory, where there is a lot more room for files (although 
+beware when doing real research, none of this storage has back ups!).
+
+```
+cd /lustre/medusa/username
+```
+
 ### Tab Complete
 
-On the command line, type ```cd /ni``` and then hit tab. This will “tab
-complete” the word “nics”. You can try with the rest of folders in the
+On the command line, type ```cd /lu``` and then hit tab. This will “tab
+complete” the word “lustre”. You can try with the rest of folders in the
 command:
 
 ```
-cd /nics/d/home/username
+cd /lustre/medusa/username
 ```
 
 Tab complete will save time when navigating and searching for files.
@@ -165,16 +172,19 @@ and enter it:
 
 ```
 mkdir linux_tutorial
+```
+You can make sure the directory now exists by listing the contents:
+```
+ls
+```
+Now you can actually move into the directory using cd:
+```
 cd linux_tutorial
 ```
 
 This will create a child directory in your current directory. For
-instance if you were in ```/nics/d/home/username``` you will have created the
-directory:
-
-```
-/nics/d/home/username/linux_tutorial
-```
+instance if you were in ```/lustre/medusa/username``` you will have created the
+directory ```/lustre/medusa/username/linux_tutorial```.
 
 
 Note that you can also create a directory using an absolute path. For
@@ -182,18 +192,17 @@ instance you could have created the same directory with the following
 command from any directory:
 
 ```
-mkdir /nics/d/home/username/linux_tutorial
+mkdir /lustre/medusa/username/linux_tutorial
 ```
 
 ### cp - Copy
-
-We will use ```cp``` to copy files from the rnaseq folder to the directory
+We have created a folder on the Beacon system that holds our class materials. Lets practice copying files from this location into your own space. We will use ```cp``` command to copy files from the course folder to the directory
 we just created. The command usage is ```cp [OPTION] SOURCE DEST```. First,
-view the files in the linux_tutorial directory of the rnaseq folder
+view the files in the linux_tutorial directory of the course folder
 using its *absolute path*.
 
 ```
-ls /lustre/projects/rnaseq_ws/linux_tutorial
+ls /lustre/medusa/proj/UT-TNEDU0031
 ```
 
 To **copy a single file** from one directory to the one we're in, using
