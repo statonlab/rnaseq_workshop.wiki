@@ -45,6 +45,18 @@ FastQC analysis on each file
 
 (If all those dots are confusing, you can use an absolute path instead to build the command: ```/lustre/medusa/proj/UT-TNEDU0031/software/FastQC/fastqc -o . /lustre/medusa/mstaton1/rnaseq/raw_data/*```)
 
+If the command worked, you should see some output like this...
+```
+Started analysis of earlyFlower-rep1.tiny.fastq
+Approx 5% complete for earlyFlower-rep1.tiny.fastq
+Approx 10% complete for earlyFlower-rep1.tiny.fastq
+Approx 15% complete for earlyFlower-rep1.tiny.fastq
+...
+Approx 95% complete for lateFlower-rep1.tiny.fastq
+Approx 100% complete for lateFlower-rep1.tiny.fastq
+Analysis complete for lateFlower-rep1.tiny.fastq
+```
+
 ## Trimming - skewer
 
 Inside **analysis** directory
