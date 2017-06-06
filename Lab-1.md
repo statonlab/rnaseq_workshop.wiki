@@ -187,3 +187,5 @@ Transfer html output to local computer using **fileZilla**. First, you will need
 
 And last (because it changes every 30 seconds):
 - Passward: ``PIN+Token``
+
+Now you can paste in the file location on the right side and drag and drop the file to your own computer. You'll probably have to type in the PIN+TOKEN a few more times.
