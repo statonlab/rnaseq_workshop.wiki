@@ -69,7 +69,7 @@ FastQC analysis on each file
 /lustre/medusa/proj/UT-TNEDU0031/software/FastQC/fastqc -o . ../../raw_data/*
 ```
 
-(If all those dots are confusing, you can use an absolute path instead to build the command: ```/lustre/medusa/proj/UT-TNEDU0031/software/FastQC/fastqc -o . /lustre/medusa/mstaton1/rnaseq/raw_data/*```)
+(If all those dots are confusing, you can use an absolute path instead to build the command: ```/lustre/medusa/proj/UT-TNEDU0031/software/FastQC/fastqc -o . /lustre/medusa/$USER/rnaseq/raw_data/*```)
 
 If the command worked, you should see some output like this...
 ```
