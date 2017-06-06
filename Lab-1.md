@@ -93,6 +93,8 @@ earlyFlower-rep1.tiny.fastq.out
 >& \
 lateFlower-rep1.tiny.fastq.out
 ```
+> **Whoa, what are all those backslashes???**
+> We could have written those commands above as a single giant long line, but that would be pretty difficult to read and understand. Instead, we broke the command up over different lines. To do this, we use a backslash at the end of the line. This is an "escape" character. Basically it means, ignore this newline I'm about to type, I don't actually want to return yet. 
 
 ## MultiQC analysis
 
