@@ -56,6 +56,9 @@ Approx 95% complete for lateFlower-rep1.tiny.fastq
 Approx 100% complete for lateFlower-rep1.tiny.fastq
 Analysis complete for lateFlower-rep1.tiny.fastq
 ```
+You can see the files that were produced with ```ls```. You should have some .html files and some .zip files.
+
+Now you still need to be able to look at these files. FastQC produces html output files (this is pretty odd for bioinformatics software!). The easiest way to view them is to transfer them to your own computer and open them in a browser.
 
 ## Trimming - skewer
 
