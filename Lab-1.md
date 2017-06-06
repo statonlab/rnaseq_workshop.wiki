@@ -26,6 +26,8 @@ ls
 
 *Inside* of **rnaseq** directory create a **analysis** directory
 
+(If you are still inside raw_data, back up with ```cd ..```)
+
 ```
 mkdir analysis
 cd analysis
