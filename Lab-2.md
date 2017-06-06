@@ -1,26 +1,45 @@
-STAR genome mapping
+## STAR genome mapping
 
-Basic STAR workflow consists of 2 steps: 
+The basic STAR workflow consists of 2 steps: 
 1. Generating genome indexes files 
 2. Mapping reads to the genome 
 
+This 2 step process is very typical for short read mapping software.
 
 ### Generate genome indexes:
 We need:   
 -reference genome fasta: Ppersica_298_v2.0.fa   
 -annotation file GFF/GTF: Ppersica_298_v2.1.gene_exons.gff3    
-Reference downloaded from [Phytozome](https://phytozome.jgi.doe.gov/pz/portal.html) peach genome v.2.0 is ready in directory `/lustre/medusa/proj/UT-TNEDU0031/genome`
 
+The reference was downloaded from [Phytozome](https://phytozome.jgi.doe.gov/pz/portal.html), and we put the peach genome v.2.0 in directory `/lustre/medusa/proj/UT-TNEDU0031/genome`
 
+If you aren't already in your project directory, go there now.
 ```
-cd $working dir
+cd /lustre/medusa/$USER/rnaseq
 mkdir genomeDir
+cd genomeDir
+```
+And now lets grab a copy of the genome fasta files and the gff files.
+```
+ls /lustre/medusa/proj/UT-TNEDU0031/genome
+cp /lustre/medusa/proj/UT-TNEDU0031/genome/Ppersica_298_v2.0.fa .
+cp /lustre/medusa/proj/UT-TNEDU0031/genome/Ppersica_298_v2.1.gene_exons.gff3 .
+```
 
-../software/STAR-2.5.3a/STAR \
+Its always a good idea to take a peak at any file you've downloaded and make sure it meets your expectations as far as size and format. (Also, yes, we're aware that one file says v2.1 and one file says v2.0. I've checked phytozome twice and this appears to be the correct naming and the files match up.)
+```
+ls -lh *
+head Ppersica_298_v2.0.fa
+head Ppersica_298_v2.1.gene_exons.gff3
+```
+
+We will use the STAR package with the mode "genomeGenerate" to create our index files.
+```
+/lustre/medusa/proj/UT-TNEDU0031/software/STAR-2.5.3a/STAR \
 --runMode genomeGenerate \
---genomeDir genomeDir \
---genomeFastaFiles genome/Ppersica_298_v2.0.fa \
---runThreadN 2 \
+--genomeDir . \
+--genomeFastaFiles Ppersica_298_v2.0.fa \
+--runThreadN 1 \
 --sjdbGTFfile Ppersica_298_v2.1.gene_exons.gff3 \
 --sjdbGTFtagExonParentTranscript Parent \
 --sjdbOverhang 49
