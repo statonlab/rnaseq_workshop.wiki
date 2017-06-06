@@ -121,7 +121,7 @@ htseq-count \
 --stranded=no \
 --type=gene \
 --idattr=ID \
-earlyFlower-rep1.tiny.fastq-trimmed.fastq.Aligned.out.sam \
+earlyFlower-rep1.tiny.Aligned.out.sam \
 ../../genome/Ppersica_298_v2.1.gene_exons.gff3 \
 > earlyFlower-rep1.counts.txt 2> earlyFlower-rep1.out
 done
