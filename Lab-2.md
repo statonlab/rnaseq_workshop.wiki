@@ -72,7 +72,7 @@ Now lets map the reads
 --genomeDir /lustre/medusa/$USER/rnaseq/genomeDir \
 --readFilesIn ../02_skewer/earlyFlower-rep1.tiny.fastq-trimmed.fastq \
 --runThreadN 1 \
---outFileNamePrefix ./4_star/earlyFlower-rep1.tiny.
+--outFileNamePrefix earlyFlower-rep1.tiny.
 ```
 
 This can be slow for large files. We are only using one processor. If you request more processors, this can be much faster! See NICS documentation for how to do this (or ask a TA). 
@@ -101,6 +101,7 @@ Check out how much smaller the bam file is than the sam file:
 ```
 ls -lh
 ```
+At this point you could delete the sam file to save space.
 
 And finally generate an index for sorted bam file:
 
@@ -112,10 +113,10 @@ This creates an index file, which ends in .bai.
 
 For Windows or Mac users, used FileZilla to copy these files in your own laptop:
 ```
-/genome/Ppersica_298_v2.0.fa
-/genome/Ppersica_298_v2.1.gene_exons.gff3
-/analysis/4_star/sorted_bam/earlyFlower-rep1.tiny.sorted.bam
-/analysis/4_star/sorted_bam/earlyFlower-rep1.tiny.sorted.bam.bai
+/lustre/medusa/$USER/rnaseq/genomeDir/Ppersica_298_v2.0.fa
+/lustre/medusa/$USER/rnaseq/genomeDir/Ppersica_298_v2.1.gene_exons.gff3
+/lustre/medusa/$USER/rnaseq/analysis/04_star/earlyFlower-rep1.tiny.sorted.bam
+/lustre/medusa/$USER/rnaseq/analysis/04_star/earlyFlower-rep1.tiny.sorted.bam.bai
 ```
 
 For adventurous (or experienced terminal) Mac users, secure copy the above files by running command on your terminal:
@@ -163,9 +164,8 @@ htseq-count \
 --type=gene \
 --idattr=ID \
 earlyFlower-rep1.tiny.Aligned.out.sam \
-../../genome/Ppersica_298_v2.1.gene_exons.gff3 \
+../../genomeDir/Ppersica_298_v2.1.gene_exons.gff3 \
 > earlyFlower-rep1.tiny.counts.txt 2> earlyFlower-rep1.tiny.out
-done
 ```
 
 The result is one count file per sample.
