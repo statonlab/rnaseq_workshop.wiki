@@ -177,8 +177,13 @@ Now, run multiQC analysis based on those linked files.
 ```
 It creates a new file ```multiqc_report.html```. To view we need to move this to our local computers. 
 
-Transfer html output to local computer using **fileZilla**
+Transfer html output to local computer using **fileZilla**. First, you will need to set up a site in the site manager. Here are the critical fields to enter
 
 - Host: ``login.beacon.nics.utk.edu``
-- Username: ``$USER_NAME``
+- Port: 22
+- Servertype: SFTP
+- Logontype: Interactive
+- User: ``$USER_NAME``
+
+And last (because it changes every 30 seconds):
 - Passward: ``PIN+Token``
