@@ -163,7 +163,8 @@ ls
 Now, run multiQC analysis based on those linked files.
 
 ---
-> Linking files? How does that work again?
+> **Linking files? How does that work again?**
+>
 > The ```ln -s``` command creates a soft link (also called a symbolic link). Its like a shortcut that looks like a real file but its not - its just pointing to the real file. This has some great advantages - you can use the file name as though it is in the current folder even though it isn't. Also, by creating a link, it is using only a very tiny bit of storage space, instead of duplicating the whole file. [Additional reading](https://www.cyberciti.biz/faq/creating-soft-link-or-symbolic-link/)
 >
 > Wonder how you figure out where a soft link is pointing? Run ```ls -l``` to see.
