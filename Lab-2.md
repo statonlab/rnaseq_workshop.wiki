@@ -72,7 +72,7 @@ Now lets map the reads
 --genomeDir /lustre/medusa/$USER/rnaseq/genomeDir \
 --readFilesIn ../02_skewer/earlyFlower-rep1.tiny.fastq-trimmed.fastq \
 --runThreadN 1 \
---outFileNamePrefix ./earlyFlower-rep1
+--outFileNamePrefix ./4_star/earlyFlower-rep1.tiny.
 ```
 
 This can be slow for large files. We are only using one processor. If you request more processors, this can be much faster! See NICS documentation for how to do this (or ask a TA). 
@@ -80,39 +80,37 @@ This can be slow for large files. We are only using one processor. If you reques
 
 This creates a lot of output files, check them out with ```ls```. A brief description of each can be found in the manual. For our purposes there are two important files. First, look at the log.final.out file:
 ```
-cat earlyFlower-rep1Log.final.out
+cat earlyFlower-rep1.tiny.Log.final.out
 ```
 
 Also, you'll notice the .sam file is much larger than the others. This is the file that holds the actual alignment information for each read.
 
+At this point you would normally run each individual read file and generate the alignments for each. To save time, we are going to move on with just this file as an example. 
 
 
 ### Generate bam for visualization
 
-We used samtool to convert and sorted alignment file `.sam` to a binary file `.bam`.   
-Next we generated an index for bam file with `samtools index`
+We need to use samtools to convert and sort the alignment file `.sam` to a binary file `.bam`. This is much smaller (saves space!) and easier for other software packages to quickly look up information.
 ```
-cd ../4_star
-mkdir sorted_bam
+/lustre/medusa/proj/UT-TNEDU0031/software/samtools-1.4.1/samtools sort \
+earlyFlower-rep1.tiny.Aligned.out.sam \
+-o earlyFlower-rep1.tiny.sorted.bam
+```
 
-/lustre/medusa/proj/UT-TNEDU0031/software/samtools-1.4.1/samtools sort ./earlyFlower-rep1.tiny.Aligned.out.sam -o ./sorted_bam/earlyFlower-rep1.tiny.sorted.bam
+Check out how much smaller the bam file is than the sam file:
+```
+ls -lh
+```
 
-cd sorted_bam
+And finally generate an index for sorted bam file:
 
+```
 /lustre/medusa/proj/UT-TNEDU0031/software/samtools-1.4.1/samtools index earlyFlower-rep1.tiny.sorted.bam
-
-```
-Take a look at the directory `sorted_bam`
-```
-ls 
-```
-There are two files in `sorted_bam`
-```
-earlyFlower-rep1.tiny.sorted.bam
-earlyFlower-rep1.tiny.sorted.bam.bai
 ```
 
-For Windows users, used FileZilla to copy these files in your own laptop:
+This creates an index file, which ends in .bai.
+
+For Windows or Mac users, used FileZilla to copy these files in your own laptop:
 ```
 /genome/Ppersica_298_v2.0.fa
 /genome/Ppersica_298_v2.1.gene_exons.gff3
@@ -120,7 +118,7 @@ For Windows users, used FileZilla to copy these files in your own laptop:
 /analysis/4_star/sorted_bam/earlyFlower-rep1.tiny.sorted.bam.bai
 ```
 
-For Mac users, secure copy the above files by running command on your terminal:
+For adventurous (or experienced terminal) Mac users, secure copy the above files by running command on your terminal:
 ```
 scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/proj/UT-TNEDU0031/genome/Ppersica_298_v2.0.fa Desktop
 scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/proj/UT-TNEDU0031/genome/Ppersica_298_v2.1.gene_exons.gff3 Desktop
@@ -145,8 +143,8 @@ HTSeq is software to count reads that map within selected gene features. It requ
 
 First, create and enter the folder for this analysis.
 ```
-mkdir 5_htseq
-cd 5_htseq
+mkdir 05_htseq
+cd 05_htseq
 ```
 
 Then, add the HTSeq module to the environment.
