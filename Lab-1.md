@@ -43,6 +43,8 @@ FastQC analysis on each file
 /lustre/medusa/proj/UT-TNEDU0031/software/FastQC/fastqc -o . ../../raw_data/*
 ```
 
+(If all those dots are confusing, you can use an absolute path too: ```/lustre/medusa/proj/UT-TNEDU0031/software/FastQC/fastqc -o . /lustre/medusa/mstaton1/rnaseq/raw_data/*```)
+
 ## Trimming - skewer
 
 Inside **analysis** directory
