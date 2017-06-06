@@ -11,7 +11,7 @@ We need:
 -reference genome fasta: Ppersica_298_v2.0.fa   
 -annotation file GFF/GTF: Ppersica_298_v2.1.gene_exons.gff3    
 
-The reference was downloaded from [Phytozome](https://phytozome.jgi.doe.gov/pz/portal.html), and we put the peach genome v.2.0 in directory `/lustre/medusa/proj/UT-TNEDU0031/genome`
+The reference was downloaded from [Phytozome](https://phytozome.jgi.doe.gov/pz/portal.html), and we put the peach genome v.2.0 in directory `/lustre/medusa/proj/UT-TNEDU0031/genome`. Turns out peach is close enough to apricot to serve as a very good reference.
 
 If you aren't already in your project directory, go there now.
 ```
@@ -19,7 +19,7 @@ cd /lustre/medusa/$USER/rnaseq
 mkdir genomeDir
 cd genomeDir
 ```
-And now lets grab a copy of the genome fasta files and the gff files.
+And now lets get a copy of the peach genome fasta file and the gff file.
 ```
 ls /lustre/medusa/proj/UT-TNEDU0031/genome
 cp /lustre/medusa/proj/UT-TNEDU0031/genome/Ppersica_298_v2.0.fa .
