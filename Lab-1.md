@@ -153,18 +153,20 @@ wc -l *fastq
 mkdir 03_multiQC
 cd 03_multiQC
 ```
-Link output file from fastqc and skewer to current directory (03_multiQC)
+Link output file from fastqc and skewer to current directory (03_multiQC). MultiQC can use the information from both programs to create a nice report, but it needs to be able to find all the files.
 ```
 ln -s ../01_fastQC/* ./
 ls
 ln -s ../02_skewer/* ./
 ls
 ```
-multiQC analysis based on those linked file
+Now, run multiQC analysis based on those linked files.
 
 ```
 /lustre/medusa/proj/UT-TNEDU0031/software/anaconda2/bin/multiqc .
 ```
+It creates a new file ```multiqc_report.html```. To view we need to move this to our local computers. 
+
 Transfer html output to local computer using **fileZilla**
 
 - Host: ``login.beacon.nics.utk.edu``
