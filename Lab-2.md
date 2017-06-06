@@ -69,13 +69,22 @@ cd 04_star
 Now lets map the reads
 ```
 /lustre/medusa/proj/UT-TNEDU0031/software/STAR-2.5.3a/STAR \
---genomeDir ../../genome/genomeDir \
+--genomeDir /lustre/medusa/$USER/rnaseq/genomeDir \
 --readFilesIn ../02_skewer/earlyFlower-rep1.tiny.fastq-trimmed.fastq \
 --runThreadN 1 \
 --outFileNamePrefix ./earlyFlower-rep1
 ```
 
-This is slow, as we are only using one processor. If you request more processors, this can be much faster! See NICS documentation for how to do this (or ask a TA). 
+This can be slow for large files. We are only using one processor. If you request more processors, this can be much faster! See NICS documentation for how to do this (or ask a TA). 
+
+
+This creates a lot of output files, check them out with ```ls```. A brief description of each can be found in the manual. For our purposes there are two important files. First, look at the log.final.out file:
+```
+cat earlyFlower-rep1Log.final.out
+```
+
+Also, you'll notice the .sam file is much larger than the others. This is the file that holds the actual alignment information for each read.
+
 
 
 ### Generate bam for visualization
