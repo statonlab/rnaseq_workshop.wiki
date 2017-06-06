@@ -60,18 +60,24 @@ For all software, its a good idea to read the manual and see which parameters sh
 
 
 ### Map reads to genome:
-
+Lets create another analysis directory. From the analysis folder:
 ```
-mkdir 4_star
-cd 2_skewer/
+mkdir 04_star
+cd 04_star
+```
 
-../../software/STAR-2.5.3a/STAR \
+Now lets map the reads
+```
+/lustre/medusa/proj/UT-TNEDU0031/software/STAR-2.5.3a/STAR \
 --genomeDir ../../genome/genomeDir \
---readFilesIn earlyFlower-rep1.tiny.fastq-trimmed.fastq \
---runThreadN 2 \
---outFileNamePrefix ./4_star/earlyFlower-rep1.tiny.
-
+--readFilesIn ../02_skewer/earlyFlower-rep1.tiny.fastq-trimmed.fastq \
+--runThreadN 1 \
+--outFileNamePrefix ./earlyFlower-rep1
 ```
+
+This is slow, as we are only using one processor. If you request more processors, this can be much faster! See NICS documentation for how to do this (or ask a TA). 
+
+
 ### Generate bam for visualization
 
 We used samtool to convert and sorted alignment file `.sam` to a binary file `.bam`.   
