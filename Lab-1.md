@@ -30,7 +30,13 @@ cp /lustre/medusa/proj/UT-TNEDU0031/raw_data/*.tiny.fastq ./
 ls
 ```
 
-Lets explore the data a bit. How big are our files?
+Lets explore the data a bit. Does it look like a normal fastq file?
+```
+head earlyFlower-rep1.tiny.fastq
+head lateFlower-rep1.tiny.fastq
+```
+
+How big are our files?
 ```
 ls -l
 ls -lh
@@ -128,6 +134,15 @@ lateFlower-rep1.tiny.fastq.out
 ---
 
 Now that you have run the trimming, how do you know what happened? First, we can check out the output and error log, which we stored in the files ending in .out.
+```
+tail earlyFlower-rep1.tiny.fastq.out
+tail lateFlower-rep1.tiny.fastq.out
+```
+
+Lets check on the number of sequences to make sure it matches
+```
+wc -l *fastq
+```
 
 ## MultiQC analysis
 
