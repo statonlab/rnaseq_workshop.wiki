@@ -160,7 +160,7 @@ ls
 ln -s ../02_skewer/* ./
 ls
 ```
-Now, run multiQC analysis based on those linked files.
+
 
 ---
 > **Linking files? How does that work again?**
@@ -170,7 +170,7 @@ Now, run multiQC analysis based on those linked files.
 > Wonder how you figure out where a soft link is pointing? Run ```ls -l``` to see.
 ---
 
-
+Now, run multiQC analysis based on those linked files.
 
 ```
 /lustre/medusa/proj/UT-TNEDU0031/software/anaconda2/bin/multiqc .
