@@ -19,6 +19,7 @@ cd /lustre/medusa/$USER/rnaseq
 mkdir genomeDir
 cd genomeDir
 ```
+
 And now lets get a copy of the peach genome fasta file and the gff file.
 ```
 ls /lustre/medusa/proj/UT-TNEDU0031/genome
@@ -33,7 +34,7 @@ head Ppersica_298_v2.0.fa
 head Ppersica_298_v2.1.gene_exons.gff3
 ```
 
-We will use the STAR package with the mode "genomeGenerate" to create our index files.
+We will use the STAR package with the mode "genomeGenerate" to create our index files. Our peach genome is ~230Mb, takes about 10 min to get the indexes files done.
 ```
 /lustre/medusa/proj/UT-TNEDU0031/software/STAR-2.5.3a/STAR \
 --runMode genomeGenerate \
@@ -45,9 +46,17 @@ We will use the STAR package with the mode "genomeGenerate" to create our index 
 --sjdbOverhang 49
 ```
 
-For GFF3 formatted annotations we need to use --sjdbGTFtagExonParentTranscript Parent. If the annotation is in GTF format, we don't need `--sjdbGTFtagExonParentTranscript Parent`
+What do all those flags mean?
+* runMode genomeGenerate - We want to generate index files for a genome.
+* genomeDir . - We want to generate those new files in the current directory.
+* genomeFastaFiles Ppersica_298_v2.0.fa - This is the name of the fasta file that holds the genome in fasta format.
+* runThreadN 1 - Use a single thread (ie CPU core) to run this job. (Increase if you have more resources!)
+* sjdbGTFfile Ppersica_298_v2.1.gene_exons.gff3 - This is the name of the gff file that holds the gene annotations.
+* sjdbGTFtagExonParentTranscript Parent - For GFF3 formatted annotations we need to use this flag. If the annotation is in GTF format, we don't need it.
+* sjdbOverhang 49 - This should be set to read length - 1
 
-Our peach genome is ~230Mb, takes about 10 min to get the indexes files done.
+For all software, its a good idea to read the manual and see which parameters should be used for your dataset. [Here's the STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf).
+
 
 
 ### Map reads to genome:
