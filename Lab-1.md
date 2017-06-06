@@ -1,10 +1,18 @@
 # Lab 1
 In this lab, we will do the following:
+* Each student will get an interactive session on Beacon
 * Each student will navigate to their own space on the Beacon file system and set up a directory to hold our course analysis
 * Copy the data files into this directory
 * Examine the quality of the data (FastQC, MultiQC)
 * Trim the reads of adapter sequences and low quality bases (Skewer)
 
+## Interactive session
+To get your own session on Beacon, log into the head node and run this command:
+```
+qsub -I -l walltime=2:00:00
+```
+
+You can always check to see if you are on the login node by running ```uname -a```. If it returns ```beacon-login1.nics.utk.edu``` you are on the login node.
 
 ## Directory Set Up
 Change to your own location for files
@@ -44,7 +52,7 @@ How would you calculate the number of sequences from the number of lines? (What 
 mkdir analysis
 cd analysis
 ```
-*Inside* of **analysis** directory creat **01_fastQC** directory
+*Inside* of **analysis** directory create **01_fastQC** directory
 ```
 mkdir 01_fastQC
 cd 01_fastQC
@@ -80,7 +88,7 @@ mkdir 02_skewer
 cd 02_skewer
 ```
 
-Run Skewer for each fastq file with provided adapter sequences.
+Run Skewer for each fastq file with provided adapter sequences. This command will take a few minutes to run for each file, so be patient.
 
 - *earlyFlower file*
 
@@ -118,6 +126,8 @@ lateFlower-rep1.tiny.fastq.out
 > Normally, we add a backslash and newline in between each parameter or option flag, to help make it easier for the reader to see how the command is built.
 >
 ---
+
+Now that you have run the trimming, how do you know what happened? First, we can check out the output and error log, which we stored in the files ending in .out.
 
 ## MultiQC analysis
 
