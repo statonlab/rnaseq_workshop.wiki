@@ -86,11 +86,6 @@ Class ends at 11:30, but the instructors will have office hours until 12 to help
 | 9:00am | [Slides - Differential Gene Expression] | Meg Staton |
 | 9:30am | [[Lab 5]] - Differential Gene Expression | Miriam Payá Milans and Meg Staton |
 
-[[Directory set up]]
-
-[[FastQC data analysis]]
-
-[[Skewer data analysis]]
 
 [[STAR mapping]]
 
