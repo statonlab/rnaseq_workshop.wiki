@@ -96,10 +96,6 @@ Class ends at 11:30, but the instructors will have office hours until 12 to help
 
 [[HTSeq]]
 
-[[Linux Review Part - 1]]
-
-[[Linux Review Part - 2]]
-
 
 ## A thank you to our previous instructors:
 * Arkadipta Bakshi, PhD student in Genome Science and Technology
