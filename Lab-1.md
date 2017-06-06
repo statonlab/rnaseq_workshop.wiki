@@ -22,6 +22,18 @@ cp /lustre/medusa/proj/UT-TNEDU0031/raw_data/*.tiny.fastq ./
 ls
 ```
 
+Lets explore the data a bit. How big are our files?
+```
+ls -l
+ls -lh
+```
+
+How many sequences?
+```
+wc -l *fastq
+```
+How would you calculate the number of sequences from the number of lines? (What do you know about the fastq format?)
+
 ## Quality Control - fastQC
 
 *Inside* of **rnaseq** directory create a **analysis** directory
