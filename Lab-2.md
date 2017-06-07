@@ -163,9 +163,13 @@ htseq-count \
 --stranded=no \
 --type=gene \
 --idattr=ID \
-earlyFlower-rep1.tiny.Aligned.out.sam \
+../04_star/earlyFlower-rep1.tiny.Aligned.out.sam \
 ../../genomeDir/Ppersica_298_v2.1.gene_exons.gff3 \
 > earlyFlower-rep1.tiny.counts.txt 2> earlyFlower-rep1.tiny.out
 ```
 
-The result is one count file per sample.
+The result is one count file per sample. Lets check it out:
+```
+head earlyFlower-rep1.tiny.counts.txt
+tail earlyFlower-rep1.tiny.counts.txt
+```
