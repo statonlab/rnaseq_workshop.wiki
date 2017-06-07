@@ -743,7 +743,9 @@ Location”.
 
 ![wget](http://160.36.205.61:8095/sites/default/files/wget.jpg)
 
-```wget ```[```http://www.hardwoodgenomics.org/sites/default/files/gSSRs/white_ash_gssrs_v4.xlsx```](http://www.hardwoodgenomics.org/sites/default/files/gSSRs/white_ash_gssrs_v4.xlsx)
+```
+wget http://www.hardwoodgenomics.org/sites/default/files/gSSRs/white_ash_gssrs_v4.xlsx
+```
 
 ### The .bashrc file
 
