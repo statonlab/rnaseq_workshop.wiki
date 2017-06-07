@@ -89,7 +89,7 @@ At this point you would normally run each individual read file and generate the 
 
 
 ### Generate bam for visualization
-
+At this point we get a SAM (Sequence Alignment/Map) format file which is a generic format for storing large nucleotide sequence alignments. SAM Tools provide various utilities for manipulating alignments in the SAM format, including sorting, merging, and indexing. [Here is samtools manual](http://www.htslib.org/doc/samtools.html)  
 We need to use samtools to convert and sort the alignment file `.sam` to a binary file `.bam`. This is much smaller (saves space!) and easier for other software packages to quickly look up information.
 ```
 /lustre/medusa/proj/UT-TNEDU0031/software/samtools-1.4.1/samtools sort \
