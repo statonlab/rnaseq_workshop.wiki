@@ -86,12 +86,6 @@ Class ends at 11:30, but the instructors will have office hours until 12 to help
 | 9:00am | [Slides - Differential Gene Expression] | Meg Staton |
 | 9:30am | [[Lab 5]] - Differential Gene Expression | Miriam Payá Milans and Meg Staton |
 
-
-[[STAR mapping]]
-
-[[HTSeq]]
-
-
 ## A thank you to our previous instructors:
 * Arkadipta Bakshi, PhD student in Genome Science and Technology
 * Jack Davitt, Research Associate in Bioinformatics, Entomology and Plant Pathology
