@@ -204,6 +204,10 @@ Now, run multiQC analysis based on those linked files.
 ```
 It creates a new file ```multiqc_report.html```. To view we need to move this to our local computers. 
 
+## File Transfer
+You have two options. The first is FileZilla, the second is a command line method. FileZilla is more intuitive, command line more efficient (once you are familiar with it and with paths)
+
+### FileZilla
 Transfer html output to local computer using **fileZilla**. First, you will need to set up a site in the site manager. Here are the critical fields to enter
 
 - Host: ``login.beacon.nics.utk.edu``
@@ -216,3 +220,28 @@ And last (because it changes every 30 seconds):
 - Passward: ``PIN+Token``
 
 Now you can paste in the file location on the right side and drag and drop the file to your own computer. You'll probably have to type in the PIN+TOKEN a few more times.
+
+### Secure Copy
+
+Open a new terminal and do NOT log into beacon. Figure out where you are on your computer.
+```
+pwd
+```
+You want to be on your Desktop. For Apples, this will be something like this:
+```
+cd /Users/yourusername/Desktop
+```
+For Windows it might be more like
+```
+/u/mnt/c/youruseranme/Desktop
+```
+
+Once you are on your desktop, you can secure copy the files. The command scp is structured like this if you are copying from a remote location to your local machine:
+```
+scp remoteuserid@remotehost:remotefilelocation localfilelocation
+``
+
+For our file:
+```
+scp remoteuserid@login.beacon.nics.utk.edu:/lustre/medusa/mstaton1/rnaseq/analysis/03_multiqc/multiqc_report.html .
+```
