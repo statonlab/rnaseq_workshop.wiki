@@ -107,6 +107,7 @@ Run Skewer for each fastq file with provided adapter sequences. This command wil
 >& \
 earlyFlower-rep1.tiny.fastq.out
 ```
+[Skewer manual please refer to this link](https://sourceforge.net/projects/skewer/files/skewer_manual.pdf/download)
 
 - *lateFlower file*
 
