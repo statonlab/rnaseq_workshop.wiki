@@ -141,8 +141,6 @@ nano adapters.fa
 lateFlower-rep1.tiny.fastq.out
 ```
 
-**NOTE**   Inside of the output log file, we will be able to see detailed parameter information for this trimming set up. 
-
 ---
 > **Whoa, what are all those backslashes???**
 >
@@ -156,15 +154,21 @@ lateFlower-rep1.tiny.fastq.out
 >
 ---
 
-Now that you have run the trimming, how do you know what happened? First, we can check out the output and error log, which we stored in the files ending in .out.
+Now that you have run the trimming, how do you know what happened? First, we can check out the output and error information, which we stored in the files ending in .out.
 ```
 tail earlyFlower-rep1.tiny.fastq.out
 tail lateFlower-rep1.tiny.fastq.out
 ```
 
-Lets check on the number of sequences to make sure it matches
+Lets check on the number of sequences to make sure trimmed.fastq and original fastq matches
 ```
 wc -l *fastq
+```
+Inside of the output log file, we will be able to see detailed parameter information for this trimming process as well as a short summary of the trimmed reads. 
+
+A quick look at *earlyFlower-rep1.tiny.fastq-trimmed.log* log file
+```
+nano earlyFlower-rep1.tiny.fastq-trimmed.log
 ```
 
 ## MultiQC analysis
