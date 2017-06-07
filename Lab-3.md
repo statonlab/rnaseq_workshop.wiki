@@ -55,3 +55,7 @@ Now we have figured out all our parameters, so lets run the assembly software.
 This will take up to 30 minutes to run, so lets go to a presentation.
 
 ## Explore Results
+The assembled sequences will be put into a Fasta file located at ```./trinity_out_dir_copy/Trinity.fasta```.  A quick one line command to check the number of seqeunces in the file:
+```
+grep -c '^>' ./trinity_out_dir_copy/Trinity.fasta
+```
