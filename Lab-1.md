@@ -123,9 +123,9 @@ cd /lustre/medusa/proj/UT-TNEDU0031/software/
 nano adapters.fa
 ```
 
-``>&`` indicate that the outputs will be stored in **earlyFlower-rep1.tiny.fastq.out** 
+``>&`` indicate that the outputs will be stored in *earlyFlower-rep1.tiny.fastq.out*
 
-**[Detailed Skewer manual please refer to this link]**(https://sourceforge.net/projects/skewer/files/skewer_manual.pdf/download)
+[Detailed Skewer manual please refer to this link(https://sourceforge.net/projects/skewer/files/skewer_manual.pdf/download)
 
 **NOTE** Inside of the output log file, we will be able to see detailed parameter information for this trimming set up. 
 
