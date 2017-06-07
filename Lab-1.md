@@ -127,7 +127,7 @@ nano adapters.fa
 
 [Detailed Skewer manual please refer to this link](https://sourceforge.net/projects/skewer/files/skewer_manual.pdf/download)
 
-*Inside of the output log file, we will be able to see detailed parameter information for this trimming set up*. 
+**NOTE** Inside of the output log file, we will be able to see detailed parameter information for this trimming set up. 
 
 - *lateFlower file*
 
