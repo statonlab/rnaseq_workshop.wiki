@@ -111,7 +111,9 @@ earlyFlower-rep1.tiny.fastq.out
 **Parameter meaning**
 
 ``-l <integer>`` specifies the minimum read length allowed after trimming. The default value is 18.
+
 ``-o <string>`` specifies the prefix of output files.
+
 ``-x <string>`` specifies the sequence of adapter. In this case, we point the adapter sequence to **adapter.fa** fasta file
 Quick look at **adapter.fa**
 
@@ -119,6 +121,7 @@ Quick look at **adapter.fa**
 cd /lustre/medusa/proj/UT-TNEDU0031/software/
 nano adapters.fa
 ```
+
 ``>&`` indicate that the outputs will be stored in **earlyFlower-rep1.tiny.fastq.out** 
 
 [Detailed Skewer manual please refer to this link](https://sourceforge.net/projects/skewer/files/skewer_manual.pdf/download)
