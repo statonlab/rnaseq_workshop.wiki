@@ -200,8 +200,22 @@ ls
 Now, run multiQC analysis based on those linked files.
 
 ```
-/lustre/medusa/proj/UT-TNEDU0031/software/anaconda2/bin/multiqc .
+/lustre/medusa/proj/UT-TNEDU0031/software/anaconda2/bin/multiqc ./
 ```
+**NOTE** Here in this command we set the search directory to current directory with ``./``
+
+In fact, there are more parameter you can choose for flexible analysis
+
+``--ignore <filename>`` could be used to ignore files you do not want multiQC to include.
+
+``--file-list <list file>`` In this case, you can supply a file containing a list of file paths, one per row. MultiQC only search the listed files.
+
+``--name <report_name>`` specify the filename you want the report be.
+
+[Detailed parameter set up please refer to](http://multiqc.info/docs/#running-multiqc) 
+
+
+
 It creates a new file ```multiqc_report.html```. To view we need to move this to our local computers. 
 
 ## File Transfer
