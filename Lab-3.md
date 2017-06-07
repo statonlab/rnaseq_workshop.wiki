@@ -1,4 +1,4 @@
-Last year I had time to go through some slides about transcriptome assembly, but we don't have time this year. If you have follow up questions feel free to email!
+This is a very brief introduction to transcriptome assembly, I cover it more thoroughly in my full class with [this lecture](https://github.com/mestato/epp622/blob/master/Lesson16-TranscriptomeAssembly.pdf), in case you are interested in checking out the slides.
 
 ## Set Up
 We will need slightly more memory to run a de novo assembly, so lets request an interactive session with 7Gb of RAM
