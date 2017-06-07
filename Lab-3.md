@@ -25,7 +25,7 @@ Trinity needs some extra commands to set up the environment correctly to run. Yo
 ```
 The first command tells Beacon that we need to use Java version 1.8. The second command tells your shell where to find the Bowtie2 software, which Trinity will use as part of its computation.
 
-==Run==
+## Run
 Lets find out more information about the software and its parameters
 ```
   /lustre/medusa/proj/UT-TNEDU0031/software/Trinity-v2.4.0/Trinity
