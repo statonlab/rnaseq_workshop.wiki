@@ -125,8 +125,7 @@ In this case, we will use:
 * the read alignment file, which must be a sorted BAM file
 * an index file for the sorted BAM file  
 
-
-For Windows or Mac users, use FileZilla to copy these files in your own laptop. You will still have the site set up in the Site Manager of FileZilla to connect.
+To transfer the files, you have the same two options as earlier, FileZilla or scp. Here are the file locations if you are using FileZilla:
 ```
 /lustre/medusa/$USER/rnaseq/genomeDir/Ppersica_298_v2.0.fa
 /lustre/medusa/$USER/rnaseq/genomeDir/Ppersica_298_v2.1.gene_exons.gff3
@@ -134,12 +133,12 @@ For Windows or Mac users, use FileZilla to copy these files in your own laptop. 
 /lustre/medusa/$USER/rnaseq/analysis/04_star/earlyFlower-rep1.tiny.sorted.bam.bai
 ```
 
-For adventurous (or experienced terminal) Mac users, secure copy the above files by running command on your terminal:
+For secure copy, here are example commands to run on your terminal (after you have navigated to your Desktop or another location you would like the files to be):
 ```
-scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/$USER/rnaseq/genomeDir/Ppersica_298_v2.0.fa Desktop
-scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/$USER/rnaseq/genomeDir/Ppersica_298_v2.1.gene_exons.gff3 Desktop
-scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/$USER/rnaseq/analysis/04_star/earlyFlower-rep1.tiny.sorted.bam Desktop
-scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/$USER/rnaseq/analysis/04_star/earlyFlower-rep1.tiny.sorted.bam.bai Desktop
+scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/$USER/rnaseq/genomeDir/Ppersica_298_v2.0.fa .
+scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/$USER/rnaseq/genomeDir/Ppersica_298_v2.1.gene_exons.gff3 .
+scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/$USER/rnaseq/analysis/04_star/earlyFlower-rep1.tiny.sorted.bam .
+scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/$USER/rnaseq/analysis/04_star/earlyFlower-rep1.tiny.sorted.bam.bai .
 ```
 
 Now, we will visualize the mapping on IGV [download IGV](https://software.broadinstitute.org/software/igv/download):
