@@ -231,15 +231,16 @@ You want to be on your Desktop. For Apples, this will be something like this:
 ```
 cd /Users/yourusername/Desktop
 ```
+
 For Windows it might be more like
 ```
-/u/mnt/c/youruseranme/Desktop
+cd /u/mnt/c/youruseranme/Desktop
 ```
 
 Once you are on your desktop, you can secure copy the files. The command scp is structured like this if you are copying from a remote location to your local machine:
 ```
 scp remoteuserid@remotehost:remotefilelocation localfilelocation
-``
+```
 
 For our file:
 ```
