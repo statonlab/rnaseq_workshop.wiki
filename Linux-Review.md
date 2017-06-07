@@ -81,7 +81,7 @@ of a file or directory:
     directory of your working directory (“..”) or a file/directory in
     your working directory.
 
-![File Hierarchy](http://160.36.205.61:8095/sites/default/files/files_chart.jpg)
+![File Hierarchy](https://github.com/statonlab/rnaseq_workshop/blob/master/files.png?raw=true)
 
 
 ### pwd - Print Working Directory
@@ -293,7 +293,7 @@ your input to the screen. **To get out of here you may press <Ctrl> + c**
 Using ```nano FILE``` will either open a text file for editing or create it
 if it didn't exist. Some things to consider about nano are:
 
--   The version installed on Newton does not have undo/redo
+-   The version installed on Beacon does not have undo/redo
     capabilities.
 -   The **“\^”** character in nano stands for the **“Ctrl”** key.
 -   Nano has a keyboard shortcut to cut **(\^K)** and paste **(\^U)**
@@ -320,7 +320,7 @@ nano Gene_Counts.txt
 
 ### head
 
-This command will print the first 10 lines of a file to stdout and then
+This command will print the first 10 lines of a file to STDOUT and then
 return the prompt. This is useful when you would like to view the header
 of a file.
 
@@ -337,7 +337,7 @@ head -2 Gene_Counts.txt
 ### tail
 
 This command is similar to head but instead of the first 10 lines of a
-file, it will print the last 10 lines of the file to stdout. This is
+file, it will print the last 10 lines of the file to STDOUT. This is
 especially useful for viewing the most recent entries in a log or error
 file.
 
@@ -422,42 +422,41 @@ grep -r 'Tissue' *
 
 # Piping and Redirection
 
-Stdin, stdout, and stderr are I/O streams. I/O stands for input/output.
+STDIN, STDOUT, and STDERR are I/O streams. I/O stands for input/output.
 This is how you communicate with a program and how programs communicate
 with each other. When a program prompts you for information, it prints
-to stdout. When you respond to the prompt you are entering information
-into stdin. When a program or command prints results out to the
-terminal, it prints to stdout. Stderr is a special type of stream that
+to STDOUT. When you respond to the prompt you are entering information
+into STDIN. When a program or command prints results out to the
+terminal, it prints to STDOUT. Stderr is a special type of stream that
 will also be printed out to the terminal.
 
 ### Capturing Streams (I/O Redirection)
 
-Certain programs will print their output to stdout. We can **capture**
-stdout of that program and pass it to a text file.
+Certain programs will print their output to STDOUT. We can **capture**
+STDOUT of that program and pass it to a text file.
 
 ```
-cat file.txt > captured_stdout.txt
+cat SampleA.txt > SampleA_copy.txt
 ```
 
 To take full advantage of ```cat``` we can feed it multiple files and output
-their content to stdout. Enter the rhymes directory. This directory
+their content to STDOUT. Enter the rhymes directory. This directory
 contains 4 text files that each have a verse of a rhyme. We can use cat
-to print out multiple verses to stdout:
+to print out multiple verses to STDOUT:
 
 ```
 cat mary.pt1 mary.pt2
 ```
 
-Or, instead of typing the name of each file, we could use a wildcard and
-then use the ```>```&gt;</code> operator, you will overwrite whatever is
-contained in the destination file.
+Or, instead of typing the name of each file, we could use the wildcard character and
+the ```>``` operator. The `>` **overwrites** the destination file.
 
 ```
 cat mary.pt* > mary_rhyme.txt
 ```
 
-If you would like to **append** the first verse to the end of the rhyme
-use the ```>>``` operator.
+If you would like to **append** instead of overwriting,
+use the ```>>``` operator. The following command will append part 1 to the mary_rhyme.txt file.
 
 ```
 cat mary.pt1 >> mary_rhyme.txt
@@ -466,7 +465,7 @@ cat mary.pt1 >> mary_rhyme.txt
 ### Redirecting from a File
 
 If we use the ```<``` operator then we can send data the other way. We will
-read data from the file and feed it into the program via it's stdin
+read data from the file and feed it into the program via it's STDIN
 stream.
 
 ```
@@ -475,44 +474,44 @@ cat < mary_rhyme.txt
 
 ### Piping
 
-Many times it is useful to pass stdout to the stdin of another program;
+Many times it is useful to pass STDOUT to the STDIN of another program;
 it is accomplished with pipes. The program upper.py is a Python program
-that waits for a stream from stdin, converts it into an uppercase string
-and passes it to stdout. It will loop forever, so press <ctrl>+c to end
+that waits for a stream from STDIN, converts it into an uppercase string
+and passes it to STDOUT. It will loop forever, so press <ctrl>+c to end
 the program.
 
 ```
 python upper.py
 ```
 
-Instead of manually entering values into stdin on the command line, we
-can use ```cat``` to print the contents of a file to stdout followed by the
-**pipe** operator ```|``` to feed the contents of stdout as input for
-upper.py. The uppercase line will be printed to stdout.
+Instead of manually entering values into STDIN on the command line, we
+can use ```cat``` to print the contents of a file to STDOUT followed by the
+**pipe** operator ```|``` to feed the contents of STDOUT as input for
+upper.py. The uppercase line will be printed to STDOUT.
 
 ```
-cat file.txt | python upper.py
+cat mary.pt1 | python upper.py
 ```
 
 If we like, we can **capture** the output of this command in another
 file.
 
 ```
-cat file.txt | python upper.py > file_upper.txt
+cat mary.pt* | python upper.py > mary_upper.txt
 ```
 
-We can then view file_upper.txt to **confirm** that its contents are
+We can then view mary_upper.txt to **confirm** that its contents are
 uppercase.
 
 ```
-cat file_upper.txt
+cat mary_upper.txt
 ```
 
 # Transferring files
 
 ### Graphical Tools
 
-In order to transfer your files from Newton to your local machine (or
+In order to transfer your files from Beacon to your local machine (or
 vice versa), you can use **FileZilla**. Linux and OSX users also have
 the option of using a command. FileZilla is cross-platform - available
 for Windows, Linux, and OSX. FileZilla may be downloaded from this
@@ -529,20 +528,20 @@ following commands, scp, sftp, ftp, ftps. We will look at scp.
 
 This command is used much like the copy command, but instead of copying
 a file from one location on your computer to another location on your
-computer you will copy to and from Newton. To copy a file from your
-computer to Newton (while logged out) use the following syntax.
+computer you will copy to and from Beacon. To copy a file from your
+computer to Beacon (while logged out) use the following syntax.
 
 ```
 scp filename.tar.gz username@beacon.nics.utk.edu:/nics/d/home/username/linux_tutorial
 ```
 
-To copy a file from Newton to your computer, use the following syntax.
+To copy a file from Beacon to your computer, use the following syntax.
 
 ```
-scp username@beacon.nics.utk.edu:/nics/d/home/username/linux_tutorial .
+scp username@beacon.nics.utk.edu:/nics/d/home/username/linux_tutorial/copy.txt .
 ```
 
-The above command copies std.py to your current local directory “.”.
+The above command copies copy.txt to your current local directory `"."`.
 
 # Further Learning
 
@@ -573,6 +572,11 @@ there are many options available to modify the sorting mechanism.
 sort rhymes/mary.pt1
 ```
 
+Sort in descending order.
+```
+sort -r rhymes/mary.pt1
+```
+
 ### ln - Symbolic Links
 
 Symbolic links or symlinks are files that act as pointers to other
@@ -582,17 +586,17 @@ symbolic link will be reflected on the target file. This special file
 avoids copying a file multiple times.
 
 ```
-ln -s search_dir/dir1/file1.txt file1.txt
+ln -s samples/file.fasta file.fasta
 ```
 
-### stdout vs stderr
+### STDOUT vs STDERR
 
-Program output will typically be sent to stdout. Errors will typically
-be sent to stderr. This way program output can be captured with I/O
-redirection without also capturing errors. By default stderr will be
-printed to the terminal but it can also be captured like stdout. The
+Program output will typically be sent to STDOUT. Errors will typically
+be sent to STDERR. This way program output can be captured with I/O
+redirection without also capturing errors. By default STDERR will be
+printed to the terminal but it can also be captured like STDOUT. The
 Python program std.py prints two statements. One statement is printed to
-stdout and the other statement is printed to stderr. Running the script
+STDOUT and the other statement is printed to STDERR. Running the script
 without I/O redirection we see that both statements are printed to the
 terminal. To run std.py call python followed by std.py.
 
@@ -601,28 +605,28 @@ python std.py
 ```
 
 If we capture the output of the file using a redirect we find that, the
-stderr is still output to the terminal
+STDERR is still output to the terminal
 
 ```
-python std.py > stdout.txt
+python std.py > STDOUT.txt
 ```
 
-To capture both the stdout and the stderr statements to the same file,
-we add the following paramter to the command.
+Many times it will be useful to capture STDOUT in one file and STDERR in
+another file. We use the following parameters to accomplish this.
+
+```
+python std.py > STDOUT.txt 2> STDERR.log
+```
+
+To capture both the STDOUT and the STDERR statements to the same file,
+we add the following parameter to the command.
 
 ```
 python std.py > stdall.txt 2>&1
 ```
 
-Many times it will be useful to capture stdout in one file and stderr in
-another file. We use the following parameters to accomplish this.
-
-```
-python std.py > stdout.txt 2>stderr.log
-```
-
-Stdout will be captured in stdout.txt and stderr will be captured in
-stderr.log.
+STDOUT will be captured in STDOUT.txt and STDERR will be captured in
+STDERR.log.
 
 ### Compressing/Uncompressing files
 
@@ -637,6 +641,11 @@ following command.
 
 ```
 tar -cvf tarball.tar mary.pt1 mary.pt2
+```
+
+We can also provide a directory:
+```
+tar -cvf rhymes.tar rhymes
 ```
 
 The above command will create a tar file using “mary.pt1” and
@@ -655,6 +664,11 @@ tar -xvf tarball.tar
 Instead of a create parameter, this command has the following parameter:
 
 -   **x** - extract files from archive
+
+You can also list the contents of a tarball using the **-t** options as such:
+```
+tar -tf rhymes.tar
+```  
 
 Most of the time you will also want to compress your archive. To
 compress your archive add the following parameter:
@@ -688,14 +702,14 @@ like to keep the original file, use the following syntax:
 gzip -c mary_rhyme.txt > mary_rhyme.txt.gz
 ```
 
-The “c” parameter writes the zipped file to stdout. To unzip a file use
+The “c” parameter writes the zipped file to STDOUT. To unzip a file use
 the following command
 
 ```
 gzip -d mary_rhyme.txt.gz
 ```
 
-THe “d” parameter stands for decompress. You may also use the command
+The “d” parameter stands for decompress. You may also use the command
 g**un**zip.
 
 ```
@@ -823,10 +837,10 @@ The permission column defines permissions for 3 types of user:.
     of “ls -l”. In the example, members of group “staton” have read
     and/or execute permissions.
 -   The final three characters define permissions for all other users.
-    This includes everyone else on Newton.
+    This includes everyone else on Beacon.
 
 The following permissions are the default permissions when a file is
-created on Newton. The file owner has read/write permissions on the file
+created on Beacon. The file owner has read/write permissions on the file
 and everyone else (including the group) has read permission on the file.
 
 ```
