@@ -101,7 +101,6 @@ Check out how much smaller the bam file is than the sam file:
 ```
 ls -lh
 ```
-At this point you could delete the sam file to save space.
 
 And finally generate an index for sorted bam file:
 
@@ -111,7 +110,21 @@ And finally generate an index for sorted bam file:
 
 This creates an index file, which ends in .bai.
 
-For Windows or Mac users, used FileZilla to copy these files in your own laptop:
+### Visualize with IGV
+
+[IGV](https://www.broadinstitute.org/igv/) (Integrative Genomics Viewer), from the Broad Institute, is a high-performance visualization tool for interactive exploration of large, integrated genomic datasets. 
+
+It can read in different file formats, [details are available on this web page](https://www.broadinstitute.org/software/igv/RecommendedFileFormats)
+
+In this case, we will use:
+* the reference genome (peach)
+* a special index file for the reference genome
+* the annotations for the reference genome in gff3 format
+* the read alignment file, which must be a sorted BAM file
+* an index file for the sorted BAM file  
+
+
+For Windows or Mac users, use FileZilla to copy these files in your own laptop. You will still have the site set up in the Site Manager of FileZilla to connect.
 ```
 /lustre/medusa/$USER/rnaseq/genomeDir/Ppersica_298_v2.0.fa
 /lustre/medusa/$USER/rnaseq/genomeDir/Ppersica_298_v2.1.gene_exons.gff3
@@ -121,10 +134,10 @@ For Windows or Mac users, used FileZilla to copy these files in your own laptop:
 
 For adventurous (or experienced terminal) Mac users, secure copy the above files by running command on your terminal:
 ```
-scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/proj/UT-TNEDU0031/genome/Ppersica_298_v2.0.fa Desktop
-scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/proj/UT-TNEDU0031/genome/Ppersica_298_v2.1.gene_exons.gff3 Desktop
-scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/proj/UT-TNEDU0031/analysis/4_star/sorted_bam/earlyFlower-rep1.tiny.sorted.bam
-scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/proj/UT-TNEDU0031/analysis/4_star/sorted_bam/earlyFlower-rep1.tiny.sorted.bam.bai
+scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/$USER/rnaseq/genomeDir/Ppersica_298_v2.0.fa Desktop
+scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/$USER/rnaseq/genomeDir/Ppersica_298_v2.1.gene_exons.gff3 Desktop
+scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/$USER/rnaseq/analysis/04_star/earlyFlower-rep1.tiny.sorted.bam Desktop
+scp yourusername@login.beacon.nics.utk.edu:/lustre/medusa/$USER/rnaseq/analysis/04_star/earlyFlower-rep1.tiny.sorted.bam.bai Desktop
 ```
 
 Now, we will visualize the mapping on IGV [download IGV](https://software.broadinstitute.org/software/igv/download):
