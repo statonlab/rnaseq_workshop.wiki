@@ -202,7 +202,8 @@ Now, run multiQC analysis based on those linked files.
 ```
 /lustre/medusa/proj/UT-TNEDU0031/software/anaconda2/bin/multiqc ./
 ```
-**NOTE** Here in this command we set the search directory to current directory with ``./``
+**NOTE:**  Here in this command we set the search directory to current directory with ``./``
+
 
 In fact, there are more parameter you can choose for flexible analysis
 
@@ -212,7 +213,7 @@ In fact, there are more parameter you can choose for flexible analysis
 
 ``--name <report_name>`` specify the filename you want the report be.
 
-[Detailed parameter set up please refer to](http://multiqc.info/docs/#running-multiqc) 
+[Detailed parameter set up please refer to this link](http://multiqc.info/docs/#running-multiqc) 
 
 
 
