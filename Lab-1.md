@@ -160,7 +160,7 @@ tail earlyFlower-rep1.tiny.fastq.out
 tail lateFlower-rep1.tiny.fastq.out
 ```
 
-Lets check on the number of sequences to make sure trimmed.fastq and original fastq matches
+Lets check on the number of sequences to make sure it matches
 ```
 wc -l *fastq
 ```
