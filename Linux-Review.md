@@ -81,7 +81,7 @@ of a file or directory:
     directory of your working directory (“..”) or a file/directory in
     your working directory.
 
-![File Hierarchy](https://github.com/statonlab/rnaseq_workshop/blob/master/files.png?raw=true)
+[![File Hierarchy](https://github.com/statonlab/rnaseq_workshop/blob/master/files.png?raw=true)](https://github.com/statonlab/rnaseq_workshop/blob/master/files.png?raw=true)
 
 
 ### pwd - Print Working Directory
