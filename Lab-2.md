@@ -105,7 +105,8 @@ ls -lh
 And finally generate an index for sorted bam file:
 
 ```
-/lustre/medusa/proj/UT-TNEDU0031/software/samtools-1.4.1/samtools index earlyFlower-rep1.tiny.sorted.bam
+/lustre/medusa/proj/UT-TNEDU0031/software/samtools-1.4.1/samtools index \
+earlyFlower-rep1.tiny.sorted.bam
 ```
 
 This creates an index file, which ends in .bai.
