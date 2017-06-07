@@ -1,0 +1,55 @@
+Last year I had time to go through some slides about transcriptome assembly, but we don't have time this year. If you have follow up questions feel free to email!
+
+## Set Up
+We will need slightly more memory to run a de novo assembly, so lets request an interactive session with 7Gb of RAM
+```
+  qsub -I -l mem=7gb,walltime=2:00:00
+```
+
+Navigate to our directory that holds all the analyses. Lets create a folder for this analysis
+```
+  cd /lustre/medusa/$USER/rnaseq/analysis
+  mkdir 06_trinity
+  cd 06_trinity
+```
+
+And lets link to a data file
+```
+  ln -s ../02_skewer/earlyFlower-rep1.tiny.fastq-trimmed.fastq .
+```
+
+Trinity needs some extra commands to set up the environment correctly to run. You'll need to run these commands to get our install to work:
+```
+  module load java/1.8.0_45
+  PATH=$PATH:/lustre/medusa/proj/UT-TNEDU0031/software/bowtie2-2.3.2-legacy/
+```
+The first command tells Beacon that we need to use Java version 1.8. The second command tells your shell where to find the Bowtie2 software, which Trinity will use as part of its computation.
+
+==Run==
+Lets find out more information about the software and its parameters
+```
+  /lustre/medusa/proj/UT-TNEDU0031/software/Trinity-v2.4.0/Trinity
+```
+
+There are a number of required parameters
+* --seqType <string>      :type of reads: ( fa or fq )
+*  --max_memory <string>      :suggested max memory to use by Trinity where limiting can be enabled. (jellyfish, sorting, etc)
+* --single  <string>    :file of reads
+
+
+Other parameters of use?
+*--CPU <int>                     :number of CPUs to use, default: 2
+
+We only have 1 CPU each, so we'll set this as well.
+
+
+Now we have figured out all our parameters, so lets run the assembly software. 
+```
+  /lustre/medusa/proj/UT-TNEDU0031/software/Trinity-v2.4.0/Trinity \
+  --seqType fq \
+  --max_memory 7G \
+  --CPU 1 \
+  --single earlyFlower-rep1.tiny.fastq-trimmed.fastq
+```
+
+This will take up to 30 minutes to run, so lets go to a presentation.
