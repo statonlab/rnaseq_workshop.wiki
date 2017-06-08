@@ -162,16 +162,15 @@ mkdir 05_htseq
 cd 05_htseq
 ```
 
-Then, add the HTSeq module to the environment.
+HTSeq is a python script that requires a python module added to the environment to work.
 ```
-export MODULEPATH=$MODULEPATH:/lustre/medusa/whittenr/Staton/modulefiles
-module load htseq
+module load python
 ```
 
-Finally, run HTSeq. In this case, the program will count the number of reads for each gene ID present in the gff file.
+Finally, run HTSeq. With this setting, the program will count the number of reads for each gene Name present in the gff file.
 
 ```
-htseq-count \
+/lustre/medusa/proj/UT-TNEDU0031/software/HTSeq-0.7.2/scripts/htseq-count \
 --format=sam \
 --order=pos \
 --stranded=no \
