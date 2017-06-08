@@ -84,7 +84,7 @@ Class ends at 11:30, but the instructors will have office hours until 12 to help
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
 | 9:00am | [Slides - Differential Gene Expression] | Meg Staton |
-| 9:30am | [[Lab 5]] - Differential Gene Expression | Miriam Payá Milans and Meg Staton |
+| 9:30am | [Lab 5](https://github.com/statonlab/rnaseq_workshop/blob/master/deseq2/DESeq2.Rmd) - Differential Gene Expression | Miriam Payá Milans and Meg Staton |
 
 ## A thank you to our previous instructors:
 * Arkadipta Bakshi, PhD student in Genome Science and Technology
