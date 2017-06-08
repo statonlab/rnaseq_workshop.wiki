@@ -84,7 +84,7 @@ Lets get only very meaningful matches and a different output format:
 Check out the results with nano.
 
 Tab delimited output has these default columns:
-Column name| Description 
+|Column name| Description| 
 :-----:|:-----:
 qseqid|Query sequence ID
 sseqid|Subject (ie DB) sequence ID
