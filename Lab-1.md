@@ -249,7 +249,7 @@ cd /Users/yourusername/Desktop
 
 For Windows it might be more like
 ```
-cd /u/mnt/c/youruseranme/Desktop
+cd /mnt/c/Users/UserName/Desktop/
 ```
 
 Once you are on your desktop, you can secure copy the files. The command scp is structured like this if you are copying from a remote location to your local machine:
