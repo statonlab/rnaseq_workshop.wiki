@@ -49,7 +49,7 @@ How would you calculate the number of sequences from the number of lines? (What 
 
 ## Quality Control - fastQC
 
-*Inside* of **rnaseq** directory create a **analysis** directory
+*Inside* of the **rnaseq** directory, create an **analysis** directory
 
 (If you are still inside raw_data, back up with ```cd ..```)
 
@@ -57,7 +57,7 @@ How would you calculate the number of sequences from the number of lines? (What 
 mkdir analysis
 cd analysis
 ```
-*Inside* of **analysis** directory create **01_fastQC** directory
+*Inside* of the **analysis** directory create a **01_fastQC** directory
 ```
 mkdir 01_fastQC
 cd 01_fastQC
@@ -87,15 +87,15 @@ Now you still need to be able to look at these files. FastQC produces html outpu
 
 ## Trimming - skewer
 
-Inside **analysis** directory
+Inside the **analysis** directory
 ```
 mkdir 02_skewer
 cd 02_skewer
 ```
 
-Run Skewer for each fastq file with provided adapter sequences. This command will take a few minutes to run for each file, so be patient.
+Run Skewer for each fastq file using the provided adapter sequences. This command will take a few minutes to run for each file, so be patient.
 
-- *earlyFlower file*
+#### earlyFlower file
 
 ```
 /lustre/medusa/proj/UT-TNEDU0031/software/skewer/skewer \
@@ -113,22 +113,21 @@ earlyFlower-rep1.tiny.fastq.out
 
 ``-o <string>`` specifies the prefix of output files.
 
-``-x <string>`` specifies the sequence of adapter. In this case, we point the adapter sequence to **adapter.fa** fasta file
+``-x <string>`` specifies the adapter sequence. In this case, we point the adapter sequence to the fasta file **adapter.fa** 
 
-A quick look at **adapter.fa**
+Take a quick look at **adapter.fa**:
 
 ```
-cd /lustre/medusa/proj/UT-TNEDU0031/software/
-nano adapters.fa
+nano /lustre/medusa/proj/UT-TNEDU0031/software/adapter.fa
 ```
 
 ``>&`` indicate that the outputs will be stored in *earlyFlower-rep1.tiny.fastq.out*
 
-[Detailed Skewer manual please refer to this link](https://sourceforge.net/projects/skewer/files/skewer_manual.pdf/download)
+[For the detailed Skewer manual please refer to this link](https://sourceforge.net/projects/skewer/files/skewer_manual.pdf/download)
 
 
 
-- *lateFlower file*
+#### lateFlower file
 
 ```
 /lustre/medusa/proj/UT-TNEDU0031/software/skewer/skewer \
@@ -153,7 +152,7 @@ lateFlower-rep1.tiny.fastq.out
 >
 ---
 
-Now that you have run the trimming, how do you know what happened? First, we can check out the output and error information, which we stored in the files ending in .out.
+Now that you have run the trimming, how do you know what happened? First, we can check out the output and error information, which we stored in the files ending in `.out`.
 ```
 tail earlyFlower-rep1.tiny.fastq.out
 tail lateFlower-rep1.tiny.fastq.out
@@ -165,7 +164,7 @@ wc -l *fastq
 ```
 Inside of the output log file, we will be able to see detailed parameter information for this trimming process as well as a short summary of the trimmed reads. 
 
-A quick look at *earlyFlower-rep1.tiny.fastq-trimmed.log* log file
+Take a quick look at *earlyFlower-rep1.tiny.fastq-trimmed.log* log file:
 ```
 nano earlyFlower-rep1.tiny.fastq-trimmed.log
 ```
@@ -174,12 +173,12 @@ nano earlyFlower-rep1.tiny.fastq-trimmed.log
 
 [MultiQC documentation](https://github.com/ewels/MultiQC)
 
-*Inside* of **analysis** directory
+*Inside* of the **analysis** directory
 ```
 mkdir 03_multiQC
 cd 03_multiQC
 ```
-Link output file from fastqc and skewer to current directory (03_multiQC). MultiQC can use the information from both programs to create a nice report, but it needs to be able to find all the files.
+Next, we'll link the output file from fastqc and skewer to the current directory (03_multiQC). MultiQC can use the information from both programs to create a nice report, but it needs to be able to find all the files.
 ```
 ln -s ../01_fastQC/* ./
 ls
@@ -204,25 +203,24 @@ Now, run multiQC analysis based on those linked files.
 **NOTE:**  Here in this command we set the search directory to current directory with ``./``
 
 
-In fact, there are more parameter you can choose for flexible analysis
+In fact, there are more parameter you can choose:
 
-``--ignore <filename>`` could be used to ignore files you do not want multiQC to include.
+``--ignore <filename>`` can be used to ignore files you do not want multiQC to include.
 
 ``--file-list <list file>`` In this case, you can supply a file containing a list of file paths, one per row. MultiQC only search the listed files.
 
 ``--name <report_name>`` specify the filename you want the report be.
 
-[Detailed parameter set up please refer to this link](http://multiqc.info/docs/#running-multiqc) 
+[For a detailed explanation of parameter set up please refer to this link](http://multiqc.info/docs/#running-multiqc) 
 
 
-
-It creates a new file ```multiqc_report.html```. To view we need to move this to our local computers. 
+MultiQC creates a new file ```multiqc_report.html```. To view we need to move this to our local computers. 
 
 ## File Transfer
-You have two options. The first is FileZilla, the second is a command line method. FileZilla is more intuitive, command line more efficient (once you are familiar with it and with paths)
+You have two options. The first is FileZilla, the second is a command line method. FileZilla is more intuitive, command line more efficient (once you are familiar with unix).
 
 ### FileZilla
-Transfer html output to local computer using **fileZilla**. First, you will need to set up a site in the site manager. Here are the critical fields to enter
+Transfer html output to a local computer using **fileZilla**. First, you will need to set up a site in the site manager. Here are the critical fields to enter
 
 - Host: ``login.beacon.nics.utk.edu``
 - Port: 22
@@ -231,7 +229,7 @@ Transfer html output to local computer using **fileZilla**. First, you will need
 - User: ``$USER_NAME``
 
 And last (because it changes every 30 seconds):
-- Passward: ``PIN+Token``
+- Password: ``PIN+Token``
 
 Now you can paste in the file location on the right side and drag and drop the file to your own computer. You'll probably have to type in the PIN+TOKEN a few more times.
 
@@ -241,7 +239,7 @@ Open a new terminal and do NOT log into beacon. Figure out where you are on your
 ```
 pwd
 ```
-You want to be on your Desktop. For Apples, this will be something like this:
+You want to be on your Desktop. For Mac, the Desktop is typically located in your home directory.  To navigate, type
 ```
 cd /Users/yourusername/Desktop
 ```
@@ -251,7 +249,7 @@ For Windows it might be more like
 cd /mnt/c/Users/UserName/Desktop/
 ```
 
-Once you are on your desktop, you can secure copy the files. The command scp is structured like this if you are copying from a remote location to your local machine:
+Once you are on your desktop, you can secure copy the files. The command `scp` is structured like this if you are copying from a remote location to your local machine:
 ```
 scp remoteuserid@remotehost:remotefilelocation localfilelocation
 ```
