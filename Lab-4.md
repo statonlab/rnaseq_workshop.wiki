@@ -45,27 +45,27 @@ BLAST has a number of possible programs to run depending on whether you have nuc
 * protein query and nucleotide db - tblastn (includes six frame translation of db sequences)
 * protein query and protein db - blastp
 
-You can find out more about the parameters for each with the -help flag:
+You can find out more about the parameters for each with the `-help` flag:
 ```
 /lustre/medusa/proj/UT-TNEDU0031/software/ncbi-blast-2.6.0+/bin/blastp -help
 ```
 
-Now we can blast these ten peach sequences against the full set of Arabidopsis sequences. First, BLAST needs to do some pre-work (indexing) on the database file prior to searching. This helps to make the software work a lot faster. Use the makeblastdb  command:
+Now we can blast these ten peach sequences against the full set of Arabidopsis sequences. First, BLAST needs to do some pre-work (indexing) on the database file prior to searching. This helps to make the software work a lot faster. Use the `makeblastdb` command:
 ~~~
-	/lustre/medusa/proj/UT-TNEDU0031/software/ncbi-blast-2.6.0+/bin/makeblastdb -in Araport11_genes.201606.pep.fasta -dbtype prot
+/lustre/medusa/proj/UT-TNEDU0031/software/ncbi-blast-2.6.0+/bin/makeblastdb -in Araport11_genes.201606.pep.fasta -dbtype prot
 	ls
 ~~~	
 Note that this makes a lot of extra files, with the same name as the database plus new extensions (.pin, .psq, etc). To make blast work, these files, called index files, must be in the same directory as the fasta file.
 
 Now we can run the blast job. We will use blastp, which is appropriate for protein to protein comparisons.
 ~~~
-	/lustre/medusa/proj/UT-TNEDU0031/software/ncbi-blast-2.6.0+/bin/blastp -query peach10.fasta -db Araport11_genes.201606.pep.fasta -out peach10_vs_Araport11_results.txt
+/lustre/medusa/proj/UT-TNEDU0031/software/ncbi-blast-2.6.0+/bin/blastp -query peach10.fasta -db Araport11_genes.201606.pep.fasta -out peach10_vs_Araport11_results.txt
 ~~~	
 Take a look at the results in nano. Note that there can be more than one match between the query and the same subject. These are referred to as high-scoring segment pairs (HSPs).
 	
 We've used the bare minimum of parameters, but there are many to consider. To scroll through the help pages slowly
 ~~~
-	/lustre/medusa/proj/UT-TNEDU0031/software/ncbi-blast-2.6.0+/bin/blastp -help | less
+/lustre/medusa/proj/UT-TNEDU0031/software/ncbi-blast-2.6.0+/bin/blastp -help | less
 ~~~	
 To quit the less screen, press the q key.
 
@@ -84,18 +84,20 @@ Lets get only very meaningful matches and a different output format:
 Check out the results with nano.
 
 Tab delimited output has these default columns:
-* qseqid 		Query sequence ID
-* sseqid		Subject (ie DB) sequence ID
-* pident		Percent Identity across the alignment
-* length 		Alignment length
-* mismatch 	# of mismatches
-* gapopen 	Number of gap openings
-* qstart 		Start of alignment in query
-* qend 		End of alignment in query 
-* sstart 		Start of alignment in subject
-* send		End of alignment in subject
-* evalue 		E-value
-* bitscore	Bit score
+Column name| Description 
+:-----:|:-----:
+qseqid|Query sequence ID
+sseqid|Subject (ie DB) sequence ID
+pident|Percent Identity across the alignment
+length |Alignment length
+mismatch |# of mismatches
+gapopen |Number of gap openings
+qstart |Start of alignment in query
+qend |End of alignment in query 
+sstart |Start of alignment in subject
+send|End of alignment in subject
+evalue |E-value
+bitscore|Bit score
 	
 Lets run the blast again, but this time lets not have the comment lines, lets add some extra columns to the output, and lets return only the best hit for each query. 
 ```
