@@ -70,7 +70,7 @@ Class ends at 11:30, but the instructors will have office hours until 12 to help
 ### Wednesday
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
-| 9:00am | [Slides - Transcriptome Project Design] | Meg Staton |
+| 9:00am | [Slides - Transcriptome Project Design](https://github.com/statonlab/rnaseq_workshop/blob/master/4_projectDesign.pdf) | Meg Staton |
 | 9:30am | [[Lab 2]] - Read Mapping, Visualization and Quantification | Meg Staton and Jiali Yu |
 | 11:00am | [[Lab 3]] - Transcriptome Assembly | Meg Staton |
  
