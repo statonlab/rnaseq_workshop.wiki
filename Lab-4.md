@@ -85,19 +85,19 @@ Check out the results with nano.
 
 Tab delimited output has these default columns:
 |Column name| Description| 
-:-----:|:-----:
-qseqid|Query sequence ID
-sseqid|Subject (ie DB) sequence ID
-pident|Percent Identity across the alignment
-length |Alignment length
-mismatch |# of mismatches
-gapopen |Number of gap openings
-qstart |Start of alignment in query
-qend |End of alignment in query 
-sstart |Start of alignment in subject
-send|End of alignment in subject
-evalue |E-value
-bitscore|Bit score
+|:-----:|:-----:|
+|qseqid|Query sequence ID|
+|sseqid|Subject (ie DB) sequence ID|
+|pident|Percent Identity across the alignment|
+|length |Alignment length|
+|mismatch |# of mismatches|
+|gapopen |Number of gap openings|
+|qstart |Start of alignment in query|
+|qend |End of alignment in query |
+|sstart |Start of alignment in subject|
+|send|End of alignment in subject|
+|evalue |E-value|
+|bitscore|Bit score|
 	
 Lets run the blast again, but this time lets not have the comment lines, lets add some extra columns to the output, and lets return only the best hit for each query. 
 ```
