@@ -35,6 +35,9 @@ head earlyFlower-rep1.tiny.fastq
 head lateFlower-rep1.tiny.fastq
 ```
 
+[Here is a quick refresher](http://www.bradfordcondon.com/2017/05/14/fastq_format_explained/) on fastq format if you need it.
+
+
 How big are our files?
 ```
 ls -l

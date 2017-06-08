@@ -1,5 +1,5 @@
 # BLAST
-BLAST is one of the most common bioinformatic tools out there, and many biology students learn to run BLAST for individual or small sets of sequences via a web interface. You can scale up your BLAST runs significantly on an HPC.
+BLAST is one of the most common bioinformatic tools out there, and many biology students learn to run BLAST for individual or small sets of sequences via a web interface: [you can find a quick overview of web BLAST here](http://www.bradfordcondon.com/2017/05/03/remoteBlast/). You can scale up your BLAST runs significantly on an HPC.  Most wet-lab scientists use NCBI's web-based BLAST:  
 
 ## Get data
 
