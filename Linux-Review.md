@@ -64,7 +64,7 @@ of the command followed by “--help” (for some programs “-h” also works).
 # File System Navigation
 
 In linux, all files are gathered into directories. The first or top
-directory is called **root** and is specified by the “/” symbol. All
+directory is called **root** and is specified by the '/' symbol. All
 other “/” indicate a relationship between a parent directory and a child
 directory or file. There are two path types for specifying the location
 of a file or directory:
