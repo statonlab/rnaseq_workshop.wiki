@@ -1,5 +1,16 @@
-The Command Line
-----------------
+# Table of Contents:
+
+1. [The Command Line](#the-command-line)
+2. [File System Navigation](#file-system-navigation)
+3. [File Manipulation](#file-manipulation)
+4. [Create and View Files](#create-and-view-files)
+5. [Searching and Wildcards](#searching-and-wildcards)
+6. [Piping and Redirection](#piping-and-redirection)
+7. [Transferring Files](#transferring-files)
+8. [Further Learning](#further-learning)
+
+
+# The Command Line
 
 The **command-line interface** is a traditional way of interacting with
 a computer, using only a keyboard; pointing devices such as a mouse are
@@ -40,45 +51,42 @@ ls -lh
 -   Long option keywords (rather than keyword letters) are preceded by
     two hyphens. They cannot be ganged together without separating
     whitespace. An option argument (if any) can be separated by either
-    whitespace or a single “=” (equal sign) character.
+    whitespace or a single `=` (equal sign) character.
 
 ```
 ls --help
 ```
 
 In many programs you can print the usage explanation by typing the name
-of the command followed by “--help” (for some programs “-h” also works).
+of the command followed by `--help` (for some programs `-h` also works).
 
-File System Navigation
-----------------------
 
+# File System Navigation
 
 In linux, all files are gathered into directories. The first or top
-directory is called **root** and is specified by the “/” symbol. All
-other “/” indicate a relationship between a parent directory and a child
+directory is called **root** and is specified by the `/` symbol. All
+other `/` indicate a relationship between a parent directory and a child
 directory or file. There are two path types for specifying the location
 of a file or directory:
 
 -   With the **absolute path** you can refer to any file or directory in
-    linux by starting with the “/” symbol (root) and then listing
-    children directories separated by “/” until you reach your file or
-    directory. Note that only an “/” at the beginning of a path
+    linux by starting with the `/` symbol (root) and then listing
+    children directories separated by `/` until you reach your file or
+    directory. Note that only an `/` at the beginning of a path
     specifies the root.
 -   With a **relative path** you may reference any other file or
     directory relative to your **working directory** (the directory you
     are currently “in”). When using a relative path, you will not start
-    your reference with the “/” symbol but with either the parent
-    directory of your working directory (“..”) or a file/directory in
+    your reference with the `/` symbol but with either the parent
+    directory of your working directory (`..`) or a file/directory in
     your working directory.
 
-![File Hierarchy](http://160.36.205.61:8095/sites/default/files/files_chart.jpg)
-
-In the above diagram, the user is located in the `/nics` directory.  The tree in the middle shows organization of two sets of folders, one starting with `nics` and the other with `lusture`.  The lefthand column shows the relative and absolute path to each folder in the `nics` directory; the righthand column is the same for folders in the `lusture` directory.  Note that folders can have the same name (`NetID` at the bottom) if they have unique paths.
+[![File Hierarchy](https://github.com/statonlab/rnaseq_workshop/blob/master/files.png?raw=true)](https://github.com/statonlab/rnaseq_workshop/blob/master/files.png?raw=true)
 
 
 ### pwd - Print Working Directory
 
-When you first log into Newton, you will be dropped into your home
+When you first log into Beacon, you will be dropped into your home
 directory. To view your location in the directory structure type the
 following command:
 
@@ -94,6 +102,7 @@ look like the following:
 /nics/d/home/username
 ```
 
+This directory only has a storage capacity of 2Gb. We'll actually want to use a different directory to complete the course work. We'll learn to switch directories in a little while.
 
 ### ls - List Directory
 
@@ -104,21 +113,19 @@ working directory type the following command:
 ls
 ```
 
-When you first log in into newton, the command should return nothing.
-After you completed the homework, you should see the files you
-generated.
+When you first log in into beacon, the command should return nothing. You haven't created any files yet.
 
 ### cd - Change Directory
 
 File system navigation is achieved using the command ```cd```. This stands
-for **C**hange **D**irectory. The command “cd” followed by “..” tells cd
+for **C**hange **D**irectory. The command `cd` followed by `..` tells cd
 to enter the parent directory.
 
 ```
 cd ..
 ```
 
-When “cd ..” is used in the user directory, we will leave the user
+When `cd ..` is used in the user directory, we will leave the user
 directory and enter the home directory:
 **from** ```/nics/d/home/username``` **to** ```/nics/d/home```. If we use the ```ls```
 command in the home directory we should see the user directories of all
@@ -129,27 +136,34 @@ directory type:
 cd username
 ```
 
-As long as you know the file path, you can access any directory with `cd`.
+As long as you know the file path, you can access any directory with cd.
 Using relative paths, you can also navigate to a parent directory and
 enter another of its child directories; for example ```cd ../username```. If
 you know the absolute path to the directory, you can type it directly;
 for example ```cd /nics```. A shortcut to return to your home directory is
 to type ```cd``` without any arguments.
 
+Beacon home directories are limited to 2Gb in size. For this course we are instead
+going to use the medusa directory, where there is a lot more room for files (although 
+beware when doing real research, none of this storage has back ups!).
+
+```
+cd /lustre/medusa/username
+```
+
 ### Tab Complete
 
-On the command line, type ```cd /ni``` and then hit tab. This will “tab
-complete” the word “nics”. You can try with the rest of folders in the
+On the command line, type ```cd /lu``` and then hit tab. This will “tab
+complete” the word “lustre”. You can try with the rest of folders in the
 command:
 
 ```
-cd /nics/d/home/username
+cd /lustre/medusa/username
 ```
 
 Tab complete will save time when navigating and searching for files.
 
-File Manipulation
------------------
+# File Manipulation
 
 ### mkdir - Make Directory
 
@@ -158,16 +172,19 @@ and enter it:
 
 ```
 mkdir linux_tutorial
+```
+You can make sure the directory now exists by listing the contents:
+```
+ls
+```
+Now you can actually move into the directory using cd:
+```
 cd linux_tutorial
 ```
 
 This will create a child directory in your current directory. For
-instance if you were in ```/nics/d/home/username``` you will have created the
-directory:
-
-```
-/nics/d/home/username/linux_tutorial
-```
+instance if you were in ```/lustre/medusa/username``` you will have created the
+directory ```/lustre/medusa/username/linux_tutorial```.
 
 
 Note that you can also create a directory using an absolute path. For
@@ -175,81 +192,83 @@ instance you could have created the same directory with the following
 command from any directory:
 
 ```
-mkdir /nics/d/home/username/linux_tutorial
+mkdir /lustre/medusa/username/linux_tutorial
 ```
 
 ### cp - Copy
-
-We will use ```cp``` to copy files from the rnaseq folder to the directory
-we just created. The command usage is ```cp [OPTION] SOURCE DEST```, where `SOURCE` is the file to be copied and `DEST` is where it will go. First,
-view the files in the linux_tutorial directory of the rnaseq folder
+We have created a folder on the Beacon system that holds our class materials. Lets practice copying files from this location into your own space. We will use ```cp``` command to copy files from the course folder to the directory
+we just created. The command usage is ```cp [OPTION] SOURCE DEST```. First,
+view the files in the linux_tutorial directory of the course folder
 using its *absolute path*.
 
 ```
-ls /lustre/projects/rnaseq_ws/linux_tutorial
+ls /lustre/medusa/proj/UT-TNEDU0031
 ```
 
 To **copy a single file** from one directory to the one we're in, using
-```.``` as the `DEST` tells cp to use the working directory as destination.
+```.``` tells cp to use the working directory as destination.
 
 ```
-cp /lustre/projects/rnaseq_ws/linux_tutorial/file.txt .
+cp /lustre/medusa/proj/UT-TNEDU0031/linux_tutorial/gene_counts.txt .
 ```
 
 To make a copy of a file in the **same directory**, type:
 
 ```
-cp file.txt file_copy.txt
+cp gene_counts.txt gene_counts_copy.txt
 ```
 
-To **copy a directory**, the command requires the recursive option ```-r```.  The recursive option tells the program to include all subdirectories.
+To **copy a directory**, the command requires the recursive option ```-r```.
 
 ```
-cp -r /lustre/projects/rnaseq_ws/linux_tutorial/rhymes/ . 
+cp -r /lustre/medusa/proj/UT-TNEDU0031/linux_tutorial/samples/ .
 ```
 
 To copy all the contents from the source directory at once, the
-[wildcard](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review-Part---2#searching-and-wildcards "wikilink") character ```*``` selects all files in the specified directory, and, with the `-r` option, all files within subdirectories as well. 
+[wildcard](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review-Part---2#searching-and-wildcards "wikilink") character ```*``` selects all files and child directories in it.
 
 ```
-cp -r /lustre/projects/rnaseq_ws/linux_tutorial/* .
+cp /lustre/medusa/proj/UT-TNEDU0031/linux_tutorial/samples/* .
 ```
 
 ### mv - Move
 
-There may be times where instead of copying the file in the current
-directory, you would like to move it to another directory. In these situations, you can
-use the command:
+There may be time where instead of copying the file in the current
+directory, you would like to move it to another directory. Then, you can
+use the mv command. In this example we will move the gene_counts_copy.txt file 
+from the current directory to the samples directory:
 
 ```
-mv textfile.txt directory/
+mv gene_counts_copy.txt samples/
 ```
 
 The ```mv``` command may also be used to **rename** a file. For example and
 using the *relative path*:
 
 ```
-mv directory/textfile.txt directory/textfile_new_name.txt
+mv gene_counts.txt Gene_Counts.txt
 ```
-
-When moving a **directory**, use ```mv -r```.
 
 ### rm - Remove
 
-To permanently **delete a file** use the following command.
+To permanently **delete a file** use the rm command.
 
 ```
-rm delete_dir/delete_file.txt
+ls samples
+rm samples/gene_counts_copy.txt
+ls samples
 ```
 
-To **delete a directory** you must add the recursive (-r) option.
+To **delete a directory** that has contents you must add the recursive (-r) option.
 
 ```
-rm -r delete_dir
+mkdir temp
+ls
+rm -r temp
+ls
 ```
 
-Create and View Files
----------------------
+# Create and View Files
 
 ### cat - Concatenate
 
@@ -257,33 +276,33 @@ This command will output all the contents of a file to the screen. It is
 most useful when you would like to combine files to one another.
 
 ```
-cat file.txt
+cat Gene_Counts.txt
 ```
 
-If you accidentally run `cat` without giving it a command line argument
+If you accidentally run cat without giving it a command line argument
 you will notice that the cursor moves to the next line and then nothing
 happens. Because we didn't specify a file, cat instead reads from
 something called STDIN ([Piping and
-redirection](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review-Part---2#piping-and-redirection "wikilink")) which defaults to the
-keyboard. If you type something then hit <enter> you will see `cat` mirror
-your input to the screen. To get out of here you may press *Ctrl + c*
-which is the universal signal for Cancel in Linux.
+redirection](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review#piping-and-redirection "wikilink")) which defaults to the
+keyboard. If you type something then hit <enter> you will see cat mirror
+your input to the screen. **To get out of here you may press <Ctrl> + c**
+**which is the universal signal for Cancel in Linux.**
 
 ### nano - Simple text editing
 
 Using ```nano FILE``` will either open a text file for editing or create it
-if it didn't exist. Some things to consider about `nano` are:
+if it didn't exist. Some things to consider about nano are:
 
--   The version installed on Newton does not have undo/redo
+-   The version installed on Beacon does not have undo/redo
     capabilities.
--   The `\^` character in nano stands for the **“Ctrl”** key.
+-   The **“\^”** character in nano stands for the **“Ctrl”** key.
 -   Nano has a keyboard shortcut to cut **(\^K)** and paste **(\^U)**
     lines. After you cut a line and move it onto the clipboard (buffer),
     you can paste it multiple times. You can also use the copy/paste
     functionalities of your terminal, copying the selected fragment and
     pasting it under the cursor.
 -   To use the cursor in nano type **```nano -m FILE```**.
-    -   When you run nano with the `-m` option you can make a selection
+    -   When you run nano with the -m command you can make a selection
         of text by double clicking on a letter and then single clicking
         on another letter. You may then cut/paste the text. To end
         selection mode, double click on a different letter.
@@ -294,33 +313,39 @@ if it didn't exist. Some things to consider about `nano` are:
 -   When you exit **(\^X)** without first saving you will be prompted to
     save or discard changes.
 
+Lets practice
+```
+nano Gene_Counts.txt
+```
+
 ### head
 
-This command will print the first 10 lines of a file to stdout and then
+This command will print the first 10 lines of a file to STDOUT and then
 return the prompt. This is useful when you would like to view the header
 of a file.
 
 ```
-head rhymes/mary.pt1
+head Gene_Counts.txt
 ```
 
-You can modify the number of printed lines with the `-n` option.
+You can modify the number of printed lines with the -n argument.
 
 ```
-head -2 rhymes/mary.pt2
+head -2 Gene_Counts.txt
 ```
 
 ### tail
 
 This command is similar to head but instead of the first 10 lines of a
-file, it will print the last 10 lines of the file to stdout. This is
+file, it will print the last 10 lines of the file to STDOUT. This is
 especially useful for viewing the most recent entries in a log or error
 file.
 
 ```
-tail rhymes/mary.pt3
-```Searching and Wildcards
------------------------
+tail Gene_Counts.txt
+```
+
+# Searching and Wildcards
 
 ### Finding a file
 
@@ -333,16 +358,14 @@ If you know the exact name of the file you would like to locate, you can
 use the following code:
 
 ```
-find /nics/d/home/username -name findme.txt
+find -name SampleA.txt
 ```
 
-Here, you prompt `find` to search for the file named “findme.txt”
-(argument for the command option `-name`) in the PATH `/data/home/NetID` and
-any child directories. To indicate the directory you are currently in,
-you can use either a ```.``` or nothing as PATH.
+Here, you indicate “find” to search for the file named “findme.txt”
+(argument for the command option -name) in the current directory and
+any child directories. 
 
 ### Wildcards
-
 
 The star wildcard character ```*``` can be used to represent zero
 characters, all single characters or any string when you don't know what
@@ -351,7 +374,7 @@ question mark ```?``` is used as a wildcard character in shell commands to
 represent exactly one character.
 
 For example, if you are looking for a text file with the extension
-`.txt`, the following command will return all text files in the current
+“.txt”, the following command will return all text files in the current
 and all children directories:
 
 ```
@@ -363,7 +386,7 @@ search for a file with the word “find” in the file name, use the
 following command:
 
 ```
-find . -name '*filename*'
+find . -name '*amp*'
 ```
 
 Note that this is **case sensitive**. searching for “filename” will not
@@ -379,78 +402,61 @@ specified in PATTERN.
 To search for text in a **single file** use the following syntax:
 
 ```
-grep text file.txt
-```
-Grep can also be used in **multiple files**.
-
-```
-grep text mary*
+grep 'Leaf' SampleA.txt
 ```
 
-To search for a **phrase** add quotation marks around the phrase:
+Grep can also be used in **multiple files**. To search for a **phrase**
+add quotation marks around the phrase:
 
 ```
-grep 'the lamb' rhymes/mary.pt1
+grep 'Tissue' *
 ```
 
-To print every line which does **not match** the pattern use `-v`:
-
-```
-grep -v Mary rhymes/mary.pt1
-```
 
 To search for a word or phrase in all files in the current **directory**
 and all children directories use the following:
 
 ```
-grep -r 'Waldo' search_dir 
+grep -r 'Tissue' *
 ```
 
-Grep can also be used to search for text in a file stream (see [Piping](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review-Part---2#piping-and-redirection)).
+# Piping and Redirection
 
-```
-ls | grep file
-```
-
-Piping and Redirection
-----------------------
-
-Stdin, stdout, and stderr are I/O streams. I/O stands for input/output.
+STDIN, STDOUT, and STDERR are I/O streams. I/O stands for input/output.
 This is how you communicate with a program and how programs communicate
 with each other. When a program prompts you for information, it prints
-to `stdout`. When you respond to the prompt you are entering information
-into `stdin`. When a program or command prints results out to the
-terminal, it prints to stdout. Stderr is a special type of stream that
+to STDOUT. When you respond to the prompt you are entering information
+into STDIN. When a program or command prints results out to the
+terminal, it prints to STDOUT. Stderr is a special type of stream that
 will also be printed out to the terminal.
 
 ### Capturing Streams (I/O Redirection)
 
-Certain programs will print their output to stdout. We can **capture** the
-stdout of that program and pass it to a text file.
+Certain programs will print their output to STDOUT. We can **capture**
+STDOUT of that program and pass it to a text file.
 
 ```
-cat file.txt > captured_stdout.txt
+cat SampleA.txt > SampleA_copy.txt
 ```
 
 To take full advantage of ```cat``` we can feed it multiple files and output
-their content to stdout. Enter the rhymes directory. This directory
+their content to STDOUT. Enter the rhymes directory. This directory
 contains 4 text files that each have a verse of a rhyme. We can use cat
-to print out multiple verses to stdout:
+to print out multiple verses to STDOUT:
 
 ```
 cat mary.pt1 mary.pt2
 ```
 
-Or, instead of typing the name of each file, we could use a wildcard and
-then use the ```>```&gt;</code> operator, you will overwrite whatever is
-contained in the destination file.
+Or, instead of typing the name of each file, we could use the wildcard character and
+the ```>``` operator. The `>` **overwrites** the destination file.
 
 ```
 cat mary.pt* > mary_rhyme.txt
 ```
 
-If you would like to **append** the first verse to the end of the rhyme
-use the ```>>``` operator.
+If you would like to **append** instead of overwriting,
+use the ```>>``` operator. The following command will append part 1 to the mary_rhyme.txt file.
 
 ```
 cat mary.pt1 >> mary_rhyme.txt
@@ -459,7 +465,7 @@ cat mary.pt1 >> mary_rhyme.txt
 ### Redirecting from a File
 
 If we use the ```<``` operator then we can send data the other way. We will
-read data from the file and feed it into the program via its stdin
+read data from the file and feed it into the program via it's STDIN
 stream.
 
 ```
@@ -468,45 +474,44 @@ cat < mary_rhyme.txt
 
 ### Piping
 
-Many times it is useful to pass stdout to the stdin of another program;
-this is accomplished with pipes. The program `upper.py` is a Python program
-that waits for a stream from stdin, converts it into an uppercase string
-and passes it to stdout. It will loop forever, so press ctrl+c to end
+Many times it is useful to pass STDOUT to the STDIN of another program;
+it is accomplished with pipes. The program upper.py is a Python program
+that waits for a stream from STDIN, converts it into an uppercase string
+and passes it to STDOUT. It will loop forever, so press <ctrl>+c to end
 the program.
 
 ```
 python upper.py
 ```
 
-Instead of manually entering values into stdin on the command line, we
-can use ```cat``` to print the contents of a file to stdout followed by the
-**pipe** operator ```|``` to feed the contents of stdout as input for
-upper.py. The uppercase line will be printed to stdout.
+Instead of manually entering values into STDIN on the command line, we
+can use ```cat``` to print the contents of a file to STDOUT followed by the
+**pipe** operator ```|``` to feed the contents of STDOUT as input for
+upper.py. The uppercase line will be printed to STDOUT.
 
 ```
-cat file.txt | python upper.py
+cat mary.pt1 | python upper.py
 ```
 
 If we like, we can **capture** the output of this command in another
 file.
 
 ```
-cat file.txt | python upper.py > file_upper.txt
+cat mary.pt* | python upper.py > mary_upper.txt
 ```
 
-We can then view file_upper.txt to **confirm** that its contents are
+We can then view mary_upper.txt to **confirm** that its contents are
 uppercase.
 
 ```
-cat file_upper.txt
+cat mary_upper.txt
 ```
 
-Transferring files to/from Newton
----------------------------------
+# Transferring files
 
 ### Graphical Tools
 
-In order to transfer your files from Newton to your local machine (or
+In order to transfer your files from Beacon to your local machine (or
 vice versa), you can use **FileZilla**. Linux and OSX users also have
 the option of using a command. FileZilla is cross-platform - available
 for Windows, Linux, and OSX. FileZilla may be downloaded from this
@@ -517,36 +522,35 @@ for Windows, Linux, and OSX. FileZilla may be downloaded from this
 ### Command Line (Linux/OSX)
 
 An alternative to the graphical file browsers for Linux and OSX are the
-following commands: `scp, sftp, ftp,` and `ftps`. We will look at `scp`.
+following commands, scp, sftp, ftp, ftps. We will look at scp.
 
 #### scp - Secure Copy
 
 This command is used much like the copy command, but instead of copying
 a file from one location on your computer to another location on your
-computer you will copy to and from Newton. To copy a file from your
-computer to Newton (while logged out) use the following syntax.
+computer you will copy to and from Beacon. To copy a file from your
+computer to Beacon (while logged out) use the following syntax.
 
 ```
 scp filename.tar.gz username@beacon.nics.utk.edu:/nics/d/home/username/linux_tutorial
 ```
 
-To copy a file from Newton to your computer, use the following syntax.
+To copy a file from Beacon to your computer, use the following syntax.
 
 ```
-scp username@beacon.nics.utk.edu:/nics/d/home/username/linux_tutorial .
+scp username@beacon.nics.utk.edu:/nics/d/home/username/linux_tutorial/copy.txt .
 ```
 
-The above command copies `std.py` to your current local directory “.”.
+The above command copies copy.txt to your current local directory `"."`.
 
-Further Learning
-----------------
+# Further Learning
 
 ### wc - Word Count
 
 wc stands for word count and it does just that (as well as characters
-and lines). By default it will give a count of all 3 but using command
-line options we may limit it to just what we are after. `-l` gives lines
-only, `-w` gives words and `-m` gives characters.
+and lines. By default it will give a count of all 3 but using command
+line options we may limit it to just what we are after. -l gives lines
+only, -w gives words and -m gives characters.
 
 ```
 wc -l rhymes/mary_rhyme.txt
@@ -561,11 +565,16 @@ grep '>' file.fasta | wc -l
 
 ### sort
 
-Sort will sort its input. By default it will sort alphabetically but
+Sort will sort it's input. By default it will sort alphabetically but
 there are many options available to modify the sorting mechanism.
 
 ```
 sort rhymes/mary.pt1
+```
+
+Sort in descending order.
+```
+sort -r rhymes/mary.pt1
 ```
 
 ### ln - Symbolic Links
@@ -577,17 +586,17 @@ symbolic link will be reflected on the target file. This special file
 avoids copying a file multiple times.
 
 ```
-ln -s search_dir/dir1/file1.txt file1.txt
+ln -s samples/file.fasta file.fasta
 ```
 
-### stdout vs stderr
+### STDOUT vs STDERR
 
-Program output will typically be sent to stdout. Errors will typically
-be sent to stderr. This way program output can be captured with I/O
-redirection without also capturing errors. By default stderr will be
-printed to the terminal but it can also be captured like stdout. The
+Program output will typically be sent to STDOUT. Errors will typically
+be sent to STDERR. This way program output can be captured with I/O
+redirection without also capturing errors. By default STDERR will be
+printed to the terminal but it can also be captured like STDOUT. The
 Python program std.py prints two statements. One statement is printed to
-stdout and the other statement is printed to stderr. Running the script
+STDOUT and the other statement is printed to STDERR. Running the script
 without I/O redirection we see that both statements are printed to the
 terminal. To run std.py call python followed by std.py.
 
@@ -596,28 +605,28 @@ python std.py
 ```
 
 If we capture the output of the file using a redirect we find that, the
-stderr is still output to the terminal
+STDERR is still output to the terminal
 
 ```
-python std.py > stdout.txt
+python std.py > STDOUT.txt
 ```
 
-To capture both the stdout and the stderr statements to the same file,
-we add the following paramter to the command.
+Many times it will be useful to capture STDOUT in one file and STDERR in
+another file. We use the following parameters to accomplish this.
+
+```
+python std.py > STDOUT.txt 2> STDERR.log
+```
+
+To capture both the STDOUT and the STDERR statements to the same file,
+we add the following parameter to the command.
 
 ```
 python std.py > stdall.txt 2>&1
 ```
 
-Many times it will be useful to capture stdout in one file and stderr in
-another file. We use the following parameters to accomplish this.
-
-```
-python std.py > stdout.txt 2>stderr.log
-```
-
-Stdout will be captured in stdout.txt and stderr will be captured in
-stderr.log.
+STDOUT will be captured in STDOUT.txt and STDERR will be captured in
+STDERR.log.
 
 ### Compressing/Uncompressing files
 
@@ -626,12 +635,17 @@ file tag.
 
 #### tar
 
-The `tar` command creates an uncompressed archive of files. Tar is derived
+The tar command creates an uncompressed archive of files. Tar is derived
 from “tape archive”. To tar a group of files or a directory type the
 following command.
 
 ```
 tar -cvf tarball.tar mary.pt1 mary.pt2
+```
+
+We can also provide a directory:
+```
+tar -cvf rhymes.tar rhymes
 ```
 
 The above command will create a tar file using “mary.pt1” and
@@ -651,6 +665,11 @@ Instead of a create parameter, this command has the following parameter:
 
 -   **x** - extract files from archive
 
+You can also list the contents of a tarball using the **-t** options as such:
+```
+tar -tf rhymes.tar
+```  
+
 Most of the time you will also want to compress your archive. To
 compress your archive add the following parameter:
 
@@ -669,7 +688,7 @@ tar -zxvf tarball.tar.gz
 #### gzip
 
 You may also come across files that have a “.gz” file tag but not the
-“.tar” extension. This type of file can be created and opened with `gzip`.
+“.tar” extension. This type of file can be created and opened with gzip.
 To create a .gz file with gzip type the following command:
 
 ```
@@ -683,14 +702,14 @@ like to keep the original file, use the following syntax:
 gzip -c mary_rhyme.txt > mary_rhyme.txt.gz
 ```
 
-The `c` parameter writes the zipped file to stdout. To unzip a file use
+The “c” parameter writes the zipped file to STDOUT. To unzip a file use
 the following command
 
 ```
 gzip -d mary_rhyme.txt.gz
 ```
 
-THe `d` parameter stands for decompress. You may also use the command
+The “d” parameter stands for decompress. You may also use the command
 g**un**zip.
 
 ```
@@ -710,7 +729,7 @@ or
 gunzip -c mary_rhyme.txt.gz > mary_rhyme.txt
 ```
 
-You may zip a directory if you use the recursive parameter `-r`.
+You may zip a directory if you use the recursive parameter (-r).
 
 ```
 gzip -r directory
@@ -724,7 +743,9 @@ Location”.
 
 ![wget](http://160.36.205.61:8095/sites/default/files/wget.jpg)
 
-```wget ```[```http://www.hardwoodgenomics.org/sites/default/files/gSSRs/white_ash_gssrs_v4.xlsx```](http://www.hardwoodgenomics.org/sites/default/files/gSSRs/white_ash_gssrs_v4.xlsx)
+```
+wget http://www.hardwoodgenomics.org/sites/default/files/gSSRs/white_ash_gssrs_v4.xlsx
+```
 
 ### The .bashrc file
 
@@ -736,8 +757,8 @@ reach your home directory by typing the command.
 cd
 ```
 
-Any file that begins with a `.` is a "hidden" file. To view hidden files,
-use the all parameter `-a` with ls.
+Any file that begins with a “.” is a "hidden file. To view hidden files,
+use the all parameter “-a” with ls.
 
 ```
 ls -la 
@@ -753,7 +774,7 @@ nano .bashrc
 
 The alias allows you to customize a command. The following aliases
 overwrite the default commands for rm, cp, and mv. The aliases add the
-interactive parameter `-i`. The interactive parameter requires you to
+interactive parameter “-i”. The interactive parameter requires you to
 confirm whenever you overwrite or delete a file.
 
 ```
@@ -770,8 +791,8 @@ quotations. You can also specify variables in the .bashrc.
 export variable='This is a variable'
 ```
 
-To call a variable, put a `$` in front of the variable name. To view a
-variable you can use the `echo` command.
+To call a variable, put a “\$” in front of the variable name. To view a
+variable you can use the “echo” command.
 
 ```
 echo $variable
@@ -792,7 +813,7 @@ after the file has been sourced will have the changes.
 ### chmod - Change Mode (permissions)
 
 File permissions control who has access to a file. You can view file
-permissions using the ls command and the `-l` command line argument
+permissions using the “ls” command and the “-l” command line argument
 (long listing format).
 
 ```
@@ -818,10 +839,10 @@ The permission column defines permissions for 3 types of user:.
     of “ls -l”. In the example, members of group “staton” have read
     and/or execute permissions.
 -   The final three characters define permissions for all other users.
-    This includes everyone else on Newton.
+    This includes everyone else on Beacon.
 
 The following permissions are the default permissions when a file is
-created on Newton. The file owner has read/write permissions on the file
+created on Beacon. The file owner has read/write permissions on the file
 and everyone else (including the group) has read permission on the file.
 
 ```
