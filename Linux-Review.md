@@ -51,14 +51,14 @@ ls -lh
 -   Long option keywords (rather than keyword letters) are preceded by
     two hyphens. They cannot be ganged together without separating
     whitespace. An option argument (if any) can be separated by either
-    whitespace or a single “=” (equal sign) character.
+    whitespace or a single `=` (equal sign) character.
 
 ```
 ls --help
 ```
 
 In many programs you can print the usage explanation by typing the name
-of the command followed by “--help” (for some programs “-h” also works).
+of the command followed by `--help` (for some programs `-h` also works).
 
 
 # File System Navigation
