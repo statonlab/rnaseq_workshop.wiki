@@ -64,21 +64,21 @@ of the command followed by “--help” (for some programs “-h” also works).
 # File System Navigation
 
 In linux, all files are gathered into directories. The first or top
-directory is called **root** and is specified by the '/' symbol. All
-other “/” indicate a relationship between a parent directory and a child
+directory is called **root** and is specified by the `/` symbol. All
+other `/` indicate a relationship between a parent directory and a child
 directory or file. There are two path types for specifying the location
 of a file or directory:
 
 -   With the **absolute path** you can refer to any file or directory in
-    linux by starting with the “/” symbol (root) and then listing
-    children directories separated by “/” until you reach your file or
-    directory. Note that only an “/” at the beginning of a path
+    linux by starting with the `/` symbol (root) and then listing
+    children directories separated by `/` until you reach your file or
+    directory. Note that only an `/` at the beginning of a path
     specifies the root.
 -   With a **relative path** you may reference any other file or
     directory relative to your **working directory** (the directory you
     are currently “in”). When using a relative path, you will not start
-    your reference with the “/” symbol but with either the parent
-    directory of your working directory (“..”) or a file/directory in
+    your reference with the `/` symbol but with either the parent
+    directory of your working directory (`..`) or a file/directory in
     your working directory.
 
 [![File Hierarchy](https://github.com/statonlab/rnaseq_workshop/blob/master/files.png?raw=true)](https://github.com/statonlab/rnaseq_workshop/blob/master/files.png?raw=true)
@@ -118,14 +118,14 @@ When you first log in into beacon, the command should return nothing. You haven'
 ### cd - Change Directory
 
 File system navigation is achieved using the command ```cd```. This stands
-for **C**hange **D**irectory. The command “cd” followed by “..” tells cd
+for **C**hange **D**irectory. The command `cd` followed by `..` tells cd
 to enter the parent directory.
 
 ```
 cd ..
 ```
 
-When “cd ..” is used in the user directory, we will leave the user
+When `cd ..` is used in the user directory, we will leave the user
 directory and enter the home directory:
 **from** ```/nics/d/home/username``` **to** ```/nics/d/home```. If we use the ```ls```
 command in the home directory we should see the user directories of all
