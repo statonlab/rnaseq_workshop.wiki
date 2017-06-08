@@ -206,7 +206,7 @@ Now, run multiQC analysis based on those linked files.
 **NOTE:**  Here in this command we set the search directory to current directory with ``./``
 
 
-In fact, there are more parameter you can choose:
+In fact, there are more parameters you can choose:
 
 ``--ignore <filename>`` can be used to ignore files you do not want multiQC to include.
 
@@ -247,9 +247,9 @@ You want to be on your Desktop. For Mac, the Desktop is typically located in you
 cd /Users/yourusername/Desktop
 ```
 
-For Windows it might be more like
+For Windows (In my case, windows 10), it likes this:
 ```
-cd /mnt/c/Users/UserName/Desktop/
+cd c/Users/UserName/Desktop/
 ```
 
 Once you are on your desktop, you can secure copy the files. The command `scp` is structured like this if you are copying from a remote location to your local machine:
