@@ -129,7 +129,7 @@ directory type:
 cd username
 ```
 
-As long as you know the file path, you can access any directory with cd.
+As long as you know the file path, you can access any directory with `cd`.
 Using relative paths, you can also navigate to a parent directory and
 enter another of its child directories; for example ```cd ../username```. If
 you know the absolute path to the directory, you can type it directly;
@@ -181,7 +181,7 @@ mkdir /nics/d/home/username/linux_tutorial
 ### cp - Copy
 
 We will use ```cp``` to copy files from the rnaseq folder to the directory
-we just created. The command usage is ```cp [OPTION] SOURCE DEST```. First,
+we just created. The command usage is ```cp [OPTION] SOURCE DEST```, where `SOURCE` is the file to be copied and `DEST` is where it will go. First,
 view the files in the linux_tutorial directory of the rnaseq folder
 using its *absolute path*.
 
@@ -190,7 +190,7 @@ ls /lustre/projects/rnaseq_ws/linux_tutorial
 ```
 
 To **copy a single file** from one directory to the one we're in, using
-```.``` tells cp to use the working directory as destination.
+```.``` as the `DEST` tells cp to use the working directory as destination.
 
 ```
 cp /lustre/projects/rnaseq_ws/linux_tutorial/file.txt .
@@ -202,14 +202,14 @@ To make a copy of a file in the **same directory**, type:
 cp file.txt file_copy.txt
 ```
 
-To **copy a directory**, the command requires the recursive option ```-r```.
+To **copy a directory**, the command requires the recursive option ```-r```.  The recursive option tells the program to include all subdirectories.
 
 ```
 cp -r /lustre/projects/rnaseq_ws/linux_tutorial/rhymes/ . 
 ```
 
 To copy all the contents from the source directory at once, the
-[wildcard](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review-Part---2#searching-and-wildcards "wikilink") character ```*``` selects all files and child directories in it.
+[wildcard](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review-Part---2#searching-and-wildcards "wikilink") character ```*``` selects all files in the specified directory, and, with the `-r` option, all files within subdirectories as well. 
 
 ```
 cp -r /lustre/projects/rnaseq_ws/linux_tutorial/* .
@@ -217,8 +217,8 @@ cp -r /lustre/projects/rnaseq_ws/linux_tutorial/* .
 
 ### mv - Move
 
-There may be time where instead of copying the file in the current
-directory, you would like to move it to another directory. Then, you can
+There may be times where instead of copying the file in the current
+directory, you would like to move it to another directory. In these situations, you can
 use the command:
 
 ```
@@ -260,30 +260,30 @@ most useful when you would like to combine files to one another.
 cat file.txt
 ```
 
-If you accidentally run cat without giving it a command line argument
+If you accidentally run `cat` without giving it a command line argument
 you will notice that the cursor moves to the next line and then nothing
 happens. Because we didn't specify a file, cat instead reads from
 something called STDIN ([Piping and
 redirection](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review-Part---2#piping-and-redirection "wikilink")) which defaults to the
-keyboard. If you type something then hit <enter> you will see cat mirror
-your input to the screen. To get out of here you may press <Ctrl> + c
+keyboard. If you type something then hit <enter> you will see `cat` mirror
+your input to the screen. To get out of here you may press *Ctrl + c*
 which is the universal signal for Cancel in Linux.
 
 ### nano - Simple text editing
 
 Using ```nano FILE``` will either open a text file for editing or create it
-if it didn't exist. Some things to consider about nano are:
+if it didn't exist. Some things to consider about `nano` are:
 
 -   The version installed on Newton does not have undo/redo
     capabilities.
--   The **“\^”** character in nano stands for the **“Ctrl”** key.
+-   The `\^` character in nano stands for the **“Ctrl”** key.
 -   Nano has a keyboard shortcut to cut **(\^K)** and paste **(\^U)**
     lines. After you cut a line and move it onto the clipboard (buffer),
     you can paste it multiple times. You can also use the copy/paste
     functionalities of your terminal, copying the selected fragment and
     pasting it under the cursor.
 -   To use the cursor in nano type **```nano -m FILE```**.
-    -   When you run nano with the -m command you can make a selection
+    -   When you run nano with the `-m` option you can make a selection
         of text by double clicking on a letter and then single clicking
         on another letter. You may then cut/paste the text. To end
         selection mode, double click on a different letter.
@@ -304,7 +304,7 @@ of a file.
 head rhymes/mary.pt1
 ```
 
-You can modify the number of printed lines with the -n argument.
+You can modify the number of printed lines with the `-n` option.
 
 ```
 head -2 rhymes/mary.pt2
