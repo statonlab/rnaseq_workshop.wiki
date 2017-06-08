@@ -15,8 +15,8 @@ use the following code:
 find /nics/d/home/username -name findme.txt
 ```
 
-Here, you indicate “find” to search for the file named “findme.txt”
-(argument for the command option -name) in the PATH /data/home/NetID and
+Here, you prompt `find` to search for the file named “findme.txt”
+(argument for the command option `-name`) in the PATH `/data/home/NetID` and
 any child directories. To indicate the directory you are currently in,
 you can use either a ```.``` or nothing as PATH.
 
@@ -30,7 +30,7 @@ question mark ```?``` is used as a wildcard character in shell commands to
 represent exactly one character.
 
 For example, if you are looking for a text file with the extension
-“.txt”, the following command will return all text files in the current
+`.txt`, the following command will return all text files in the current
 and all children directories:
 
 ```
@@ -60,15 +60,19 @@ To search for text in a **single file** use the following syntax:
 ```
 grep text file.txt
 ```
-
-Grep can also be used in **multiple files**. To search for a **phrase**
-add quotation marks around the phrase:
+Grep can also be used in **multiple files**.
 
 ```
-grep 'the lamb' rhymes/mary.pt*
+grep text mary*
 ```
 
-To print every line which does **not match** the pattern use “-v”:
+To search for a **phrase** add quotation marks around the phrase:
+
+```
+grep 'the lamb' rhymes/mary.pt1
+```
+
+To print every line which does **not match** the pattern use `-v`:
 
 ```
 grep -v Mary rhymes/mary.pt1
@@ -93,14 +97,14 @@ Piping and Redirection
 Stdin, stdout, and stderr are I/O streams. I/O stands for input/output.
 This is how you communicate with a program and how programs communicate
 with each other. When a program prompts you for information, it prints
-to stdout. When you respond to the prompt you are entering information
-into stdin. When a program or command prints results out to the
+to `stdout`. When you respond to the prompt you are entering information
+into `stdin`. When a program or command prints results out to the
 terminal, it prints to stdout. Stderr is a special type of stream that
 will also be printed out to the terminal.
 
 ### Capturing Streams (I/O Redirection)
 
-Certain programs will print their output to stdout. We can **capture**
+Certain programs will print their output to stdout. We can **capture** the
 stdout of that program and pass it to a text file.
 
 ```
@@ -134,7 +138,7 @@ cat mary.pt1 >> mary_rhyme.txt
 ### Redirecting from a File
 
 If we use the ```<``` operator then we can send data the other way. We will
-read data from the file and feed it into the program via it's stdin
+read data from the file and feed it into the program via its stdin
 stream.
 
 ```
@@ -144,9 +148,9 @@ cat < mary_rhyme.txt
 ### Piping
 
 Many times it is useful to pass stdout to the stdin of another program;
-it is accomplished with pipes. The program upper.py is a Python program
+this is accomplished with pipes. The program `upper.py` is a Python program
 that waits for a stream from stdin, converts it into an uppercase string
-and passes it to stdout. It will loop forever, so press <ctrl>+c to end
+and passes it to stdout. It will loop forever, so press ctrl+c to end
 the program.
 
 ```
@@ -192,7 +196,7 @@ for Windows, Linux, and OSX. FileZilla may be downloaded from this
 ### Command Line (Linux/OSX)
 
 An alternative to the graphical file browsers for Linux and OSX are the
-following commands, scp, sftp, ftp, ftps. We will look at scp.
+following commands: `scp, sftp, ftp,` and `ftps`. We will look at `scp`.
 
 #### scp - Secure Copy
 
@@ -211,7 +215,7 @@ To copy a file from Newton to your computer, use the following syntax.
 scp username@beacon.nics.utk.edu:/nics/d/home/username/linux_tutorial .
 ```
 
-The above command copies std.py to your current local directory “.”.
+The above command copies `std.py` to your current local directory “.”.
 
 Further Learning
 ----------------
@@ -219,9 +223,9 @@ Further Learning
 ### wc - Word Count
 
 wc stands for word count and it does just that (as well as characters
-and lines. By default it will give a count of all 3 but using command
-line options we may limit it to just what we are after. -l gives lines
-only, -w gives words and -m gives characters.
+and lines). By default it will give a count of all 3 but using command
+line options we may limit it to just what we are after. `-l` gives lines
+only, `-w` gives words and `-m` gives characters.
 
 ```
 wc -l rhymes/mary_rhyme.txt
@@ -236,7 +240,7 @@ grep '>' file.fasta | wc -l
 
 ### sort
 
-Sort will sort it's input. By default it will sort alphabetically but
+Sort will sort its input. By default it will sort alphabetically but
 there are many options available to modify the sorting mechanism.
 
 ```
@@ -301,7 +305,7 @@ file tag.
 
 #### tar
 
-The tar command creates an uncompressed archive of files. Tar is derived
+The `tar` command creates an uncompressed archive of files. Tar is derived
 from “tape archive”. To tar a group of files or a directory type the
 following command.
 
@@ -344,7 +348,7 @@ tar -zxvf tarball.tar.gz
 #### gzip
 
 You may also come across files that have a “.gz” file tag but not the
-“.tar” extension. This type of file can be created and opened with gzip.
+“.tar” extension. This type of file can be created and opened with `gzip`.
 To create a .gz file with gzip type the following command:
 
 ```
@@ -358,14 +362,14 @@ like to keep the original file, use the following syntax:
 gzip -c mary_rhyme.txt > mary_rhyme.txt.gz
 ```
 
-The “c” parameter writes the zipped file to stdout. To unzip a file use
+The `c` parameter writes the zipped file to stdout. To unzip a file use
 the following command
 
 ```
 gzip -d mary_rhyme.txt.gz
 ```
 
-THe “d” parameter stands for decompress. You may also use the command
+THe `d` parameter stands for decompress. You may also use the command
 g**un**zip.
 
 ```
@@ -385,7 +389,7 @@ or
 gunzip -c mary_rhyme.txt.gz > mary_rhyme.txt
 ```
 
-You may zip a directory if you use the recursive parameter (-r).
+You may zip a directory if you use the recursive parameter `-r`.
 
 ```
 gzip -r directory
@@ -411,8 +415,8 @@ reach your home directory by typing the command.
 cd
 ```
 
-Any file that begins with a “.” is a "hidden file. To view hidden files,
-use the all parameter “-a” with ls.
+Any file that begins with a `.` is a "hidden" file. To view hidden files,
+use the all parameter `-a` with ls.
 
 ```
 ls -la 
@@ -428,7 +432,7 @@ nano .bashrc
 
 The alias allows you to customize a command. The following aliases
 overwrite the default commands for rm, cp, and mv. The aliases add the
-interactive parameter “-i”. The interactive parameter requires you to
+interactive parameter `-i`. The interactive parameter requires you to
 confirm whenever you overwrite or delete a file.
 
 ```
@@ -445,8 +449,8 @@ quotations. You can also specify variables in the .bashrc.
 export variable='This is a variable'
 ```
 
-To call a variable, put a “\$” in front of the variable name. To view a
-variable you can use the “echo” command.
+To call a variable, put a `$` in front of the variable name. To view a
+variable you can use the `echo` command.
 
 ```
 echo $variable
@@ -467,7 +471,7 @@ after the file has been sourced will have the changes.
 ### chmod - Change Mode (permissions)
 
 File permissions control who has access to a file. You can view file
-permissions using the “ls” command and the “-l” command line argument
+permissions using the ls command and the `-l` command line argument
 (long listing format).
 
 ```
