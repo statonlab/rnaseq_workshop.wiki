@@ -1,4 +1,3 @@
-# Lab 1
 In this lab, we will do the following:
 * Each student will get an interactive session on Beacon
 * Each student will navigate to their own space on the Beacon file system and set up a directory to hold our course analysis
