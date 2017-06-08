@@ -40,35 +40,35 @@ ls -lh
 -   Long option keywords (rather than keyword letters) are preceded by
     two hyphens. They cannot be ganged together without separating
     whitespace. An option argument (if any) can be separated by either
-    whitespace or a single “=” (equal sign) character.
+    whitespace or a single `=` (equal sign) character.
 
 ```
 ls --help
 ```
 
 In many programs you can print the usage explanation by typing the name
-of the command followed by “--help” (for some programs “-h” also works).
+of the command followed by `--help` (for some programs `-h` also works).
 
 File System Navigation
 ----------------------
 
 
 In linux, all files are gathered into directories. The first or top
-directory is called **root** and is specified by the “/” symbol. All
+directory is called **root** and is specified by the `/` symbol. All
 other “/” indicate a relationship between a parent directory and a child
 directory or file. There are two path types for specifying the location
 of a file or directory:
 
 -   With the **absolute path** you can refer to any file or directory in
-    linux by starting with the “/” symbol (root) and then listing
-    children directories separated by “/” until you reach your file or
-    directory. Note that only an “/” at the beginning of a path
+    linux by starting with the `/` symbol (root) and then listing
+    children directories separated by `/` until you reach your file or
+    directory. Note that only an `/` at the beginning of a path
     specifies the root.
 -   With a **relative path** you may reference any other file or
     directory relative to your **working directory** (the directory you
     are currently “in”). When using a relative path, you will not start
-    your reference with the “/” symbol but with either the parent
-    directory of your working directory (“..”) or a file/directory in
+    your reference with the `/` symbol but with either the parent
+    directory of your working directory (`..`) or a file/directory in
     your working directory.
 
 ![File Hierarchy](http://160.36.205.61:8095/sites/default/files/files_chart.jpg)
