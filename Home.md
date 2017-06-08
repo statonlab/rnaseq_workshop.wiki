@@ -72,13 +72,14 @@ Class ends at 11:30, but the instructors will have office hours until 12 to help
 | ---      | ---       | --- |
 | 9:00am | [Slides - Transcriptome Project Design](https://github.com/statonlab/rnaseq_workshop/blob/master/4_projectDesign.pdf) | Meg Staton |
 | 9:30am | [[Lab 2]] - Read Mapping, Visualization and Quantification | Meg Staton and Jiali Yu |
-| 11:00am | [[Lab 3]] - Transcriptome Assembly | Meg Staton |
+| 10:45am | Introduction to R: [part I](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-intro-I.Rmd) | Ming Chen |
  
 ### Thursday
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
 | 9:00am | [[Lab 4]] - _In silico_ Functional Annotation | Meg Staton |
-| 9:30am | Introduction to R: [part I](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-intro-I.Rmd), [part II](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-Intro-II.Rmd) | Ming Chen |
+| 9:30am | Introduction to R: [part II](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-Intro-II.Rmd) | Ming Chen |
+| 10:45am | [[Lab 3]] - Transcriptome Assembly | Meg Staton |
  
 ### Friday
 | Time     | Material | Instructor |
