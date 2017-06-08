@@ -73,6 +73,8 @@ of a file or directory:
 
 ![File Hierarchy](http://160.36.205.61:8095/sites/default/files/files_chart.jpg)
 
+In the above diagram, the user is located in the `/nics` directory.  The tree in the middle shows organization of two sets of folders, one starting with `nics` and the other with `lusture`.  The lefthand column shows the relative and absolute path to each folder in the `nics` directory; the righthand column is the same for folders in the `lusture` directory.  Note that folders can have the same name (`NetID` at the bottom) if they have unique paths.
+
 
 ### pwd - Print Working Directory
 
