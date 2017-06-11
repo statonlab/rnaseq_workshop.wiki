@@ -237,11 +237,12 @@ Now you can paste in the file location on the right side and drag and drop the f
 
 ### Secure Copy
 
-Open a new terminal and **do NOT** log into beacon. Figure out where you are on your computer.
+Open a new terminal and **do NOT** log into beacon. 
+1) Figure out where you are on your computer.
 ```
 pwd
 ```
-Find your Desktop. 
+2) Find your Desktop. 
 
 - For Mac, the Desktop is typically located in your home directory.  To navigate, type
 ```
@@ -253,12 +254,13 @@ cd /Users/yourusername/Desktop
 cd /c/Users/UserName/Desktop/
 ```
 
-Once you are on your desktop, you can secure copy the files. The command `scp` is structured like this if you are copying from a remote location to your local machine:
+3) Once you are on your desktop, you can secure copy the files. The command `scp` is structured like this if you are copying from a remote location to your local machine:
+
 ```
 scp remoteuserid@remotehost:remotefilelocation localfilelocation
 ```
 
-For our file:
+**For our file:**
 ```
-scp remoteuserid@login.beacon.nics.utk.edu:/lustre/medusa/mstaton1/rnaseq/analysis/03_multiqc/multiqc_report.html .
+scp 'USER`@login.beacon.nics.utk.edu:/lustre/medusa/`USER`/rnaseq/analysis/03_multiqc/multiqc_report.html ./
 ```
