@@ -259,8 +259,7 @@ cd /c/Users/UserName/Desktop/
 ```
 scp remoteuserid@remotehost:remotefilelocation localfilelocation
 ```
-
-   **In our case: **
+**In our case:**
 ```
 scp USER@login.beacon.nics.utk.edu:/lustre/medusa/USER/rnaseq/analysis/03_multiqc/multiqc_report.html ./
 ```
