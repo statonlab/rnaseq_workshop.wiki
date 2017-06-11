@@ -47,6 +47,16 @@ This workshop is a community event intended for networking and collaboration as 
 ## Course data
 This demo will use some reads from Jiali Yu's PhD project, which centers around the understanding of how trees enter, maintain and exit winter dormancy. This data is not yet in a public database but will be available on the NICS beacon system. If you are following the materials outside the course sessions, feel free email Meg for a copy.
 
+## Logging in
+Be sure to always move from the login node to an interactive session, so that we are not using too many resources on the login node. To begin each day, start by logging into the login node
+```
+ssh youruserid@beacon.nics.utk.edu
+```
+And then request an interactive session
+```
+qsub -I -A UT-TNEDU0031 -l walltime=2:30:00
+
+```
 ## Schedule
 Class ends at 11:30, but the instructors will have office hours until 12 to help students with their questions.
 
