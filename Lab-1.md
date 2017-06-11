@@ -96,7 +96,7 @@ mkdir 02_skewer
 cd 02_skewer
 ```
 
-Run Skewer for each fastq file using the provided adapter sequences. This command will take a few minutes to run for each file, so be patient.
+Run Skewer on each fastq file (stored in raw_data directory) using the provided adapter sequences. This command will take a few minutes to run for each file, so be patient.
 
 #### earlyFlower file
 
