@@ -441,7 +441,7 @@ cat SampleA.txt > SampleA_copy.txt
 
 To take full advantage of ```cat``` we can feed it multiple files and output
 their content to STDOUT. Enter the rhymes directory. This directory
-contains 4 text files that each have a verse of a rhyme. We can use cat
+contains 2 text files that each have a verse of a rhyme. We can use cat
 to print out multiple verses to STDOUT:
 
 ```
