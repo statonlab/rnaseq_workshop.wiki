@@ -24,7 +24,6 @@ As we will discuss in the course, there are many viable options for almost every
 * [DESeq2](http://www.bioconductor.org/packages/release/bioc/html/DESeq2.html) - Statistical testing of differential gene expression
 * [Trinity](https://trinityrnaseq.github.io/) - Assemble reads into consensus transcripts
 * [BLAST](http://www.ncbi.nlm.nih.gov/BLAST/blast_program.shtml) - Search reads against a sequence database for sequence similarity 
-* [InterProScan](http://www.ebi.ac.uk/interpro/about.html) - Search reads against protein domain and sequence databases for sequence similarity 
 
 ## Prerequisites
 It is highly recommended that everyone have basic linux experience and a basic understanding of RNA from a biological perspective and RNA sequencing from a laboratory perspective.
