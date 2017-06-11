@@ -262,5 +262,5 @@ scp remoteuserid@remotehost:remotefilelocation localfilelocation
 
 **For our file:**
 ```
-scp 'USER`@login.beacon.nics.utk.edu:/lustre/medusa/`USER`/rnaseq/analysis/03_multiqc/multiqc_report.html ./
+scp USER@login.beacon.nics.utk.edu:/lustre/medusa/USER/rnaseq/analysis/03_multiqc/multiqc_report.html ./
 ```
