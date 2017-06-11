@@ -173,7 +173,7 @@ nano earlyFlower-rep1.tiny.fastq-trimmed.log
 ```
 
 ## MultiQC analysis
-
+(https://github.com/ewels/MultiQC/blob/master/multiqc/templates/default/assets/img/MultiQC_logo.png)
 [MultiQC documentation](https://github.com/ewels/MultiQC)
 
 *Inside* of the **analysis** directory
