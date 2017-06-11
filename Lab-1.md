@@ -237,16 +237,18 @@ Now you can paste in the file location on the right side and drag and drop the f
 
 ### Secure Copy
 
-Open a new terminal and do NOT log into beacon. Figure out where you are on your computer.
+Open a new terminal and **do NOT** log into beacon. Figure out where you are on your computer.
 ```
 pwd
 ```
-You want to be on your Desktop. For Mac, the Desktop is typically located in your home directory.  To navigate, type
+Find your Desktop. 
+
+- For Mac, the Desktop is typically located in your home directory.  To navigate, type
 ```
 cd /Users/yourusername/Desktop
 ```
 
-For Windows (In my case, windows 10), it likes this:
+- For Windows (In my case, windows 10), it likes this:
 ```
 cd /c/Users/UserName/Desktop/
 ```
