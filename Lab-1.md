@@ -173,7 +173,7 @@ nano earlyFlower-rep1.tiny.fastq-trimmed.log
 ```
 
 ## MultiQC analysis
-[MultiQC documentation](https://github.com/ewels/MultiQC)
+The advantage of MultiQC is that it could aggregate multiple bioinformatics results from many samples into a single report. [MultiQC documentation](https://github.com/ewels/MultiQC)
 
 *Inside* of the **analysis** directory
 ```
