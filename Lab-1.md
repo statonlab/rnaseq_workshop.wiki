@@ -248,7 +248,7 @@ cd /Users/yourusername/Desktop
 
 For Windows (In my case, windows 10), it likes this:
 ```
-cd c/Users/UserName/Desktop/
+cd /c/Users/UserName/Desktop/
 ```
 
 Once you are on your desktop, you can secure copy the files. The command `scp` is structured like this if you are copying from a remote location to your local machine:
