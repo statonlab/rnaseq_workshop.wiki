@@ -54,8 +54,7 @@ ssh youruserid@beacon.nics.utk.edu
 ```
 And then request an interactive session
 ```
-qsub -I -A UT-TNEDU0031 -l walltime=2:30:00
-
+qsub -I -A UT-TNEDU0031 -l walltime=2:30:00,nodes=1:shrdacc
 ```
 ## Schedule
 Class ends at 11:30, but the instructors will have office hours until 12 to help students with their questions.
