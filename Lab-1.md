@@ -9,7 +9,10 @@ In this lab, we will do the following:
 To get your own session on Beacon, log into the head node and run this command:
 ```
 qsub -I -l walltime=2:00:00
-Updated: qsub -I -A UT-TNEDU0031 -l walltime=2:30:00,nodes=1:shrdacc
+```
+Updated
+```
+qsub -I -A UT-TNEDU0031 -l walltime=2:30:00,nodes=1:shrdacc
 ```
 
 You can always check to see if you are on the login node by running ```uname -a```. If it returns ```beacon-login1.nics.utk.edu``` you are on the login node.
