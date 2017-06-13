@@ -84,7 +84,7 @@ _Enrolled students: Email your multiqc file to mstaton1@utk.edu_
 
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
-| 9:00am | [[Finish up Lab 1]] | Fang
+| 9:00am | [[Finish up Lab 1]] | Fang |
 | 9:20am | [Slides - Transcriptome Project Design] |
 (https://github.com/statonlab/rnaseq_workshop/blob/master/4_projectDesign.pdf) | Meg Staton |
 | 9:40am | [[Lab 2]] - Read Mapping, Visualization and Quantification | Meg Staton and Jiali Yu |
