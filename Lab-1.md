@@ -223,7 +223,7 @@ In fact, there are more parameters you can choose:
 MultiQC creates a new file ```multiqc_report.html```. To view we need to move this to our local computers. 
 
 ## File Transfer
-You have two options. The first is FileZilla, the second is a command line method. FileZilla is more intuitive, command line more efficient (once you are familiar with unix).
+You have two options. The first is secure copy on the command line, which is more efficient and easier (once you are familiar with unix). The second is FileZilla, which is more intuitive and has a GUI interface.
 
 ### FileZilla
 Transfer html output to a local computer using **fileZilla**. First, you will need to set up a site in the site manager. Here are the critical fields to enter
