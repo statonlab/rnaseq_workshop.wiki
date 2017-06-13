@@ -125,7 +125,7 @@ earlyFlower-rep1.tiny.fastq.out
 Take a quick look at **adapter.fa**:
 
 ```
-nano /lustre/medusa/proj/UT-TNEDU0031/software/adapter.fa
+nano /lustre/medusa/proj/UT-TNEDU0031/software/adapters.fa
 ```
 
 ``>&`` indicate that the outputs will be stored in *earlyFlower-rep1.tiny.fastq.out*
