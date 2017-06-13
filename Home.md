@@ -80,6 +80,7 @@ Class ends at 11:30, but the instructors will have office hours until 12 to help
 _Enrolled students: Email your multiqc file to mstaton1@utk.edu_
 
 ### Wednesday
+[[Finish up Lab 1]]
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
 | 9:00am | [Slides - Transcriptome Project Design](https://github.com/statonlab/rnaseq_workshop/blob/master/4_projectDesign.pdf) | Meg Staton |
