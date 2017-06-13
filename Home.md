@@ -73,7 +73,7 @@ Class ends at 11:30, but the instructors will have office hours until 12 to help
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
 | 9:00am | [Slides - Basics of RNASeq](https://github.com/statonlab/rnaseq_workshop/blob/master/2_basics.pdf) | Meg Staton |
-| 9:20am | [Filesystem Game] | Miriam Payá Milans |
+| 9:20am | [Filesystem Game](https://github.com/statonlab/rnaseq_workshop/blob/master/Filesystem%20game.pdf) | Miriam Payá Milans |
 | 9:50am | [Slides - Software Overview](https://github.com/statonlab/rnaseq_workshop/blob/master/SoftwareSlides.pdf) | Miriam Payá Milans |
 | 10:10am | [[Lab 1]] - Directory set up, quality assessment, transferring files and trimming | Meg Staton and Fang Liu |
  
