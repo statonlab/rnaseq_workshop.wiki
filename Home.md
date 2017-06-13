@@ -3,7 +3,7 @@
 The purpose of this wikipedia page is to provide a resource for students and instructors in the RNASeq workshop. 
 
 Dates: June 12th-16th, 9:00am - 11:30am
-<hr>
+---
 
 Location: PBB 113
 
