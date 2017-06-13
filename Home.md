@@ -80,12 +80,15 @@ Class ends at 11:30, but the instructors will have office hours until 12 to help
 _Enrolled students: Email your multiqc file to mstaton1@utk.edu_
 
 ### Wednesday
-[[Finish up Lab 1]]
+
+
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
-| 9:00am | [Slides - Transcriptome Project Design](https://github.com/statonlab/rnaseq_workshop/blob/master/4_projectDesign.pdf) | Meg Staton |
-| 9:30am | [[Lab 2]] - Read Mapping, Visualization and Quantification | Meg Staton and Jiali Yu |
-| 10:45am | Introduction to R: [part I](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-intro-I.Rmd) | Ming Chen |
+| 9:00am | [[Finish up Lab 1]] | Fang
+| 9:20am | [Slides - Transcriptome Project Design] |
+(https://github.com/statonlab/rnaseq_workshop/blob/master/4_projectDesign.pdf) | Meg Staton |
+| 9:40am | [[Lab 2]] - Read Mapping, Visualization and Quantification | Meg Staton and Jiali Yu |
+| 11:00am | Introduction to R: [part I](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-intro-I.Rmd) | Ming Chen |
 
 _Enrolled students: Take a screen shot of a gene with mapped reads in IGV and email to mstaton1@utk.edu_
 
