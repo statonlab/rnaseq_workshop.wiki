@@ -86,18 +86,22 @@ _Enrolled students: Email your multiqc file to mstaton1@utk.edu_
 | 9:00am | [[Finish up Lab 1]] | Fang |
 | 9:20am | [Slides - Transcriptome Project Design](https://github.com/statonlab/rnaseq_workshop/blob/master/4_projectDesign.pdf) | Meg Staton |
 | 9:40am | [[Lab 2]] - Read Mapping, Visualization and Quantification | Meg Staton and Jiali Yu |
-| 11:00am | Introduction to R: [part I](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-intro-I.Rmd) | Ming Chen |
+
 
 _Enrolled students: Take a screen shot of a gene with mapped reads in IGV and email to mstaton1@utk.edu_
 
 ### Thursday
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
-| 9:00am | [[Lab 3]] - Transcriptome Assembly | Meg Staton |
-| 9:30am | Introduction to R: [part II](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-Intro-II.Rmd) | Ming Chen |
+| 9:00am | [[Finish Up Lab 2]] - HTSeq | Meg Staton |
+| 9:30am | Introduction to R: [part I](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-intro-I.Rmd) | Ming Chen |
 | 10:45am | [[Lab 4]] - _In silico_ Functional Annotation | Meg Staton |
 
 _Enrolled students: Email the contents of peach10_vs_Araport11_results.e5best.tab to mstaton1@utk.edu_
+
+Bonus Lessons:
+[[Lab 3]] - Transcriptome Assembly 
+Introduction to R: [part II](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-Intro-II.Rmd)
 
 ### Friday
 | Time     | Material | Instructor |
