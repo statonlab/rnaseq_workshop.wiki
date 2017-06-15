@@ -2,7 +2,7 @@
 Lets get some more files to work with
 ```
 cd raw_data
-cp /lustre/medusa/proj/UT-TNEDU0031/raw_data/large_files/*fastq .
+cp /lustre/medusa/proj/UT-TNEDU0031/raw_data/more_small_files/*fastq .
 ```
 
 ### FastQC Example - simple for loop on an interactive terminal
@@ -14,7 +14,7 @@ cd 01_fastqc_loop
 Lets build a script (our first script!). Its best to start in small increments of function. First, lets write a loop to iterate over the files and print their names. In a file called fastqc_loop.sh, put:
 
 ```
-for F in `ls /lustre/medusa/mstaton1/rnaseq/raw_data/*fastq`
+for F in `ls /lustre/medusa/$USER/rnaseq/raw_data/*fastq`
 do
         echo "Look at file F: $F"
 done
@@ -31,7 +31,7 @@ Now you can run it and see if it is working:
 
 Now lets add the fastqc command and run it for each file.
 ```
-for F in `ls /lustre/medusa/mstaton1/rnaseq/raw_data/*fastq`
+for F in `ls /lustre/medusa/$USER/rnaseq/raw_data/*fastq`
 do
 	# echo "Look at file F: $F"
         /lustre/medusa/proj/UT-TNEDU0031/software/FastQC/fastqc -o . $F
@@ -50,7 +50,7 @@ cd 04_star_loop
 Lets build a new script. First, lets write a loop to iterate over the files and print their names. We'll also use the `basename` command for the first time, which returns the filename without the path attached. In a file called star_loop.sh, put:
 
 ```
-for F in `ls /lustre/medusa/mstaton1/rnaseq/raw_data/*fastq`
+for F in `ls /lustre/medusa/$USER/rnaseq/raw_data/*fastq`
 do
 	BASE=$( basename $F)
 
@@ -71,7 +71,7 @@ Now you can run it and see if it is working:
 Now we can build the command to run the STAR job for each file.
 
 ```
-for F in `ls /lustre/medusa/mstaton1/rnaseq/raw_data/*fastq`
+for F in `ls /lustre/medusa/$USER/rnaseq/raw_data/*fastq`
 do
 	BASE=$( basename $F)
 
