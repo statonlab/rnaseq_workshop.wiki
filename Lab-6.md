@@ -89,7 +89,19 @@ done
 
 ### Using the qsub system
 
-First, create a file called filelist.txt with each file name, one per line. For example:
+HPC grids have a grid scheduler software - this allows you to submit tens to hundreds to thousands of jobs, then close your computer (ie not interactive!). This is a powerful system that gives individual researchers access to very large computational resources when they are needed.
+
+Beacon schedules jobs on a individual node - so each job gets a really big computer with 16 cores and 256Gb RAM. You can write your command line to utilize all this computation resources (see documentation, look for flags relating to memory and threads). This is overkill for a simple fastqc, skewer or STAR job, but at the moment, we haven't figured out any way to do this more efficiently. We're working with JICS to hopefully come up with a solution.
+
+Lets try this in a new directory:
+```
+cd analysis
+mkdir 01_fastqc_qsub
+cd 01_fastqc_qsub
+```
+
+
+First, create a file called file.txt with each file name, one per line. For example:
 ```
 /nics/d/home/mstaton1/Poa_RNASeq/raw_data/miseq/R30HR1_S1_L001_R1_001.fastq.gz
 /nics/d/home/mstaton1/Poa_RNASeq/raw_data/miseq/R30HR1_S1_L001_R2_001.fastq.gz
