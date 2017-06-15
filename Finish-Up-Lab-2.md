@@ -23,6 +23,7 @@ module load python
 > module switch # switch from one version to another version 
 > ```
 >[More information from NICS](https://www.nics.tennessee.edu/computing-resources/modules)
+>
 >[More information from newton](https://newton.utk.edu/doc/Documentation/ManagingYourEnvironmentWithModules)
 ---
 
