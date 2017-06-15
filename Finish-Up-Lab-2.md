@@ -34,8 +34,8 @@ Finally, run HTSeq. With this setting, the program will count the number of read
 --format=sam \
 --order=pos \
 --stranded=no \
---type=exon \
---idattr=Parent \
+--type=gene \
+--idattr=Name \
 ../04_star/earlyFlower-rep1.tiny.Aligned.out.sam \
 ../../genomeDir/Ppersica_298_v2.1.gene_exons.gff3 \
 > earlyFlower-rep1.tiny.counts.txt \
