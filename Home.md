@@ -99,11 +99,10 @@ _Enrolled students: Take a screen shot of a gene with mapped reads in IGV and em
 
 _Enrolled students: Email the contents of peach10_vs_Araport11_results.e5best.tab to mstaton1@utk.edu_
 
-Bonus Lessons:
-
-[[Lab 3]] - Transcriptome Assembly 
-
-Introduction to R: [part II](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-Intro-II.Rmd)
+**Bonus Lessons:**
+* [Slides for Transcriptome Assembly](https://github.com/statonlab/rnaseq_workshop/blob/master/6_TranscriptomeAssembly.pdf)
+* [[Lab 3]] - Transcriptome Assembly 
+* Introduction to R: [part II](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-Intro-II.Rmd)
 
 ### Friday
 | Time     | Material | Instructor |
