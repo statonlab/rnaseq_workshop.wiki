@@ -47,3 +47,8 @@ The result is one count file per sample. Lets check it out:
 head earlyFlower-rep1.tiny.counts.txt
 tail earlyFlower-rep1.tiny.counts.txt
 ```
+
+---
+> **Exercise**
+> Write and run the command for the late flowering file.
+---
