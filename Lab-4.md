@@ -112,10 +112,13 @@ Lets run the blast again, but this time lets not have the comment lines, lets ad
 ```	
 ---
 >HPC BLAST
+>
 >We have a newly developed software package available through Beacon - hpc blast. It will
 >run thousands of query sequences against millions (or more) of database sequences utilizing 
 >the computational resources in a very efficient way. However, its not quite ready for scientists
 >to on their own. If you are interested in using, please contact the developers:
+>
 >Mitch Horton <mhorton5@utk.edu>
+>
 >Chad Burdyshaw <chadburdyshaw@utk.edu>
 ---
