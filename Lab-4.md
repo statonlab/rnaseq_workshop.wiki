@@ -1,5 +1,3 @@
-# Module System
-
 # BLAST
 BLAST is one of the most common bioinformatic tools out there, and many biology students learn to run BLAST for individual or small sets of sequences via a web interface: [you can find a quick overview of web BLAST here](http://www.bradfordcondon.com/2017/05/03/remoteBlast/). You can scale up your BLAST runs significantly on an HPC.  Most wet-lab scientists use NCBI's web-based BLAST:  
 
@@ -53,22 +51,22 @@ You can find out more about the parameters for each with the `-help` flag:
 ```
 
 Now we can blast these ten peach sequences against the full set of Arabidopsis sequences. First, BLAST needs to do some pre-work (indexing) on the database file prior to searching. This helps to make the software work a lot faster. Use the `makeblastdb` command:
-~~~
+```
 /lustre/medusa/proj/UT-TNEDU0031/software/ncbi-blast-2.6.0+/bin/makeblastdb -in Araport11_genes.201606.pep.fasta -dbtype prot
-	ls
-~~~	
+ls
+```	
 Note that this makes a lot of extra files, with the same name as the database plus new extensions (.pin, .psq, etc). To make blast work, these files, called index files, must be in the same directory as the fasta file.
 
 Now we can run the blast job. We will use blastp, which is appropriate for protein to protein comparisons.
-~~~
+```
 /lustre/medusa/proj/UT-TNEDU0031/software/ncbi-blast-2.6.0+/bin/blastp -query peach10.fasta -db Araport11_genes.201606.pep.fasta -out peach10_vs_Araport11_results.txt
-~~~	
+```	
 Take a look at the results in nano. Note that there can be more than one match between the query and the same subject. These are referred to as high-scoring segment pairs (HSPs).
 	
 We've used the bare minimum of parameters, but there are many to consider. To scroll through the help pages slowly
-~~~
+```
 /lustre/medusa/proj/UT-TNEDU0031/software/ncbi-blast-2.6.0+/bin/blastp -help | less
-~~~	
+```	
 To quit the less screen, press the q key.
 
 Parameters of interest: `-evalue` ( Default is 10 - very lax!) and `-outfmt`
@@ -112,4 +110,12 @@ Lets run the blast again, but this time lets not have the comment lines, lets ad
 -outfmt "6 std stitle" \
 -max_target_seqs 1
 ```	
-##BLASTX
+---
+>HPC BLAST
+>We have a newly developed software package available through Beacon - hpc blast. It will
+>run thousands of query sequences against millions (or more) of database sequences utilizing 
+>the computational resources in a very efficient way. However, its not quite ready for scientists
+>to on their own. If you are interested in using, please contact the developers:
+>Mitch Horton <mhorton5@utk.edu>
+>Chad Burdyshaw <chadburdyshaw@utk.edu>
+---
