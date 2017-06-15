@@ -13,6 +13,19 @@ HTSeq is a python script that requires a python module added to the environment 
 module load python
 ```
 
+---
+>**The Module System**
+>Allows you to explore software that has been installed on the system and to load it into your environment.
+>Relevant commands:
+> ``` 
+> module avail # shows you a list of available software
+> module load # load software
+> module switch # switch from one version to another version 
+> ```
+>[More information from NICS](https://www.nics.tennessee.edu/computing-resources/modules)
+>[More information from newton](https://newton.utk.edu/doc/Documentation/ManagingYourEnvironmentWithModules)
+---
+
 Finally, run HTSeq. With this setting, the program will count the number of reads for each gene Name present in the gff file.
 
 ```
