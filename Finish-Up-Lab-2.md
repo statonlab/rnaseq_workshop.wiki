@@ -38,7 +38,8 @@ Finally, run HTSeq. With this setting, the program will count the number of read
 --idattr=Parent \
 ../04_star/earlyFlower-rep1.tiny.Aligned.out.sam \
 ../../genomeDir/Ppersica_298_v2.1.gene_exons.gff3 \
-> earlyFlower-rep1.tiny.counts.txt 2> earlyFlower-rep1.tiny.out
+> earlyFlower-rep1.tiny.counts.txt \
+2> earlyFlower-rep1.tiny.out
 ```
 We can explore why each flag was chosen by reading [the HTSeq-count documentation](http://www-huber.embl.de/HTSeq/doc/count.html).
 
