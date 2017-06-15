@@ -107,7 +107,7 @@ _Enrolled students: Email the contents of peach10_vs_Araport11_results.e5best.ta
 ### Friday
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
-| 9:00am | [Slides - Differential Gene Expression] | Meg Staton |
+| 9:00am | [Slides - Differential Gene Expression](https://github.com/statonlab/rnaseq_workshop/blob/master/5_DEG.pdf) | Meg Staton |
 | 9:30am | [Lab 5](https://github.com/statonlab/rnaseq_workshop/blob/master/deseq2/DESeq2.Rmd) - Differential Gene Expression | Miriam Payá Milans and Meg Staton |
 
 _Enrolled students: Email the PCA plot from DESeq2 to mstaton1@utk.edu_
