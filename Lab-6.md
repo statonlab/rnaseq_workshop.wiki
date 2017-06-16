@@ -100,7 +100,7 @@ mkdir 01_fastqc_qsub
 cd 01_fastqc_qsub
 ```
 
-Lets create a script that can communicate with the Beacon scheduler. Name a file fastqc.qsub and put into it:
+Lets create a script that can communicate with the Beacon scheduler ( [Torque](http://docs.adaptivecomputing.com/torque/4-2-6/help.htm#topics/2-jobs/requestingRes.htm#size) ). Name a file fastqc.qsub and put into it:
 ```
 #PBS -S /bin/bash
 #PBS -j oe
@@ -130,4 +130,4 @@ qstat
 
 It will continue to run whether you are logged in or not, and the results will be there when you log back in.
 
-Important: Its important
+**Important**: Its important to schedule a reasonable number of jobs for the node - right now, all nodes have 16 cores, and can potentially handle up to 32 jobs (2 threads per node). But in the future, the ACF will have multiple types of nodes and you'll need to think about how to request the right kind of node and select the right number of jobs for that computer. You can learn more at the [Beacon](https://www.nics.tennessee.edu/beacon) and [ACF](https://www.nics.tennessee.edu/computing-resources/acf). Consider taking a training specifically from NICS/JICS, which will cover the process of using these resources and the Torque scheduler much more in depth.
