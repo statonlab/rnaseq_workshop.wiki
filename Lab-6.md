@@ -11,7 +11,7 @@ cd ../analysis
 mkdir 01_fastqc_loop
 cd 01_fastqc_loop
 ```
-Lets build a script (our first script!). Its best to start in small increments of function. First, lets write a loop to iterate over the files and print their names. In a file called fastqc_loop.sh, put:
+Lets build a script (our first script!). Its best to start in small increments of function. First, lets write a loop to iterate over the files and print their names. Make a file called **fastqc_loop.sh**, put:
 
 ```
 for F in `ls /lustre/medusa/$USER/rnaseq/raw_data/*fastq`
