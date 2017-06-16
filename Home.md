@@ -8,6 +8,16 @@ Location: PBB 113
 
 For enrolled students, please read **[the syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/EPP531-2017syllabus.pdf)**, which includes important information on **attendance and grading**.
 
+## Videos
+Thanks to all who attended the course. Unfortunately we had a failure in recording on the fourth day, but here are the videos for days 1-3 and the last day.
+
+[Day 1 Video](https://youtu.be/-vQWMngAn1Q)
+[Day 2 Video](https://youtu.be/-QLAw9Apdf0)
+[Day 3 Video](https://youtu.be/1b2CCluEoiQ)
+[Day 5 Video](https://youtu.be/fcr3Y7ZaUcw)
+
+
+
 ## Introduction
 This workshop is designed to provide a general overview to RNA sequencing data analysis.  Our goal is to provide you with sufficient knowledge to start from raw next generation RNA sequencing data and perform trimming, mapping, visualization, assembly tasks and to identify differentially expressed genes between data sets.  The course runs for 5 days.  Topics covered includes: basics of RNASeq, transcriptome project design, quality assessment of reads , trimming of the data, mapping to a reference genome, transcriptome assembly, visualizing read alignments, functional annotation of genes, counting  reads per gene, and differential gene expression.
 
