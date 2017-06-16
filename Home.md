@@ -12,8 +12,11 @@ For enrolled students, please read **[the syllabus](https://github.com/statonlab
 Thanks to all who attended the course. Unfortunately we had a failure in recording on the fourth day, but here are the videos for days 1-3 and the last day.
 
 [Day 1 Video](https://youtu.be/-vQWMngAn1Q)
+
 [Day 2 Video](https://youtu.be/-QLAw9Apdf0)
+
 [Day 3 Video](https://youtu.be/1b2CCluEoiQ)
+
 [Day 5 Video](https://youtu.be/fcr3Y7ZaUcw)
 
 
