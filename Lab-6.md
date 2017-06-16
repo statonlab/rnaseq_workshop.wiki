@@ -104,7 +104,7 @@ mkdir 01_fastqc_qsub
 cd 01_fastqc_qsub
 ```
 
-Lets create a script that can communicate with the Beacon scheduler ( [Torque](http://docs.adaptivecomputing.com/torque/4-2-6/help.htm#topics/2-jobs/requestingRes.htm#size) ). Name a file fastqc.qsub and put into it:
+Lets create a script that can communicate with the Beacon scheduler ( [Torque](http://docs.adaptivecomputing.com/torque/4-2-6/help.htm#topics/2-jobs/requestingRes.htm#size) ). Make a file called **fastqc.qsub** and put into it:
 ```
 #PBS -S /bin/bash
 #PBS -j oe
