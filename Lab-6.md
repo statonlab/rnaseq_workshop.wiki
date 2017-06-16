@@ -39,7 +39,11 @@ do
 done
 ```
 
-You can see that all your files were processed, one by one.
+Now, run this script, you can see that all your files were processed, one by one.
+
+```
+./fastqc_loop.sh
+```
 
 ### Another example of a loop script using STAR.
 ```
