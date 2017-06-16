@@ -51,7 +51,7 @@ cd ../analysis
 mkdir 04_star_loop
 cd 04_star_loop
 ```
-Lets build a new script. First, lets write a loop to iterate over the files and print their names. We'll also use the `basename` command for the first time, which returns the filename without the path attached. In a file called star_loop.sh, put:
+Lets build a new script. First, lets write a loop to iterate over the files and print their names. We'll also use the `basename` command for the first time, which returns the filename without the path attached. Make a file called **star_loop.sh**, put:
 
 ```
 for F in `ls /lustre/medusa/$USER/rnaseq/raw_data/*fastq`
