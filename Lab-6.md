@@ -91,7 +91,7 @@ done
 
 HPC grids have a grid scheduler software - this allows you to submit tens to hundreds to thousands of jobs, then close your computer (ie not interactive!). This is a powerful system that gives individual researchers access to very large computational resources when they are needed.
 
-Beacon schedules jobs on a individual node - so each job gets a really big computer with 16 cores and 256Gb RAM. You can write your command line to utilize all this computation resources (see documentation, look for flags relating to memory and threads). This is overkill for a simple fastqc, skewer or STAR job, but at the moment, we haven't figured out any way to do this more efficiently. We're working with JICS to hopefully come up with a solution.
+Beacon schedules jobs on a individual node - so each job gets a really big computer with 16 cores and 256Gb RAM. You can write a single command line to utilize all this computation resources (see documentation, look for flags relating to memory and threads). Or you can run a set of jobs, such as fastqc, skewer or STAR jobs, all on one node. Lets see an example of this.
 
 Lets try this in a new directory:
 ```
@@ -100,30 +100,34 @@ mkdir 01_fastqc_qsub
 cd 01_fastqc_qsub
 ```
 
-
-First, create a file called file.txt with each file name, one per line. For example:
+Lets create a script that can communicate with the Beacon scheduler. Name a file fastqc.qsub and put into it:
 ```
-/nics/d/home/mstaton1/Poa_RNASeq/raw_data/miseq/R30HR1_S1_L001_R1_001.fastq.gz
-/nics/d/home/mstaton1/Poa_RNASeq/raw_data/miseq/R30HR1_S1_L001_R2_001.fastq.gz
-/nics/d/home/mstaton1/Poa_RNASeq/raw_data/miseq/R30HR2_S2_L001_R1_001.fastq.gz
-/nics/d/home/mstaton1/Poa_RNASeq/raw_data/miseq/R30HR2_S2_L001_R2_001.fastq.gz
-/nics/d/home/mstaton1/Poa_RNASeq/raw_data/miseq/R30HR3_S3_L001_R1_001.fastq.gz
-```
-
-Submission script to run fastqc on each file:
-```
-#PBS -l nodes=1,walltime=01:00:00
-#PBS -t 1-120
-#PBS -N fastqc
+#PBS -S /bin/bash
+#PBS -j oe
+#PBS -l nodes=1
+#PBS -l walltime=7:00
 
 cd $PBS_O_WORKDIR
 
-# get file name
-INPUT=`awk 'NR==n' n=$PBS_ARRAYID filelist.txt`
+for F in `ls /lustre/medusa/mstaton1/rnaseq/raw_data/*fastq`
+do
+	BASE=$( basename $F)
+	echo "file $F - ${HOSTNAME}" > $BASE.output
+	/lustre/medusa/proj/UT-TNEDU0031/software/FastQC/fastqc -o . $F &
+done
 
-echo "command: /nics/d/home/mstaton1/software/FastQC/fastqc -o . $INPUT"
-NODE=`uname -a`
-echo "node: $NODE"
-
-/nics/d/home/mstaton1/software/FastQC/fastqc -o . $INPUT
+wait
 ```
+Submit this job to the system with:
+```
+qsub fastqc.qsh
+```
+
+You can check on the status with:
+```
+qstat
+```
+
+It will continue to run whether you are logged in or not, and the results will be there when you log back in.
+
+Important: Its important
