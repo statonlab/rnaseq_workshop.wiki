@@ -140,3 +140,7 @@ _Enrolled students: Email the PCA plot from DESeq2 to mstaton1@utk.edu_
 
 ## And special thanks to
 [Albrecht von Arnim](http://gst.tennessee.edu/faculty/vonarnim.php), Associate Director of the Genome Science and Technology program and Associate Professor of Biochemistry and Molecular Biology, for conceiving of this course and providing leadership.
+
+## Previous semester materials
+
+[[2017 course home page]]
