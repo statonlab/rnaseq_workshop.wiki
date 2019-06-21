@@ -78,7 +78,8 @@ This demo will use some reads from Jiali Yu's PhD project, which centers around 
 | Material | Instructor |
 | ---       | --- |
 | [Slides - Basics of RNASeq](https://github.com/statonlab/rnaseq_workshop/blob/master/2_basics.pdf) | Meg Staton |
-| [[Lab 1]] - Directory set up, quality assessment, transferring files and trimming | Meg Staton and Fang Liu |
+| [[2019_SetUpAndQC|Lab - Directory set up, quality assessment, transferring files]] | Meg Staton  |
+| [[2019_Trimming|Lab - Trimming reads]] | Fang Liu
 | [Slides - Software Overview](https://github.com/statonlab/rnaseq_workshop/blob/master/SoftwareSlides.pdf) | Meg Staton |
 | [Filesystem Game](https://github.com/statonlab/rnaseq_workshop/blob/master/fsa.pdf) | ??? |
 
