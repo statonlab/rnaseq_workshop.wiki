@@ -101,38 +101,25 @@ _Enrolled students: Take a screen shot of a gene with mapped reads in IGV and em
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
 | [[Lab 5 - Quantification]] | Meg Staton |
-| [[Lab 6 - _In silico_ Functional Annotation | Meg Staton |
+| [[Lab 6 - _In silico_ Functional Annotation]] | Meg Staton |
 
 _Enrolled students: Email the contents of peach10_vs_Araport11_results.e5best.tab to mstaton1@utk.edu_
 
 **Bonus Lessons:**
 * [Slides for Transcriptome Assembly](https://github.com/statonlab/rnaseq_workshop/blob/master/6_TranscriptomeAssembly.pdf)
 * [[Lab 7 - Transcriptome Assembly]]
+* Introduction to R: [part I](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-intro-I.Rmd)
 * Introduction to R: [part II](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-Intro-II.Rmd)
 
 ### Friday
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
 | 9:00am | [Slides - Differential Gene Expression](https://github.com/statonlab/rnaseq_workshop/blob/master/5_DEG.pdf) | Meg Staton |
-| 9:30am | [Lab 5](https://github.com/statonlab/rnaseq_workshop/blob/master/deseq2/DESeq2.Rmd) - Differential Gene Expression | Jiali Yu |
-| 11:00am | [[Lab 6]] - Scaling Up: how to run batch jobs | Matt Huff |
+| 9:30am | [[Lab 7 - Differential Gene Expression]] | Jiali Yu |
+| 11:00am | [[Lab 8 - Scaling Up: how to run batch jobs]] | Matt Huff |
 
 _Enrolled students: Email the PCA plot from DESeq2 to mstaton1@utk.edu_
 
-## A thank you to our previous instructors:
-* Arkadipta Bakshi, PhD student in Genome Science and Technology
-* Jack Davitt, Research Associate in Bioinformatics, Entomology and Plant Pathology
-* Ben Ernest, PhD Graduate Student, Genome Science and Technology
-* Nathan Henry, Research Associate in Bioinformatics, Entomology and Plant Pathology
-* Qidong Jia, PhD Graduate Student, Genome Science and Technology
-* Thomas Lane, Research Associate in Bioinformatics, Entomology and Plant Pathology
-* Punita Manga, PhD Graduate Student, Genome Science and Technology
-* Geri Ragghianti, Newton System Administrator, Office of Information Technology
-* Sagar Utturkar, PhD Graduate Student, Genome Science and Technology
-* Ann Wells, PhD Graduate Student, Genome Science and Technology
-
-## And special thanks to
-[Albrecht von Arnim](http://gst.tennessee.edu/faculty/vonarnim.php), Associate Director of the Genome Science and Technology program and Associate Professor of Biochemistry and Molecular Biology, for conceiving of this course and providing leadership.
 
 ## Previous semester materials
 
