@@ -101,7 +101,7 @@ _Enrolled students: Take a screen shot of a gene with mapped reads in IGV and em
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
 | [[Lab 5 - Quantification]] | Meg Staton |
-| [[Lab 6 - _In silico_ Functional Annotation]] | Meg Staton |
+| [[Lab 6 - Functional Annotation]] | Meg Staton |
 
 _Enrolled students: Email the contents of peach10_vs_Araport11_results.e5best.tab to mstaton1@utk.edu_
 
