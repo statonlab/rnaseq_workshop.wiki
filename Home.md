@@ -90,7 +90,7 @@ _Enrolled students: Email your multiqc file to mstaton1@utk.edu_
 
 | Material | Instructor |
 | ---       | --- |
-| [Slides - Transcriptome Project Design](https://github.com/statonlab/rnaseq_workshop/blob/master/4_projectDesign.pdf) | Meg Staton |
+| [Slides - Transcriptome Project Design and Read Mapping](https://github.com/statonlab/rnaseq_workshop/blob/master/4_projectDesign.pdf) | Meg Staton |
 | [[Lab 3 - Read Mapping]] | Meg Staton |
 | [[Lab 4 - Visualization]] | Matt Huff |
 
@@ -100,8 +100,10 @@ _Enrolled students: Take a screen shot of a gene with mapped reads in IGV and em
 ### Thursday
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
-| [[Lab 5 - Quantification]] | Meg Staton |
+| [[Slides - Counting Reads]] | Meg Staton |
+| [[Lab 5 - Counting Reads]] | Meg Staton |
 | [[Lab 6 - Functional Annotation]] | Meg Staton |
+| [Slides - Differential Gene Expression](https://github.com/statonlab/rnaseq_workshop/blob/master/5_DEG.pdf) | Meg Staton? Jiali Yu and Fang Liu? |
 
 _Enrolled students: Email the contents of peach10_vs_Araport11_results.e5best.tab to mstaton1@utk.edu_
 
@@ -114,9 +116,9 @@ _Enrolled students: Email the contents of peach10_vs_Araport11_results.e5best.ta
 ### Friday
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
-| 9:00am | [Slides - Differential Gene Expression](https://github.com/statonlab/rnaseq_workshop/blob/master/5_DEG.pdf) | Meg Staton |
-| 9:30am | [[Lab 7 - Differential Gene Expression]] | Jiali Yu |
-| 11:00am | [[Lab 8 - Scaling Up: how to run batch jobs]] | Matt Huff |
+| [[Lab 7 - Differential Gene Expression]] | Meg Staton |
+| [[Lab 8 - Scaling Up: how to run batch jobs]] | Matt Huff |
+| [[Lab 9 - Gene Networks]] | Jiali Yu |
 
 _Enrolled students: Email the PCA plot from DESeq2 to mstaton1@utk.edu_
 
