@@ -65,31 +65,31 @@ This demo will use some reads from Jiali Yu's PhD project, which centers around 
 
 
 ### Monday
-| Time     | Material | Instructor |
-| ---      | ---       | --- |
-| 9:00am | [Slides - Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/1_welcome.pdf) and [Syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/EPP531-2017syllabus.pdf) | Meg Staton |
-| 9:20am | NICs account set up | Bobby Whitten |
-| 9:50am | [NICs Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/UT-TNEDU0031.pptx) | Bobby Whitten |
-| 10:45am | [[Linux Review]] | Meg Staton and Abdullah Almsaeed |
+| Material | Instructor |
+| ---       | --- |
+| [Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/1_welcome.pdf) and [Syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/EPP531-2017syllabus.pdf) | Meg Staton |
+| NICs account set up | Bobby Whitten |
+| [NICs Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/UT-TNEDU0031.pptx) | Bobby Whitten |
+| [[Linux Review]] | Meg Staton and Abdullah Almsaeed |
  
 **2pm - Bonus help session for anyone still struggling with linux command line. 118 PBB**
 
 ### Tuesday
-| Time     | Material | Instructor |
-| ---      | ---       | --- |
-| 9:00am | [Slides - Basics of RNASeq](https://github.com/statonlab/rnaseq_workshop/blob/master/2_basics.pdf) | Meg Staton |
-| 9:20am | [[Lab 1]] - Directory set up, quality assessment, transferring files and trimming | Meg Staton and Fang Liu |
-| 9:50am | [Slides - Software Overview](https://github.com/statonlab/rnaseq_workshop/blob/master/SoftwareSlides.pdf) | Miriam Payá Milans |
-| 10:10am | [Filesystem Game](https://github.com/statonlab/rnaseq_workshop/blob/master/fsa.pdf) | Miriam Payá Milans |
+| Material | Instructor |
+| ---       | --- |
+| [Slides - Basics of RNASeq](https://github.com/statonlab/rnaseq_workshop/blob/master/2_basics.pdf) | Meg Staton |
+| [[Lab 1]] - Directory set up, quality assessment, transferring files and trimming | Meg Staton and Fang Liu |
+| [Slides - Software Overview](https://github.com/statonlab/rnaseq_workshop/blob/master/SoftwareSlides.pdf) | Meg Staton |
+| [Filesystem Game](https://github.com/statonlab/rnaseq_workshop/blob/master/fsa.pdf) | ??? |
+
 _Enrolled students: Email your multiqc file to mstaton1@utk.edu_
 
 ### Wednesday
 
-| Time     | Material | Instructor |
-| ---      | ---       | --- |
-| 9:00am | [[Finish up Lab 1]] | Fang |
-| 9:20am | [Slides - Transcriptome Project Design](https://github.com/statonlab/rnaseq_workshop/blob/master/4_projectDesign.pdf) | Meg Staton |
-| 9:40am | [[Lab 2]] - Read Mapping, Visualization and Quantification | Meg Staton and Jiali Yu |
+| Material | Instructor |
+| ---       | --- |
+| [Slides - Transcriptome Project Design](https://github.com/statonlab/rnaseq_workshop/blob/master/4_projectDesign.pdf) | Meg Staton |
+| [[Lab 2]] - Read Mapping, Visualization and Quantification | Meg Staton and Jiali Yu |
 
 
 _Enrolled students: Take a screen shot of a gene with mapped reads in IGV and email to mstaton1@utk.edu_
