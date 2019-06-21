@@ -70,7 +70,8 @@ This demo will use some reads from Jiali Yu's PhD project, which centers around 
 | [Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/1_welcome.pdf) and [Syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/EPP531-2017syllabus.pdf) | Meg Staton |
 | NICs account set up | Bobby Whitten |
 | [NICs Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/UT-TNEDU0031.pptx) | Bobby Whitten |
-| [[Linux Review]] | Meg Staton and Abdullah Almsaeed |
+| [[BLAST teaser]] | Meg Staton |
+| [[Linux Review]] | Abdullah Almsaeed |
  
 **2pm - Bonus help session for anyone still struggling with linux command line. 118 PBB**
 
@@ -78,8 +79,8 @@ This demo will use some reads from Jiali Yu's PhD project, which centers around 
 | Material | Instructor |
 | ---       | --- |
 | [Slides - Basics of RNASeq](https://github.com/statonlab/rnaseq_workshop/blob/master/2_basics.pdf) | Meg Staton |
-| [[2019_SetUpAndQC|Lab - Directory set up, quality assessment, transferring files]] | Meg Staton  |
-| [[2019_Trimming|Lab - Trimming reads]] | Fang Liu
+| [[Lab 1 - Directory set up, quality assessment, transferring files]] | Meg Staton  |
+| [[Lab 2 - Trimming reads]] | Fang Liu |
 | [Slides - Software Overview](https://github.com/statonlab/rnaseq_workshop/blob/master/SoftwareSlides.pdf) | Meg Staton |
 | [Filesystem Game](https://github.com/statonlab/rnaseq_workshop/blob/master/fsa.pdf) | ??? |
 
@@ -90,7 +91,8 @@ _Enrolled students: Email your multiqc file to mstaton1@utk.edu_
 | Material | Instructor |
 | ---       | --- |
 | [Slides - Transcriptome Project Design](https://github.com/statonlab/rnaseq_workshop/blob/master/4_projectDesign.pdf) | Meg Staton |
-| [[Lab 2]] - Read Mapping, Visualization and Quantification | Meg Staton and Jiali Yu |
+| [[Lab 3 - Read Mapping]] | Meg Staton |
+| [[Lab 4 - Visualization]] | Matt Huff |
 
 
 _Enrolled students: Take a screen shot of a gene with mapped reads in IGV and email to mstaton1@utk.edu_
@@ -98,23 +100,22 @@ _Enrolled students: Take a screen shot of a gene with mapped reads in IGV and em
 ### Thursday
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
-| 9:00am | [[Finish Up Lab 2]] - HTSeq | Meg Staton |
-| 9:30am | Introduction to R: [part I](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-intro-I.Rmd) | Ming Chen |
-| 10:45am | [[Lab 4]] - _In silico_ Functional Annotation | Meg Staton |
+| [[Lab 5 - Quantification]] | Meg Staton |
+| [[Lab 6 - _In silico_ Functional Annotation | Meg Staton |
 
 _Enrolled students: Email the contents of peach10_vs_Araport11_results.e5best.tab to mstaton1@utk.edu_
 
 **Bonus Lessons:**
 * [Slides for Transcriptome Assembly](https://github.com/statonlab/rnaseq_workshop/blob/master/6_TranscriptomeAssembly.pdf)
-* [[Lab 3]] - Transcriptome Assembly 
+* [[Lab 7 - Transcriptome Assembly]]
 * Introduction to R: [part II](https://github.com/statonlab/rnaseq_workshop/blob/master/R-intro-MC/R-Intro-II.Rmd)
 
 ### Friday
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
 | 9:00am | [Slides - Differential Gene Expression](https://github.com/statonlab/rnaseq_workshop/blob/master/5_DEG.pdf) | Meg Staton |
-| 9:30am | [Lab 5](https://github.com/statonlab/rnaseq_workshop/blob/master/deseq2/DESeq2.Rmd) - Differential Gene Expression | Miriam Payá Milans |
-| 11:00am | [[Lab 6]] - Scaling Up: how to run batch jobs | Meg Staton |
+| 9:30am | [Lab 5](https://github.com/statonlab/rnaseq_workshop/blob/master/deseq2/DESeq2.Rmd) - Differential Gene Expression | Jiali Yu |
+| 11:00am | [[Lab 6]] - Scaling Up: how to run batch jobs | Matt Huff |
 
 _Enrolled students: Email the PCA plot from DESeq2 to mstaton1@utk.edu_
 
