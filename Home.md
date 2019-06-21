@@ -69,7 +69,7 @@ This demo will use some reads from Jiali Yu's PhD project, which centers around 
 | ---       | --- |
 | [Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/1_welcome.pdf) and [Syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/EPP531-2017syllabus.pdf) | Meg Staton |
 | NICs account set up | Bobby Whitten |
-| [NICs Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/UT-TNEDU0031.pptx) | Bobby Whitten |
+| [ACF Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/UT-TNEDU0031.pptx) | Bobby Whitten |
 | [[BLAST teaser]] | Meg Staton |
 | [[Linux Review]] | Abdullah Almsaeed |
  
@@ -118,7 +118,7 @@ _Enrolled students: Email the contents of peach10_vs_Araport11_results.e5best.ta
 | ---      | ---       | --- |
 | [[Lab 7 - Differential Gene Expression]] | Meg Staton |
 | [[Lab 8 - Scaling Up: how to run batch jobs]] | Matt Huff |
-| [[Lab 9 - Gene Networks]] | Jiali Yu |
+| [[Lab 9 - GO Enrichment]] | Jiali Yu |
 
 _Enrolled students: Email the PCA plot from DESeq2 to mstaton1@utk.edu_
 
