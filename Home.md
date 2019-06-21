@@ -1,31 +1,34 @@
 # Welcome to the RNAseq short course!
 
-The purpose of this wikipedia page is to provide a resource for students and instructors in the RNASeq workshop. 
+The purpose of this wiki page is to provide a resource for students and instructors in the RNASeq workshop. 
 
-Dates: June 12th-16th, 9:00am - 11:30am
+Catalog Information: EPP 531-005 85366
 
-Location: PBB 113
+Dates: July 29th-August 2nd, 9am-12pm
+
+Location: Ag Campus, PBB 113
 
 For enrolled students, please read **[the syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/EPP531-2017syllabus.pdf)**, which includes important information on **attendance and grading**.
 
 ## Videos
-Thanks to all who attended the course. Unfortunately we had a failure in recording on the fourth day, but here are the videos for days 1-3 and the last day.
 
-[Day 1 Video](https://youtu.be/-vQWMngAn1Q)
+[Day 1 Video](coming soon)
 
-[Day 2 Video](https://youtu.be/-QLAw9Apdf0)
+[Day 2 Video](coming soon)
 
-[Day 3 Video](https://youtu.be/1b2CCluEoiQ)
+[Day 3 Video](coming soon)
 
-[Day 5 Video](https://youtu.be/fcr3Y7ZaUcw)
+[Day 4 Video](coming soon)
+
+[Day 5 Video](coming soon)
 
 
 
 ## Introduction
-This workshop is designed to provide a general overview to RNA sequencing data analysis.  Our goal is to provide you with sufficient knowledge to start from raw next generation RNA sequencing data and perform trimming, mapping, visualization, assembly tasks and to identify differentially expressed genes between data sets.  The course runs for 5 days.  Topics covered includes: basics of RNASeq, transcriptome project design, quality assessment of reads , trimming of the data, mapping to a reference genome, transcriptome assembly, visualizing read alignments, functional annotation of genes, counting  reads per gene, and differential gene expression.
+This workshop is designed to provide a general overview to RNA sequencing data analysis.  Our goal is to provide you with sufficient knowledge to start from raw next generation RNA sequencing data and perform trimming, mapping, visualization, assembly tasks and to identify differentially expressed genes between data sets.  The course runs for 5 days.  Topics covered includes: basics of RNASeq, transcriptome project design, quality assessment of reads, trimming of the data, mapping to a reference genome, transcriptome assembly, visualizing read alignments, functional annotation of genes, counting  reads per gene, and differential gene expression.
 
 ## Software
-As we will discuss in the course, there are many viable options for almost every step of processing RNA reads. We've picked what we consider to be respected community standards with solid results for Illumina mRNA sequences derived from a eukaryote. 
+As we will discuss in the course, there are many viable options for almost every step of processing RNA reads. We've picked what we consider to be respected community standards with solid results for eukaryotic mRNA sequenced by an Illumina platform.
 
 * [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - Examine read quality metrics
 * [MultiQC](http://multiqc.info/) - Combine read quality metrics across libraries
@@ -43,34 +46,23 @@ It is highly recommended that everyone have basic linux experience and a basic u
 
 **Students are responsible for bringing their own laptop to class each day.**
 
-
 ## Instructors
 This course has been designed and will be taught by a group of students, staff and faculty at UT:
 * [Meg Staton](http://taes.utk.edu/dynamic/show_person.asp?which=6491), Assistant Professor, Entomology and Plant Pathology
 * [Bobby Whitten](https://www.nics.tennessee.edu/staff?name=whittenr), Group Leader of the User Assistance Group, National Institute for Computational Sciences (NICS)
-* Abdullah Almsaeed, Research Associate in Bioinformatics, Entomology and Plant Pathology
-* Ming Chen, PhD student in Genome Science and Technology
+* Abdullah Almsaeed, Research Associate in Web and Mobile Development, Entomology and Plant Pathology
+* Matt Huff, Research Associate in Bioinformatics, Entomology and Plant Pathology
 * Fang Liu, PhD student in Entomology and Plant Pathology
-* Miriam Payá Milans, Post Doctoral Associate in Bioinformatics, Entomology and Plant Pathology
 * Jiali Yu, PhD student in Genome Science and Technology
 
 ## Code of Conduct
 This workshop is a community event intended for networking and collaboration as well as learning. We value the participation of every member of the scientific community and want all attendees to have an enjoyable and fulfilling experience. Accordingly, all attendees are expected to show respect and courtesy to other attendees throughout the workshop. To make clear what is expected, everyone taking part —instructors, helpers, organizers, and learners—is required to conform to the [[Code of Conduct]]. Any concerns should be emailed directly to Meg Staton. 
 
 ## Course data
-This demo will use some reads from Jiali Yu's PhD project, which centers around the understanding of how trees enter, maintain and exit winter dormancy. This data is not yet in a public database but will be available on the NICS beacon system. If you are following the materials outside the course sessions, feel free email Meg for a copy.
+This demo will use some reads from Jiali Yu's PhD project, which centers around the understanding of how trees enter, maintain and exit winter dormancy. This data is not yet in a public database. If you are following the materials outside the course sessions, feel free email Meg for a copy.
 
-## Logging in
-Be sure to always move from the login node to an interactive session, so that we are not using too many resources on the login node. To begin each day, start by logging into the login node
-```
-ssh youruserid@beacon.nics.utk.edu
-```
-And then request an interactive session
-```
-qsub -I -A UT-TNEDU0031 -l walltime=2:30:00,nodes=1:shrdacc
-```
 ## Schedule
-Class ends at 11:30, but the instructors will have office hours until 12 to help students with their questions.
+
 
 ### Monday
 | Time     | Material | Instructor |
@@ -78,7 +70,7 @@ Class ends at 11:30, but the instructors will have office hours until 12 to help
 | 9:00am | [Slides - Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/1_welcome.pdf) and [Syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/EPP531-2017syllabus.pdf) | Meg Staton |
 | 9:20am | NICs account set up | Bobby Whitten |
 | 9:50am | [NICs Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/UT-TNEDU0031.pptx) | Bobby Whitten |
-| 10:20am | [[Linux Review]] | Meg Staton and Abdullah Almsaeed |
+| 10:45am | [[Linux Review]] | Meg Staton and Abdullah Almsaeed |
  
 **2pm - Bonus help session for anyone still struggling with linux command line. 118 PBB**
 
@@ -86,10 +78,9 @@ Class ends at 11:30, but the instructors will have office hours until 12 to help
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
 | 9:00am | [Slides - Basics of RNASeq](https://github.com/statonlab/rnaseq_workshop/blob/master/2_basics.pdf) | Meg Staton |
-| 9:20am | [Filesystem Game](https://github.com/statonlab/rnaseq_workshop/blob/master/fsa.pdf) | Miriam Payá Milans |
+| 9:20am | [[Lab 1]] - Directory set up, quality assessment, transferring files and trimming | Meg Staton and Fang Liu |
 | 9:50am | [Slides - Software Overview](https://github.com/statonlab/rnaseq_workshop/blob/master/SoftwareSlides.pdf) | Miriam Payá Milans |
-| 10:10am | [[Lab 1]] - Directory set up, quality assessment, transferring files and trimming | Meg Staton and Fang Liu |
-
+| 10:10am | [Filesystem Game](https://github.com/statonlab/rnaseq_workshop/blob/master/fsa.pdf) | Miriam Payá Milans |
 _Enrolled students: Email your multiqc file to mstaton1@utk.edu_
 
 ### Wednesday
