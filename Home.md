@@ -92,7 +92,7 @@ _Enrolled students: Email your multiqc file to mstaton1@utk.edu_
 | ---       | --- |
 | [Slides - Transcriptome Project Design and Read Mapping](https://github.com/statonlab/rnaseq_workshop/blob/master/4_projectDesign.pdf) | Meg Staton |
 | [[Lab 3 - Read Mapping]] | Meg Staton |
-| [[Lab 4 - Visualization]] | Matt Huff |
+| [Lab 4 - Visualization](https://github.com/mestato/statonlabprivate/wiki/Lab-4---Visualizing-Alignments-Using-IGV) | Matt Huff |
 
 
 _Enrolled students: Take a screen shot of a gene with mapped reads in IGV and email to mstaton1@utk.edu_
