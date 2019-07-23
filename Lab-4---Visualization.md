@@ -74,10 +74,6 @@ Go to _File > Load from File..._ and select one or more BAM files to load onto I
 
 The GFF file is loaded in the same manner. It will be added to a Feature track that displays each gene feature, including coding and non-coding regions.
 
-## Saving and Loading Sessions
-
-To save your current IGV session, which will include all alignment and annotation files loaded, go to _File > Save Session..._. To load it, simply go to _File > Open Session..._ and select that session.
-
 ## Navigating IGV
 
 To zoom into a chromosome, you can use the zoom slider on the top right corner of IGV, the `+` or `-` keys on your computer, or click and drag on the genome ruler to select an area of interest.
@@ -85,3 +81,7 @@ To zoom into a chromosome, you can use the zoom slider on the top right corner o
 To scroll through a chromosome, use the left and right arrow keys. The up and down keys will scroll through the selected Alignment track.
 
 Since we have loaded a Feature track, we can jump forward a feature using `Ctrl + F`, and jump back a feature using `Ctrl + B`. Note that Mac users will still need to use the `Ctrl` key, not `Command`.
+
+## Saving and Loading Sessions
+
+To save your current IGV session, which will include all alignment and annotation files loaded, go to _File > Save Session..._. To load it, simply go to _File > Open Session..._ and select that session.
