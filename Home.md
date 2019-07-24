@@ -8,7 +8,7 @@ Dates: July 29th-August 2nd, 9am-12pm
 
 Location: Ag Campus, PBB 113
 
-For enrolled students, please read **[the syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/EPP531-2017syllabus.pdf)**, which includes important information on **attendance and grading**.
+For enrolled students, please read **[the syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/EPP531-2019-RNASeq-syllabus-version1.pdf)**, which includes important information on **attendance and grading**.
 
 ## Videos
 
