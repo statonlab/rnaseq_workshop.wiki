@@ -65,9 +65,15 @@ This demo will use some reads from Jiali Yu's PhD project, which centers around 
 
 
 ### Monday
+
+Goals for Monday
+* to understand grading and learning environment for the course
+* to demonstrate the power of high performance computational systems by seeing a BLAST example
+* to develop (or review) basic usage of the Linux command line
+
 | Material | Instructor |
 | ---       | --- |
-| [Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/1_welcome.pdf) and [Syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/EPP531-2017syllabus.pdf) | Meg Staton |
+| [Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/1_welcome.pdf) and [Syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/EPP531-2019-RNASeq-syllabus-version1.pdf) | Meg Staton |
 | [Slides - Basics of RNASeq](https://github.com/statonlab/rnaseq_workshop/blob/master/2_basics.pdf) | Meg Staton |
 | NICs account set up | Bobby Whitten |
 | [ACF Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/UT-TNEDU0031.pptx) | Bobby Whitten |
