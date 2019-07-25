@@ -34,3 +34,13 @@ Create a directory for yourself within this folder:
 Change into that directory:
 
 `cd youruserid`
+
+---
+
+Check to make sure you are in your directory by using the command for 'print working directory':
+
+`pwd`
+
+This should return:
+
+`/lustre/haven/courses/EPP531-2019Su/youruserid`
