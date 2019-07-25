@@ -1,3 +1,6 @@
+Check location
+==============
+
 Check to make sure you are in your directory by using the command for 'print working directory':
 
 `pwd`
