@@ -28,12 +28,13 @@ Lets take a look:
 ` ls /lustre/haven/courses/EPP531-2019Su/raw_reads`
 
 You should see 6 files:
-8-400.chr1.fq - sample 8 at 400 hours of chill
-8-800.chr1.fq - sample 8 at 800 hours of chill
-9-400.chr1.fq - sample 9 at 400 hours of chill
-9-800.chr1.fq - sample 9 at 800 hours of chill
-10-400.chr1.fq - sample 10 at 400 hours of chill
-10-800.chr1.fq - sample 10 at 800 hours of chill
+
+* 8-400.chr1.fq - sample 8 at 400 hours of chill
+* 8-800.chr1.fq - sample 8 at 800 hours of chill
+* 9-400.chr1.fq - sample 9 at 400 hours of chill
+* 9-800.chr1.fq - sample 9 at 800 hours of chill
+* 10-400.chr1.fq - sample 10 at 400 hours of chill
+* 10-800.chr1.fq - sample 10 at 800 hours of chill
 
 
 Lets take one and look at the quality using the program fastqc. First, load the software with the module program:
