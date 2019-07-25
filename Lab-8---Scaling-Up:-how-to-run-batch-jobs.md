@@ -14,7 +14,7 @@ Previously, you have created a simple loop to be run during an interactive sessi
 Create the following script, which we will save as `fastQC_queue.qsh`:
 
 ```
-#PBS –N blast_example1
+#PBS –N qsub_example
 #PBS –S /bin/bash
 #PBS -A ACF-UTK0011
 #PBS –l nodes=1, walltime=0:10:00
@@ -66,44 +66,6 @@ You will also need to supply your email:
 ```
 #PBS -M <your_email>
 ```
-
-# Advanced Options - Job Arrays
-
-The ACF has a maximum wall time of 24 hours; this presents a problem for many tasks that can take more than a day. Fortunately, certain tasks can be split into what are known as "Job Arrays." We can use the qsub system to launch multiple jobs using a single script. An example of a process that benefits from a job array is NCBI's Basic Local Alignment Search Tool (BLAST), a common way of determining where two sequences overlap.
-
-Return to the main course directory, and make the following directory:
-
-```
-mkdir BLAST
-cd BLAST
-```
-
-We have provided both the "query" fasta file - split into 200 smaller fasta files - and the "database" file. Within the `BLAST` directory, create a new directory - `splits` - and copy the query files into it. The database files will remain in the library directory. Finally, staying within the `BLAST` directory, create an `output` directory to store your results.
-
-Write the following script, saving it as `blast.qsub`:
-
-```
-#PBS –N blast_example
-#PBS –S /bin/bash
-#PBS -A ACF-UTK0011
-#PBS -t 1-200
-#PBS –l nodes=1, walltime=2:00:00
-
-cd $PBS_O_WORKDIR
-
-module load blast
-
-blastx \
- -query /lustre/haven/courses/EPP531-2019Su/BLAST/splits/input.fa.$PBS_ARRAYID \
- -db /lustre/haven/courses/EPP531-2019Su/library/uniprot/uniprot_sprot.fasta \
- -out /lustre/haven/ courses/EPP531-2019Su/BLAST/output/blast_example.$PBS_ARRAYID.xml \
- -evalue 1e-5 \
- -outfmt 6
-```
-
-Adding the `-t 1-200` option to the PBS header allows us to run this script 200 times. You will notice that our input fasta files have numbers, going from 1 to 200, in their names. When you write a code that uses a job array, you replace those numbers with `$PBS_ARRAYID`, which corresponds to each number in the array. So, for example, job #1 will run BLAST on `input.fa.1`, with all output located in `blast_example.1.xml`.
-
-By splitting these files and running them in a job array, we are able to run a job that, otherwise, would go well beyond 24 hours by running a large number of smaller jobs that can be completed in under 24 hours.
 
 # Altering, Deleting, and Tracking Submitted Jobs
 
@@ -168,3 +130,41 @@ qdel <job_id>
 ```
 
 This is useful if, for example, you catch a typo in a script you have already submitted to the queue.
+
+# (OPTIONAL) Advanced Options - Job Arrays
+
+The ACF has a maximum wall time of 24 hours; this presents a problem for many tasks that can take more than a day. Fortunately, certain tasks can be split into what are known as "Job Arrays." We can use the qsub system to launch multiple jobs using a single script. An example of a process that benefits from a job array is NCBI's Basic Local Alignment Search Tool (BLAST), a common way of determining where two sequences overlap.
+
+Return to the main course directory, and make the following directory:
+
+```
+mkdir BLAST
+cd BLAST
+```
+
+We have provided both the "query" fasta file - split into 200 smaller fasta files - and the "database" file. Within the `BLAST` directory, create a new directory - `splits` - and copy the query files into it. The database files will remain in the library directory. Finally, staying within the `BLAST` directory, create an `output` directory to store your results.
+
+Write the following script, saving it as `blast.qsub`:
+
+```
+#PBS –N blast_example
+#PBS –S /bin/bash
+#PBS -A ACF-UTK0011
+#PBS -t 1-200
+#PBS –l nodes=1, walltime=2:00:00
+
+cd $PBS_O_WORKDIR
+
+module load blast
+
+blastx \
+ -query /lustre/haven/courses/EPP531-2019Su/BLAST/splits/input.fa.$PBS_ARRAYID \
+ -db /lustre/haven/courses/EPP531-2019Su/library/uniprot/uniprot_sprot.fasta \
+ -out /lustre/haven/ courses/EPP531-2019Su/BLAST/output/blast_example.$PBS_ARRAYID.xml \
+ -evalue 1e-5 \
+ -outfmt 6
+```
+
+Adding the `-t 1-200` option to the PBS header allows us to run this script 200 times. You will notice that our input fasta files have numbers, going from 1 to 200, in their names. When you write a code that uses a job array, you replace those numbers with `$PBS_ARRAYID`, which corresponds to each number in the array. So, for example, job #1 will run BLAST on `input.fa.1`, with all output located in `blast_example.1.xml`.
+
+By splitting these files and running them in a job array, we are able to run a job that, otherwise, would go well beyond 24 hours by running a large number of smaller jobs that can be completed in under 24 hours.
