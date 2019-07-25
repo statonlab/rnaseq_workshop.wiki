@@ -29,7 +29,6 @@ Let's download some data. Grab some cow and human RefSeq proteins:
 ~~~
 
 ---	
-> Wget?
 > Wget allows you to retrieve files from the internet (I think it stands "web get"). It puts the downloaded file into your current directory.
 ---
 
@@ -40,8 +39,7 @@ This is only part of the human and cow protein files. check out how big they are
 ~~~
 
 ---	
-> ls
-> ls shows you the files in the current directory. The -l flag gives you more information ("long listing") and -h flag makes the size human readable (48349613 is normally printed and refers to bytes, with -h, it prints 47M for megabytes).
+> **ls** shows you the files in the current directory. The -l flag gives you more information ("long listing") and -h flag makes the size human readable (48349613 is normally printed and refers to bytes, with -h, it prints 47M for megabytes).
 ---
 
 ## Load software
