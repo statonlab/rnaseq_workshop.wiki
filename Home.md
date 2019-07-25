@@ -49,7 +49,7 @@ It is highly recommended that everyone have basic linux experience and a basic u
 ## Instructors
 This course has been designed and will be taught by a group of students, staff and faculty at UT:
 * [Meg Staton](http://taes.utk.edu/dynamic/show_person.asp?which=6491), Assistant Professor, Entomology and Plant Pathology
-* [Bobby Whitten](https://www.nics.tennessee.edu/staff?name=whittenr), Group Leader of the User Assistance Group, National Institute for Computational Sciences (NICS)
+* [Nicholas Csercsevits](https://www.jics.utk.edu/personnel?name=nickcser), Joint Institute for Computational Sciences (JICS)
 * Abdullah Almsaeed, Research Associate in Web and Mobile Development, Entomology and Plant Pathology
 * Matt Huff, Research Associate in Bioinformatics, Entomology and Plant Pathology
 * Fang Liu, PhD student in Entomology and Plant Pathology
