@@ -157,7 +157,7 @@ Lets get only very meaningful matches with a different output format:
 	 -db human.1.protein.faa \
 	 -out cow_vs_human_blast_results.tab \
 	 -evalue .1 \
-	 -outfmt 7
+	 -outfmt 6
 ~~~
 
 Whoa!? What are those slashes? In a practical sense, these tell the shell "I'm not done with this command yet". In a literal sense, the forward slash is an "escape" character, and it's telling the shell to ignore the newline and not submit the command for processing.
@@ -199,7 +199,7 @@ Lets run the blast again, but this time let's not have the comment lines, and le
 	-db human.1.protein.faa \
 	-out cow_vs_human_blast_results.tab \
 	-evalue .1 \
-	-outfmt 7 \
+	-outfmt 6 \
 	-max_target_seqs 1
 ~~~	
 
