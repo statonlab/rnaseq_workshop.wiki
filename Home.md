@@ -74,7 +74,7 @@ Goals for Monday
 | Material | Instructor |
 | ---       | --- |
 | [Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/1_welcome.pdf) and [Syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/EPP531-2019-RNASeq-syllabus-version1.pdf) | Meg Staton |
-| [Slides - Basics of RNASeq](https://github.com/statonlab/rnaseq_workshop/blob/master/2_basics.pdf) | Meg Staton |
+| [Slides - Basics of RNASeq](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/2_basics.pdf) | Meg Staton |
 | NICs account set up | Bobby Whitten |
 | [ACF Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/UT-TNEDU0031.pptx) | Bobby Whitten |
 | [[BLAST teaser]] | Meg Staton |
