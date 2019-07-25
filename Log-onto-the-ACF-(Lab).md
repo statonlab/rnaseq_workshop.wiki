@@ -27,6 +27,10 @@ Class directory on ACF:
 
 Create a directory for yourself within this folder:
 
-`mkdir mstaton1`
+`mkdir youruserid`
 
 ---
+
+Change into that directory:
+
+`cd youruserid`
