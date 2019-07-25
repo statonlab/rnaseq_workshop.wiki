@@ -95,8 +95,10 @@ How many sequences are in each one?
 
 This grep command uses the c flag, which reports a count of lines with match to the pattern. In this case, the pattern is a regular expression, meaning match only lines that begin with a >.
 
-This is a bit too big, lets take a smaller set for practice. Lets take the first two sequences of the cow proteins, which we can see are on the first 6 lines
+This is a bit too big, lets take a smaller set for practice. Lets take the first two sequences of the cow proteins. We'll use head to figure out how many lines are needed to get the first two sequences, then put them in a new file.
 ~~~
+        head -n 20 cow.1.protein.faa
+        head -n 16 cow.1.protein.faa
 	head -n 16 cow.1.protein.faa > cow.small.faa
 ~~~	
 
