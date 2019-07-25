@@ -21,10 +21,12 @@ After qsub, if you have problems with line wrappings, try
 
 Class directory on ACF:
 
-`/lustre/haven/courses/EPP622-2018Fa`
+`cd /lustre/haven/courses/EPP531-2019Su`
 
 ---
 
-Your folder in the class directory on ACF:
+Create a directory for yourself within this folder:
 
-`/lustre/haven/courses/EPP622-2018Fa/yourusername`
+`mkdir mstaton1`
+
+---
