@@ -1,9 +1,8 @@
-Log in and do checks
-====================
+##Log in and do checks
 
 First log in to the ACF and go to your home directory. Commands can be found at the bottom of [the course homepage](https://github.com/statonlab/rnaseq_workshop/wiki).
 
-## location check
+### Location check
 Check to make sure you are in your directory by using the command for 'print working directory':
 
 `pwd`
@@ -12,15 +11,14 @@ This should return:
 
 `/lustre/haven/courses/EPP531-2019Su/youruserid`
 
-## debug queue check
+### Login node check
 
-See what computer you are on:
+No one should be on a login node for this exercise. See what computer you are on:
 `uname -a`
 
 If it does not say "login" anywhere in the name, you are good. Otherwise, you need to run the qsub command!
 
-Quality check read files
-========================
+## Quality assessment of read files
 
 Raw data is located in `/lustre/haven/courses/EPP531-2019Su/raw_reads`
 
@@ -35,7 +33,6 @@ You should see 6 files:
 * 9-800.chr1.fq - sample 9 at 800 hours of chill
 * 10-400.chr1.fq - sample 10 at 400 hours of chill
 * 10-800.chr1.fq - sample 10 at 800 hours of chill
-
 
 Lets take one and look at the number of sequences. (Hint: There is a linux utility to count the number of characters, words, and lines in a file. Can you find it online? How would you use it to find the number of sequences in a fastq file?)
 ```
@@ -56,5 +53,7 @@ fastqc -o . /lustre/haven/courses/EPP531-2019Su/raw_reads/8-400.chr1.fq
 
 Fastqc is a bit odd in the fact that it produces html output. We can't view this via terminal because it is text only. We'll need to transfer the files back to our laptops.
 
-Transfer files
-==============
+## Transfer files
+
+
+## Process Multiple Files
