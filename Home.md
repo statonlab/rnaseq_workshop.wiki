@@ -81,7 +81,7 @@ Goals for Monday
 | [[BLAST (Lab)]] | Meg Staton |
 | [[Linux Review]] | Abdullah Almsaeed |
 
-**2pm - Bonus help session for anyone still struggling with linux command line. 118 PBB**
+**1:30pm - Bonus help session for anyone still struggling with linux command line. PBB 154**
 
 ### Tuesday
 | Material | Instructor |
