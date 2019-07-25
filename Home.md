@@ -74,9 +74,10 @@ Goals for Monday
 
 | Material | Instructor |
 | ---       | --- |
-| [Introduction](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/1_welcome.pdf) and [Syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/EPP531-2019-RNASeq-syllabus-version1.pdf) | Meg Staton |
-| [Slides - Basics of RNASeq](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/2_basics.pdf) | Meg Staton |
-| [[BLAST teaser]] | Meg Staton |
+| [Introduction (Slides)](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/1_welcome.pdf) and [Syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/EPP531-2019-RNASeq-syllabus-version1.pdf) | Meg Staton |
+| [Basics of RNASeq (Slides)](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/2_basics.pdf) | Meg Staton |
+| [[Log onto the ACF (Lab)]] | Meg Staton |
+| [[BLAST (Lab)]] | Meg Staton |
 | [[Linux Review]] | Abdullah Almsaeed |
 
 **2pm - Bonus help session for anyone still struggling with linux command line. 118 PBB**
