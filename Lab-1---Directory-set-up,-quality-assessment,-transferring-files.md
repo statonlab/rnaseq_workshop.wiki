@@ -55,5 +55,15 @@ Fastqc is a bit odd in the fact that it produces html output. We can't view this
 
 ## Transfer files
 
+To transfer the files, we'll be using the command SCP, which stands for secure copy.
+
+[Slides on secure copy](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/SCP.pdf)
+
+Here's an example of an scp command, to be run from a terminal on your computer (not from the ACF terminal). IE, open a new terminal, and do not login. Navigate to your own laptop Desktop. Use the following command, but replace both instances of username with your own username.
+
+scp username@datamover1.nics.utk.edu:/lustre/haven/courses/EPP531-2019Su/username/8-400.chr1_fastqc.html .
+Open these files and see what kind of quality we have.
+
+More info about random hexamer priming not being so random
 
 ## Process Multiple Files
