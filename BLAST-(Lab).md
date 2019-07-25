@@ -135,22 +135,20 @@ Now we can run the blast job. We will use blastp, which is appropriate for prote
 	blastp -query cow.small.faa -db human.1.protein.faa -out cow_vs_human_blast_results.txt
 ~~~	
 
-Take a look at the results in nano. Note that there can be more than one match between the query and the same subject. These are referred to as high-scoring segment pairs (HSPs).
+Take a look at the results with cat. Note that there can be more than one match between the query and the same subject. These are referred to as high-scoring segment pairs (HSPs).
+
+~~~
+        cat cow_vs_human_blast_results.txt
+~~~
 
 Lets also take a look at the help pages. Unfortunately there are no man pages (those are usually reserved for shell commands, but some software authors will provide them as well), but there is a text help output
 ~~~
 	blastp -help
 ~~~	
 
-To scroll through slowly
+You can also find this information by searching online.
 
-~~~
-	blastp -help | less
-~~~	
-
-To quit the less screen, press the q key.
-
-Parameters of interest: `-evalue` ( Default is 10?!?) and `-outfmt`
+Parameters of interest: `-evalue` and `-outfmt`
 
 Lets get only very meaningful matches with a different output format:
 ~~~
@@ -162,9 +160,9 @@ Lets get only very meaningful matches with a different output format:
 	 -outfmt 7
 ~~~
 
-Whoa!? What are those slashes? In a practical sense, these tell the shell "I'm not done with this command yet". In a literal sense, the forward slash is an "escape" character, and its telling the shell to interpret the newline as just a newline, not a "submit" of the command.
+Whoa!? What are those slashes? In a practical sense, these tell the shell "I'm not done with this command yet". In a literal sense, the forward slash is an "escape" character, and it's telling the shell to ignore the newline and not submit the command for processing.
 
-Check out the results with nano.
+Check out the results with cat.
 
 Tab delimited has these default columns:
 ~~~
@@ -182,16 +180,7 @@ Tab delimited has these default columns:
 	bitscore	Bit score
 ~~~
 
-I find it very useful to add in the subject sequence description to the tabular output. If you go through help some more, you will find that you can decide which types of output you would like in the tab delimited file and what order they should be in. For example:
-
-~~~
-	blastp \
-	-query cow.small.faa \
-	-db human.1.protein.faa \
-	-out cow_vs_human_blast_results.tab \
-	-evalue .1 \
-	-outfmt "7 std stitle" 
-~~~
+## A larger BLAST example
 
 Lets try a medium sized data set next
 ~~~	
@@ -203,18 +192,15 @@ What size is this db?
 	grep -c '^>' cow.medium.faa 
 ~~~	
 
-Lets run the blast again, but this time lets not have the comment lines, and lets return only the best hit for each query. 
+Lets run the blast again, but this time let's not have the comment lines, and let's return only the best hit for each query. 
 ~~~
 	blastp \
 	-query cow.medium.faa \
 	-db human.1.protein.faa \
 	-out cow_vs_human_blast_results.tab \
 	-evalue .1 \
-	-outfmt "6 std stitle" \
+	-outfmt 7 \
 	-max_target_seqs 1
 ~~~	
 
-This is still very inefficient compared to what we can do. Lets imagine needing to BLAST 50,000 sequences against a database of 500,000 proteins (a surprisingly common task!). By the end of the semester, our goal is to be able to:
-* Write a short python script to split the 50,000 input sequences into a set of 100 files (each containing 500 sequences)
-* Write an ACF submission script that will submit 100 jobs (one for each input file) to the cluster to run in parallel
-* Get the results back in a few short hours!
+This is still very inefficient compared to what we can do. Lets imagine needing to BLAST 50,000 sequences against a database of 5,000,000 proteins (a surprisingly common task!). Learning to use the ACF and do some basic scripting makes this a job that takes a few hours!
