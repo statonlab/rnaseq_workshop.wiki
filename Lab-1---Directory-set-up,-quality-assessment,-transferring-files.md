@@ -37,7 +37,12 @@ You should see 6 files:
 * 10-800.chr1.fq - sample 10 at 800 hours of chill
 
 
-Lets take one and look at the quality using the program fastqc. First, load the software with the module program:
+Lets take one and look at the number of sequences.
+```
+???
+```
+
+Next, lets look at the quality using the program fastqc. First, load the software with the module program:
 ```
 module avail fastqc
 module load fastqc
