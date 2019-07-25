@@ -100,6 +100,7 @@ _Enrolled students: Email your multiqc file to mstaton1@utk.edu_
 | [Slides - Transcriptome Project Design and Read Mapping](https://github.com/statonlab/rnaseq_workshop/blob/master/4_projectDesign.pdf) | Meg Staton |
 | [[Lab 3 - Read Mapping]] | Meg Staton |
 | [[Lab 4 - Visualization]] | Matt Huff |
+| [Slides - Visualization](https://github.com/statonlab/rnaseq_workshop/blob/master/Lab4_Visualization.pptx) | Matt Huff |
 
 
 _Enrolled students: Take a screen shot of a gene with mapped reads in IGV and email to mstaton1@utk.edu_
@@ -125,6 +126,7 @@ _Enrolled students: Email the contents of peach10_vs_Araport11_results.e5best.ta
 | ---      | ---       | --- |
 | [[Lab 7 - Differential Gene Expression]] | Meg Staton |
 | [[Lab 8 - Scaling Up: how to run batch jobs]] | Matt Huff |
+| [Slides - Scaling Up: How to Run Batch Jobs](https://github.com/statonlab/rnaseq_workshop/blob/master/Lab8_ScalingUp.pptx) | Matt Huff |
 | [[Lab 9 - GO Enrichment]] | Jiali Yu |
 
 _Enrolled students: Email the PCA plot from DESeq2 to mstaton1@utk.edu_
