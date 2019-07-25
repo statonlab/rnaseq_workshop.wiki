@@ -6,7 +6,7 @@ Log in to ACF:
 [[Create a handy shortcut for logging in so you don't have to type as much]]
 
 ---
-You have logged into a "login" node, which is **NOT TO BE USED FOR RUNNING BIG COMMANDS**. Generally, anything that takes only a few seconds is ok, anything longer needs to be done on a different server.  How do you know what computer you are on?
+You have logged into a "login" node, which is **NOT TO BE USED FOR RUNNING COMMANDS**. Generally, anything that takes only a few seconds is ok, anything longer needs to be done on a different server.  How do you know what computer you are on?
 
 This is how you find out:
 `uname -a`
