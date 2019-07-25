@@ -22,9 +22,7 @@ Make a directory to hold our blast lesson. Make sure you are in your own folder 
 	cd blast_examples
 ~~~
 
-wget doesn't work on compute nodes. So anytime you need to download data, you will have to do it on the login node. Lets start by downloading some data.
-
-Grab some cow and human RefSeq proteins:
+Let's download some data. Grab some cow and human RefSeq proteins:
 ~~~
 	wget ftp://ftp.ncbi.nih.gov/refseq/B_taurus/mRNA_Prot/cow.1.protein.faa.gz
 	wget ftp://ftp.ncbi.nih.gov/refseq/H_sapiens/mRNA_Prot/human.1.protein.faa.gz
@@ -36,19 +34,7 @@ This is only part of the human and cow protein files. check out how big they are
          ls -lh
 ~~~
 
-Now we can get an interactive session on a compute node.
-
-~~~
-	qsub -I -A ACF-UTK0085 -q debug -l walltime=1:00:00,nodes=1
-~~~
-
-Change back to the directory with your blast files
-
-~~~
-        cd /lustre/haven/courses/EPP622-2018Fa/yourusername
-~~~
-
-## Interactive session and load software
+## Load software
 
 BLAST is available through [the module system](http://modules.sourceforge.net/). This is a way for a computer system to manage many software packages and make them available to users. Lets see what software is available on the ACF:
 
@@ -87,7 +73,7 @@ BLAST has a number of possible programs to run depending on whether you have nuc
 The database files are both gzipped, so lets unzip them
 ~~~
 	gunzip *gz
-	ls
+	ls -lh
 ~~~
 Take a look at the head of each file:
 ~~~
@@ -95,7 +81,7 @@ Take a look at the head of each file:
 	head human.1.protein.faa 
 ~~~	
 
-Note that the files are in fasta format, even though they end if ".faa" instead of the usual ".fasta". This NCBI's way of denoting that this is a fasta file with amino acids instead of nucleotides.
+Note that the files are in fasta format, even though they end in ".faa" instead of the usual ".fasta". This NCBI's way of denoting that this is a fasta file with amino acids instead of nucleotides.
 	
 How many sequences are in each one?
 ~~~
