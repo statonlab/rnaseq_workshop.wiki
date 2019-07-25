@@ -129,6 +129,30 @@ _Enrolled students: Email the contents of peach10_vs_Araport11_results.e5best.ta
 
 _Enrolled students: Email the PCA plot from DESeq2 to mstaton1@utk.edu_
 
+## Log in Info
+
+Log in to ACF:
+
+   `   ssh yourusername@duo.acf.tennessee.edu`
+
+---
+
+Qsub to the Debug Queue:
+
+`qsub -I -A ACF-UTK0085 -q debug -l walltime=1:00:00,nodes=1:ppn=1,naccesspolicy=singleaccount`
+
+---
+
+Change to your directory for the class on ACF:
+
+`cd /lustre/haven/courses/EPP531-2019Su/youruserid`
+
+---
+
+After qsub, if you have problems with line wrappings, try
+
+`resize`
+
 
 ## Previous semester materials
 
