@@ -11,7 +11,7 @@ This should return:
 
 BLAST
 ====
-BLAST is one of the most common bioinformatic tools out there, and many biology students learn to run BLAST for individual or small sets of sequences via a web interface: [you can find a quick overview of web BLAST here](http://www.bradfordcondon.com/2017/05/03/remoteBlast/). The most popular is probably [NCBI BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi). You can scale up your BLAST runs significantly on an HPC.  
+BLAST is one of the most common bioinformatic tools out there, and many biology students learn to run BLAST for individual or small sets of sequences via a web interface: [you can find a quick overview of web BLAST here](https://digitalworldbiology.com/blast). The most popular is probably [NCBI BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi). You can scale up your BLAST runs significantly on an HPC.  
 
 ## Get Data
 
