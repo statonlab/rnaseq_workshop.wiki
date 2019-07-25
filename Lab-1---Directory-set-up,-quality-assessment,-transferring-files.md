@@ -37,7 +37,7 @@ You should see 6 files:
 * 10-800.chr1.fq - sample 10 at 800 hours of chill
 
 
-Lets take one and look at the number of sequences.
+Lets take one and look at the number of sequences. (Hint: There is a linux utility to count the number of characters, words, and lines in a file. Can you find it online? How would you use it to find the number of sequences in a fastq file?)
 ```
 ???
 ```
@@ -48,7 +48,7 @@ module avail fastqc
 module load fastqc
 ```
 
-Its straightforward to run the command with a single file. We need to specify the output should be placed in this directory (the directory you are currently in.) To do this, we will use the flag '-o' and the '.' to indicate 'here'.
+It's straightforward to run the command with a single file. We need to specify the output should be placed in this directory (the directory you are currently in.) To do this, we will use the flag '-o' and the '.' to indicate 'here'.
 
 ```
 fastqc -o . /lustre/haven/courses/EPP531-2019Su/raw_reads/8-400.chr1.fq
