@@ -101,6 +101,8 @@ How many sequences are in each one?
 	grep -c '^>' cow.1.protein.faa
 	grep -c '^>' human.1.protein.faa 
 ~~~
+
+
 ---	
 > **grep** is short had for "globally search a regular expression and print". So what exactly is a regular expression? Well, its a formal language to define search patterns. In this case, we are asking to search for lines that begin with (the ^ symbol) a greater than sign. Regular expressions (also known as regex) are extremely powerful, and if you are going to be doing a lot of file manipulation and data science, worth learning more about!
 ---
@@ -115,7 +117,7 @@ This is a bit too big, lets take a smaller set for practice. Lets take the first
 ~~~	
 
 ---
-> > is a redirect symbol. Instead of printing the lines to the screen, it prints them to a file.
+> \> is a redirect symbol. Instead of printing the lines to the screen, it prints them to a file.
 ---
 
 Now we can blast these two cow sequences against the set of human sequences. First, we need to tell blast about our database. BLAST needs to do some pre-work on the database file prior to searching. This helps to make the software work a lot faster. Use the makeblastdb  command:
