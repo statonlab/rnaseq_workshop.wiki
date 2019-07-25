@@ -27,12 +27,22 @@ Let's download some data. Grab some cow and human RefSeq proteins:
 	wget ftp://ftp.ncbi.nih.gov/refseq/B_taurus/mRNA_Prot/cow.1.protein.faa.gz
 	wget ftp://ftp.ncbi.nih.gov/refseq/H_sapiens/mRNA_Prot/human.1.protein.faa.gz
 ~~~
-	
+
+---	
+> Wget?
+> Wget allows you to retrieve files from the internet (I think it stands "web get"). It puts the downloaded file into your current directory.
+---
+
 This is only part of the human and cow protein files. check out how big they are:
 
 ~~~
          ls -lh
 ~~~
+
+---	
+> ls
+> ls shows you the files in the current directory. The -l flag gives you more information ("long listing") and -h flag makes the size human readable (48349613 is normally printed and refers to bytes, with -h, it prints 47M for megabytes).
+---
 
 ## Load software
 
@@ -75,11 +85,17 @@ The database files are both gzipped, so lets unzip them
 	gunzip *gz
 	ls -lh
 ~~~
+
 Take a look at the head of each file:
 ~~~
 	head cow.1.protein.faa 
 	head human.1.protein.faa 
 ~~~	
+
+---	
+> head
+> head retrieves the first ten lines of a file and prints them to the screen. `head -n 30 filename` prints the first 30 lines to the screen.
+---
 
 Note that the files are in fasta format, even though they end in ".faa" instead of the usual ".fasta". This NCBI's way of denoting that this is a fasta file with amino acids instead of nucleotides.
 	
