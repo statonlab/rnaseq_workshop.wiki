@@ -7,18 +7,18 @@ Author      |  Date
 Fang Liu    |  07/26/2019
 
 
-### Any thoughts? 
+## Any thoughts? 
 
 * Why trimming? 
 * How does trimming work? 
 * Advantages and disadvantages?
 
-#### Available software
+## Available software
 
 * **Skewer**
 * **Trimmomatic**
 
-#### Skewer as an example
+## Skewer as an example
 
 1. Let's make a directory, named with 02_skewer
 
