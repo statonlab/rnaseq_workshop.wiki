@@ -18,7 +18,7 @@ Fang Liu    |  07/26/2019
 * **Skewer**
 * **Trimmomatic**
 
-## Skewer as an example
+## Let's use skewer to trim the raw reads (each run will take 5min, here we just run skewer on one sample as a demo)
 
 1. Let's make a directory, named with 02_skewer
 
@@ -39,5 +39,8 @@ skewer -x ../adapter.fa \
 
 ```
 
+## For loop code if you are interested
 
+```
+```
 
