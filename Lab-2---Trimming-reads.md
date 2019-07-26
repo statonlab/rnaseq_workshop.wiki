@@ -1,8 +1,10 @@
 
 Trimming using skewer  
 ---
-Fang Liu | 07/26/2019
---------- -----------
+
+Author      |  Date
+----------  |  ---------
+Fang Liu    |  07/26/2019
 
 
 
