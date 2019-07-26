@@ -128,7 +128,7 @@ _Enrolled students: Email the contents of peach10_vs_Araport11_results.e5best.ta
 | [[Lab 7 - Differential Gene Expression]] | Meg Staton |
 | [[Lab 8 - Scaling Up: how to run batch jobs]] | Matt Huff |
 | [Slides - Scaling Up: How to Run Batch Jobs](https://github.com/statonlab/rnaseq_workshop/blob/master/Lab8_ScalingUp.pptx) | Matt Huff |
-| [[Lab 9 - GO Enrichment]] | Jiali Yu |
+| [Lab 9 - GO Enrichment](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/9_GOenrichment.pdf) | Jiali Yu |
 
 _Enrolled students: Email the PCA plot from DESeq2 to mstaton1@utk.edu_
 
