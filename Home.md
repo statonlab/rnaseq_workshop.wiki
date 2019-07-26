@@ -89,7 +89,7 @@ Goals for Monday
 | [[Lab 1 - Directory set up, quality assessment, transferring files]] | Meg Staton  |
 | [[Lab 2 - Trimming reads]] | Fang Liu |
 | [Slides - Software Overview](https://github.com/statonlab/rnaseq_workshop/blob/master/SoftwareSlides.pdf) | Meg Staton |
-| [Filesystem practice](https://github.com/statonlab/rnaseq_workshop/blob/master/filesystem.pdf) | Fang Liu |
+| [Filesystem practice slides](https://github.com/statonlab/rnaseq_workshop/blob/master/filesystem.pdf) and [lab] () | Fang Liu |
 
 _Enrolled students: Email your multiqc file to mstaton1@utk.edu_
 
