@@ -7,17 +7,21 @@ Let's create a feedback file and add some comments about this workshop. Feedback
 
 ## Purpose
 
-* ``Practice`` basis linux command, especially those related to file system navigation
-* ``Collect`` some of your major information and feedbacks
+* **Practice** basis linux command, especially those related to file system navigation
+* **Collect** some of your major information and feedbacks
 
 ## Let's start
 
 1. Have a quick review of below commands
 
 ``pwd``
+
 ``cd``
+
 ``mkdir``
+
 ``ls``
+
 ``man``
 
 2. Some warm up - Let's navigate to the ``filesystem`` directory, and then ``University of Tennessee`` directory
