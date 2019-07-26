@@ -109,10 +109,10 @@ _Enrolled students: Take a screen shot of a gene with mapped reads in IGV and em
 ### Thursday
 | Time     | Material | Instructor |
 | ---      | ---       | --- |
-| [[Slides - Counting Reads]] | Meg Staton |
-| [[Lab 5 - Counting Reads]] | Meg Staton |
-| [[Lab 6 - Functional Annotation]] | Meg Staton |
-| [Slides - Differential Gene Expression](https://github.com/statonlab/rnaseq_workshop/blob/master/5_DEG.pdf) | Meg Staton and Fang Liu? | Meg Staton and Fang Liu
+| [[Slides - Counting Reads]] | Meg Staton | Meg Staton
+| [[Lab 5 - Counting Reads]] | Meg Staton | Meg Staton
+| [[Lab 6 - Functional Annotation]] | Meg Staton | Meg Staton
+| [Slides - Differential Gene Expression](https://github.com/statonlab/rnaseq_workshop/blob/master/5_DEG.pdf) | Meg Staton and Fang Liu | Meg Staton and Fang Liu
 
 _Enrolled students: Email the contents of peach10_vs_Araport11_results.e5best.tab to mstaton1@utk.edu_
 
