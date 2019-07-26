@@ -17,3 +17,27 @@ Fang Liu    |  07/26/2019
 
 * **Skewer**
 * **Trimmomatic**
+
+#### Skewer as an example
+
+1. Let's make a directory, named with 02_skewer
+
+```
+mkdir 02_skewer
+```
+
+2. Load the skewer software into your working environment
+
+```
+module load skewer
+```
+
+3. run skewer with one sample
+
+```
+skewer -x ../adapter.fa \
+
+```
+
+
+
