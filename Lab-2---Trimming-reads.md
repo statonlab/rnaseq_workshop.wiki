@@ -1,8 +1,6 @@
 ---
 Trimming using skewer  
-
-Fang Liu
----
+Fang Liu | 07/26/2019
 
 
 Why trimming? How does trimming work? Advantages and disadvantages?
