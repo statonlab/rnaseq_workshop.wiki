@@ -14,27 +14,29 @@ Let's create a feedback file and add some comments about this workshop. Feedback
 
 1. Have a quick review of below commands
 
-``pwd``
+   ``pwd``
 
-``cd``
+   ``cd``
 
-``mkdir``
+   ``mkdir``
 
-``ls``
+   ``ls``
 
-``man``
+   ``man``
 
 2. Some warm up - Let's navigate to the ``filesystem`` directory, and then ``University of Tennessee`` directory
 
-``cd /lustre/haven/courses/EPP531-2019Su/filesystem``
+   ``cd /lustre/haven/courses/EPP531-2019Su/filesystem``
+
 OR
-``cd ./filesystem``
+
+   ``cd ./filesystem``
 
 3. Let's look at the file system structure using a script
 
-```
-sh file_system_tree.sh 
-``` 
+   ```
+   sh file_system_tree.sh 
+   ``` 
 
 4. **Your job**
 
