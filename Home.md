@@ -99,6 +99,7 @@ _Enrolled students: Email your multiqc file to mstaton1@utk.edu_
 | ---       | --- |
 | [Slides - Transcriptome Project Design and Read Mapping](https://github.com/statonlab/rnaseq_workshop/blob/master/4_projectDesign.pdf) | Meg Staton |
 | [[Lab 3 - Read Mapping]] | Meg Staton |
+| [Slides - When Read Mapping Fails](https://github.com/statonlab/rnaseq_workshop/blob/master/RNASeqPowerpoint.pptx) | Matt Huff |
 | [[Lab 4 - Visualization]] | Matt Huff |
 | [Slides - Visualization](https://github.com/statonlab/rnaseq_workshop/blob/master/Lab4_Visualization.pptx) | Matt Huff |
 
