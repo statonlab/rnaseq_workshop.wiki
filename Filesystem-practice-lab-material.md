@@ -5,12 +5,12 @@ Fang Liu | 07/26/2019
 
 Let's create a feedback file and add some comments about this workshop. Feedbacks help us to do a better job, always!
 
-**Purpose**
+## Purpose
 
 * ``Practice`` basis linux command, especially those related to file system navigation
 * ``Collect`` some of your major information and feedbacks
 
-#### Let's start
+## Let's start
 
 1. Have a quick review of below commands
 
@@ -34,7 +34,13 @@ sh file_system_tree.sh
 
 4. **Your job**
 
+   * Navigate to your College
+   * Create a directory using your department as the name
+   * Inside of your department directory, create a directory with your name.
+
+5. Are you ready to provide some feedbacks?
+
+   * ``vim feedbacks``
+   * type in some feedbacks
+   * save the changes using ``:wq``
  
-
-
-
