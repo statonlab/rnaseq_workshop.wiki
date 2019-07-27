@@ -77,6 +77,7 @@ Open these files and see what kind of quality we have.
 We're going to use a for loop to run the same command on multiple files. If you are just learning Linux command line and/or programming for the first time, this might be too advanced. Thats ok! Just store it away as something you'll look up after you've got some more practice and in the meantime, copy and paste.
 
 Let start by building a for loop that returns each fastq file.
+
 ~
 for f in /lustre/haven/courses/EPP531-2019Su/raw_reads/*fq
 do
@@ -85,6 +86,7 @@ done
 ~
 
 Now we can add a FastQC step and run it on each fastq file.
+
 ~
 for f in /lustre/haven/courses/EPP531-2019Su/raw_reads/*fq
 do
