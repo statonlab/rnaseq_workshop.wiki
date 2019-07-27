@@ -61,10 +61,10 @@ To transfer the files, we'll be using the command SCP, which stands for secure c
 
 Here's an example of an scp command, to be run from a terminal on your computer (not from the ACF terminal). IE, open a new terminal, and do not ssh. Navigate to your own laptop Desktop. Use the following command, but replace both instances of username with your own username.
 
-~
+```
 scp username@datamover1.nics.utk.edu:/lustre/haven/courses/EPP531-2019Su/username/8-400.chr1_fastqc.html .
 Open these files and see what kind of quality we have.
-~
+```
 
 ## Interpret the FASTQC output
 
@@ -78,19 +78,19 @@ We're going to use a for loop to run the same command on multiple files. If you 
 
 Let start by building a for loop that returns each fastq file.
 
-~
+```
 for f in /lustre/haven/courses/EPP531-2019Su/raw_reads/*fq
 do
 echo $f
 done
-~
+```
 
 Now we can add a FastQC step and run it on each fastq file.
 
-~
+```
 for f in /lustre/haven/courses/EPP531-2019Su/raw_reads/*fq
 do
 fastqc -o . /lustre/haven/courses/EPP531-2019Su/raw_reads/8-400.chr1.fq
 done
-~
+```
 
