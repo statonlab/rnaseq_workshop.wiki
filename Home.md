@@ -31,18 +31,16 @@ This workshop is designed to provide a general overview to RNA sequencing data a
 As we will discuss in the course, there are many viable options for almost every step of processing RNA reads. We've picked what we consider to be respected community standards with solid results for eukaryotic mRNA sequenced by an Illumina platform.
 
 * [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - Examine read quality metrics
-* [MultiQC](http://multiqc.info/) - Combine read quality metrics across libraries
 * [Skewer](https://github.com/relipmoc/skewer) - Trim adapters and low quality bases from reads
 * [STAR](https://github.com/alexdobin/STAR) - Map reads to reference genome
 * [samtools](http://www.htslib.org/) - Manipulate sam/bam files, light weight alignment viewer
 * [IGV](https://www.broadinstitute.org/igv/) - Sophisticated alignment viewer
 * [HTseq-count](http://www-huber.embl.de/users/anders/HTSeq/doc/count.html) - Quantify reads per feature (ie gene)
 * [DESeq2](http://www.bioconductor.org/packages/release/bioc/html/DESeq2.html) - Statistical testing of differential gene expression
-* [Trinity](https://trinityrnaseq.github.io/) - Assemble reads into consensus transcripts
 * [BLAST](http://www.ncbi.nlm.nih.gov/BLAST/blast_program.shtml) - Search reads against a sequence database for sequence similarity 
 
 ## Prerequisites
-It is highly recommended that everyone have basic linux experience and a basic understanding of RNA from a biological perspective and RNA sequencing from a laboratory perspective.
+It is recommended that everyone have basic linux experience and a basic understanding of RNA from a biological perspective and RNA sequencing from a laboratory perspective.
 
 **Students are responsible for bringing their own laptop to class each day.**
 
@@ -74,12 +72,14 @@ Goals for Monday
 
 | Material | Instructor |
 | ---       | --- |
-| [Introduction (Slides)](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/1_welcome.pdf) and [Syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/EPP531-2019-RNASeq-syllabus-version1.pdf) | Meg Staton |
-| Overview of the ACF | Nick Csercsevits |
-| [Basics of RNASeq (Slides)](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/2_basics.pdf) | Meg Staton |
-| [[Log onto the ACF (Lab)]] | Meg Staton |
-| [[BLAST (Lab)]] | Meg Staton |
-| [[Linux Review]] | Abdullah Almsaeed |
+| 9:00am - [Introduction (Slides)](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/2_basics.pdf) and [Syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/EPP531-2019-RNASeq-syllabus-version1.pdf) | Meg Staton |
+| 9:30am - Overview of the ACF | Nick Csercsevits |
+| Break | | 
+| 10:15 [[Log onto the ACF (Lab)]] | Meg Staton |
+| 10:30 [[BLAST (Lab)]] | Meg Staton |
+| 11:00 [[Linux Review]] | Abdullah Almsaeed |
+
+HW: Send me the first ten lines of the `cow_vs_human_medium_blast_results.tab` file from the end of the blast lesson.
 
 **1:30pm - Bonus help session for anyone still struggling with linux command line. PBB 154**
 
