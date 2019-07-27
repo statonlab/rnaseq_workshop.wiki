@@ -74,10 +74,10 @@ Goals for Monday
 | ---       | --- |
 | 9:00am - [Introduction (Slides)](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/2_basics.pdf) and [Syllabus](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/EPP531-2019-RNASeq-syllabus-version1.pdf) | Meg Staton |
 | 9:30am - Overview of the ACF | Nick Csercsevits |
-| Break | | 
-| 10:15 [[Log onto the ACF (Lab)]] | Meg Staton |
-| 10:30 [[BLAST (Lab)]] | Meg Staton |
-| 11:00 [[Linux Review]] | Abdullah Almsaeed |
+| 10:00 - [[Log onto the ACF (Lab)]] | Meg Staton |
+| 10 minute Break | | 
+| 10:30 - [[BLAST (Lab)]] | Meg Staton |
+| 11:00 - [[Linux Review]] | Abdullah Almsaeed |
 
 HW: Send me the first ten lines of the `cow_vs_human_medium_blast_results.tab` file from the end of the blast lesson.
 
@@ -86,9 +86,10 @@ HW: Send me the first ten lines of the `cow_vs_human_medium_blast_results.tab` f
 ### Tuesday
 | Material | Instructor |
 | ---       | --- |
-| [[Lab 1 - Directory set up, quality assessment, transferring files]] | Meg Staton  |
-| [[Lab 2 - Trimming reads]] | Fang Liu |
-| [Slides - Software Overview](https://github.com/statonlab/rnaseq_workshop/blob/master/SoftwareSlides.pdf) | Meg Staton |
+| 9:00 - [[Lab 1 - Directory set up, quality assessment, transferring files]] | Meg Staton  |
+| 9:45 - [Slides - Software Overview](https://github.com/statonlab/rnaseq_workshop/blob/master/SoftwareSlides.pdf) | Meg Staton |
+| 10 minute break | | 
+| 10:30 - [[Lab 2 - Trimming reads]] | Fang Liu |
 | [Filesystem practice slides](https://github.com/statonlab/rnaseq_workshop/blob/master/filesystem.pdf) and [lab] () | Fang Liu |
 
 _Enrolled students: Email your multiqc file to mstaton1@utk.edu_
