@@ -96,15 +96,16 @@ Goals for Tuesday
 | 9:45 - [Slides - Workflow Overview, Quality Assessment, Read Trimming](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/3_workflow_QC_trimming.pdf) | Meg Staton |
 | 10 minute break | | 
 | 10:30 - [[Lab 2 - Trimming reads]] | Fang Liu |
-| [Filesystem practice slides](https://github.com/statonlab/rnaseq_workshop/blob/master/filesystem.pdf) and [lab] () | Fang Liu |
+| 11:00 - [Slides - Read Mapping]() | Meg Staton | 
+| 11:30 - [Filesystem practice slides](https://github.com/statonlab/rnaseq_workshop/blob/master/filesystem.pdf) and [lab] () | Fang Liu |
 
-_Enrolled students: Email your multiqc file to mstaton1@utk.edu_
+HW: Email your 8-400 fastqc file to mstaton1@utk.edu.
 
 ### Wednesday
 
 | Material | Instructor |
 | ---       | --- |
-| [Slides - Transcriptome Project Design and Read Mapping](https://github.com/statonlab/rnaseq_workshop/blob/master/4_projectDesign.pdf) | Meg Staton |
+| [Slides - Transcriptome Project Design and Read Mapping](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/4_projectDesign.pdf) | Meg Staton |
 | [[Lab 3 - Read Mapping]] | Meg Staton |
 | [Slides - When Read Mapping Fails](https://github.com/statonlab/rnaseq_workshop/blob/master/RNASeqPowerpoint.pptx) | Matt Huff |
 | [[Lab 4 - Visualization]] | Matt Huff |
