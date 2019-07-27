@@ -132,13 +132,13 @@ Note that this makes a lot of extra files, with the same name as the database pl
 Now we can run the blast job. We will use blastp, which is appropriate for protein to protein comparisons.
 
 ~~~
-	blastp -query cow.small.faa -db human.1.protein.faa -out cow_vs_human_blast_results.txt
+	blastp -query cow.small.faa -db human.1.protein.faa -out cow_vs_human_small_blast_results.txt
 ~~~	
 
 Take a look at the results with cat. Note that there can be more than one match between the query and the same subject. These are referred to as high-scoring segment pairs (HSPs).
 
 ~~~
-        cat cow_vs_human_blast_results.txt
+        cat cow_vs_human_small_blast_results.txt
 ~~~
 
 Lets also take a look at the help pages. Unfortunately there are no man pages (those are usually reserved for shell commands, but some software authors will provide them as well), but there is a text help output
@@ -155,7 +155,7 @@ Lets get only very meaningful matches with a different output format:
 	 blastp \
 	 -query cow.small.faa \
 	 -db human.1.protein.faa \
-	 -out cow_vs_human_blast_results.tab \
+	 -out cow_vs_human_small_blast_results.tab \
 	 -evalue .1 \
 	 -outfmt 6
 ~~~
@@ -197,7 +197,7 @@ Lets run the blast again, but this time let's not have the comment lines, and le
 	blastp \
 	-query cow.medium.faa \
 	-db human.1.protein.faa \
-	-out cow_vs_human_blast_results.tab \
+	-out cow_vs_human_medium_blast_results.tab \
 	-evalue .1 \
 	-outfmt 6 \
 	-max_target_seqs 1
