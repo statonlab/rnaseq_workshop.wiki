@@ -84,6 +84,12 @@ HW: Send me the first ten lines of the `cow_vs_human_medium_blast_results.tab` f
 **1:30pm - Bonus help session for anyone still struggling with linux command line. PBB 154**
 
 ### Tuesday
+Goals for Tuesday
+* Understand why quality assessment of reads matters and what metrics are important.
+* Understand the reasons why read trimming may be needed and when it isn't.
+* Learn to perform quality assessment and trimming of reads.
+* Become comfortable moving around in a Linux filesystem.
+
 | Material | Instructor |
 | ---       | --- |
 | 9:00 - [[Lab 1 - Directory set up, quality assessment, transferring files]] | Meg Staton  |
