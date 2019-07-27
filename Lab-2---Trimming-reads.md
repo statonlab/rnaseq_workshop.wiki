@@ -75,9 +75,58 @@ skewer \
 -o 8-400.chr1 \
 /lustre/haven/courses/EPP531-2019Su/raw_reads/8-400.chr1.fq 
 ```
+### What did skewer do?
 
-## For loop code if you are interested
+Skewer puts out a log file, named trimmed.log by default. Lets look at it
 
 ```
+cat trimmed.log
 ```
+
+We can also look at the length of the reads in the original file and in the new file, to see how it has changed. I found [this code on Biostars](https://www.biostars.org/p/72433/) and it works great! Biostars and [Seqanswers](http://seqanswers.com/) are both great resources for getting help.
+
+New trimmed file:
+```
+awk 'NR%4 == 2 {lengths[length($0)]++} END {for (l in lengths) {print l, lengths[l]}}' 8-400.chr1-trimmed.fastq | sort -n
+```
+Does it match the log file?
+
+Original file:
+```
+awk 'NR%4 == 2 {lengths[length($0)]++} END {for (l in lengths) {print l, lengths[l]}}' ../raw_reads/8-400.chr1.fq | sort -n
+```
+What changed?
+
+## Running all the files with a for loop
+
+You could run these one by one, just like we did above. But if you have many samples, that gets impractical fast. Lets try building another for loop. 
+
+Let's start off the same way as last time, building a for loop that only finds the files we want and prints their names.
+
+```
+for f in /lustre/haven/courses/EPP531-2019Su/raw_reads/*fq
+do
+echo $f
+done
+```
+
+The skewer command is a bit more complex than fastqc. We need to have an output file name, which is based on the input file name but slightly different. We are going to use some handy commands (basename and sed) to extract the sample name from the file name so we can build the new output file name. In this case, basename will removing the path (removes '/lustre/haven/courses/EPP531-2019Su/raw_reads/') and then sed is using a regular expression to remove the part of the file name that isn't the sample name (ie removes '.chr1.fq'). Lets see how that works.
+
+~
+for f in /lustre/haven/courses/EPP531-2019Su/raw_reads/*fq
+do 
+base=$(basename $f | sed 's/.chr1.fq//g')
+echo "base $base"
+done
+~
+
+And now we are confident we have the filename and the sample name, so we can run skewer on each one.
+~
+for f in /lustre/haven/courses/EPP531-2019Su/raw_reads/*fq
+do 
+base=$(basename $f | sed 's/.chr1.fq//g')
+echo "working on $base"
+skewer -x /lustre/haven/courses/EPP531-2019Su/raw_reads/adapters.fasta -l 30 -o $base $f >& $base.log
+done
+~
 
