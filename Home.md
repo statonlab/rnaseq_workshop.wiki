@@ -87,7 +87,7 @@ HW: Send me the first ten lines of the `cow_vs_human_medium_blast_results.tab` f
 | Material | Instructor |
 | ---       | --- |
 | 9:00 - [[Lab 1 - Directory set up, quality assessment, transferring files]] | Meg Staton  |
-| 9:45 - [Slides - Software Overview](https://github.com/statonlab/rnaseq_workshop/blob/master/SoftwareSlides.pdf) | Meg Staton |
+| 9:45 - [Slides - Workflow Overview, Quality Assessment, Read Trimming](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/3_workflow_QC_trimming.pdf) | Meg Staton |
 | 10 minute break | | 
 | 10:30 - [[Lab 2 - Trimming reads]] | Fang Liu |
 | [Filesystem practice slides](https://github.com/statonlab/rnaseq_workshop/blob/master/filesystem.pdf) and [lab] () | Fang Liu |
