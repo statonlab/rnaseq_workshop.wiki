@@ -1,4 +1,4 @@
-##Log in and do checks
+## Log in and do checks
 
 First log in to the ACF and go to your home directory. Commands can be found at the bottom of [the course homepage](https://github.com/statonlab/rnaseq_workshop/wiki).
 
