@@ -90,7 +90,7 @@ Now we can add a FastQC step and run it on each fastq file.
 ```
 for f in /lustre/haven/courses/EPP531-2019Su/raw_reads/*fq
 do
-fastqc -o . /lustre/haven/courses/EPP531-2019Su/raw_reads/8-400.chr1.fq
+fastqc -o . $f
 done
 ```
 
