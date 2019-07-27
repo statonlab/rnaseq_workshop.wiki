@@ -61,16 +61,19 @@ Let's use skewer to trim the raw reads (each run will take ~5 min). Load the ske
 module load skewer
 ```
 
+Lets see the flags that we can use:
+```
+skewer --help
+```
+
 Run skewer with one sample. (You'll need a fasta file of your adapters for this. Not sure? [Try this page.](https://support.illumina.com/downloads/illumina-adapter-sequences-document-1000000002694.html)
 
 ```
-skewer -x ../adapter.fa \
 skewer \
 -x /lustre/haven/courses/EPP531-2019Su/raw_reads/adapters.fasta \
 -l 30 \
-/lustre/haven/courses/EPP531-2019Su/raw_reads/8-400.chr1.fq \
--o . \
-
+-o 8-400.chr1 \
+/lustre/haven/courses/EPP531-2019Su/raw_reads/8-400.chr1.fq 
 ```
 
 ## For loop code if you are interested
