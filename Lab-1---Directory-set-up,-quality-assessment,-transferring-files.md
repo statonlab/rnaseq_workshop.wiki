@@ -49,6 +49,16 @@ module avail fastqc
 module load fastqc
 ```
 
+What happens if we run fastqc with no parameters?
+```
+fastqc
+```
+
+To get more useful information about the program its best to check the manual, but you can also use the -help flag.
+```
+fastqc -help
+```
+
 It's straightforward to run the command with a single file. We need to specify the output should be placed in this directory (the directory you are currently in.) To do this, we will use the flag '-o' and the '.' to indicate 'here'.
 
 ```
