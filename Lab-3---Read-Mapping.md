@@ -119,6 +119,7 @@ SJ.out.tab: each splicing is counted in the numbers of splices, which would corr
 Aligned.out.sam: alignments in standard SAM format.
 
 **Running all files on with a for loop**
+
 If you have many files to map to the same reference genome, you can write a loop to let the computer to run them for you at once. 
 ```bash
 for f in skewer/*fastq
