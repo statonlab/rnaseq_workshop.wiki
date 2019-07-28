@@ -28,11 +28,11 @@ arguments that identify sources or destinations of information.
 In this course we will print commands in a grey box, like below:
 
 ```
-cd /nics/d/home/username
+cd /lustre/haven/courses/EPP531-2019Su/USERNAME
 ```
 
 In this command example, the command is `cd` and the command line
-argument is `/nics/d/home/username` (where `username` is your personal username).
+argument is `/lustre/haven/courses/EPP531-2019Su/USERNAME` (where `USERNAME` is your personal username).
 
 A **command-line option** (also known as a flag or switch) modifies the
 operation of a command; the effect is determined by the program. Types
@@ -81,12 +81,9 @@ of a file or directory:
     directory of your working directory (`..`) or a file/directory in
     your working directory.
 
-[![File Hierarchy](https://github.com/statonlab/rnaseq_workshop/blob/master/files.png?raw=true)](https://github.com/statonlab/rnaseq_workshop/blob/master/files.png?raw=true)
-
-
 ### pwd - Print Working Directory
 
-When you first log into Beacon, you will be dropped into your home
+When you first log into ACF, you will be dropped into your home
 directory. To view your location in the directory structure type the
 following command:
 
@@ -99,7 +96,7 @@ look like the following:
 
 
 ```
-/nics/d/home/username
+/lustre/haven/courses/EPP531-2019Su
 ```
 
 This directory only has a storage capacity of 2Gb. We'll actually want to use a different directory to complete the course work. We'll learn to switch directories in a little while.
@@ -127,28 +124,28 @@ cd ..
 
 When `cd ..` is used in the user directory, we will leave the user
 directory and enter the home directory:
-**from** ```/nics/d/home/username``` **to** ```/nics/d/home```. If we use the ```ls```
+**from** ```/lustre/haven/courses/EPP531-2019Su/USERNAME``` **to** ```/lustre/haven/courses/EPP531-2019Su```. If we use the ```ls```
 command in the home directory we should see the user directories of all
-other users who have an account on Beacon. To go back to our home
+other users who have an account on ACF. To go back to our home
 directory type:
 
 ```
-cd username
+cd USERNAME
 ```
 
 As long as you know the file path, you can access any directory with cd.
 Using relative paths, you can also navigate to a parent directory and
 enter another of its child directories; for example ```cd ../username```. If
 you know the absolute path to the directory, you can type it directly;
-for example ```cd /nics```. A shortcut to return to your home directory is
+for example ```cd /lustre```. A shortcut to return to your home directory is
 to type ```cd``` without any arguments.
 
-Beacon home directories are limited to 2Gb in size. For this course we are instead
+ACF home directories are limited to 2Gb in size. For this course we are instead
 going to use the medusa directory, where there is a lot more room for files (although 
 beware when doing real research, none of this storage has back ups!).
 
 ```
-cd /lustre/medusa/username
+cd /lustre/haven/courses/EPP531-2019Su/USERNAME
 ```
 
 ### Tab Complete
@@ -158,7 +155,7 @@ complete” the word “lustre”. You can try with the rest of folders in the
 command:
 
 ```
-cd /lustre/medusa/username
+cd /lustre/haven/courses/EPP531-2019Su/USERNAME
 ```
 
 Tab complete will save time when navigating and searching for files.
@@ -183,8 +180,8 @@ cd linux_tutorial
 ```
 
 This will create a child directory in your current directory. For
-instance if you were in ```/lustre/medusa/username``` you will have created the
-directory ```/lustre/medusa/username/linux_tutorial```.
+instance if you were in ```/lustre/haven/courses/EPP531-2019Su/USERNAME``` you will have created the
+directory ```/lustre/haven/courses/EPP531-2019Su/USERNAME/linux_tutorial```.
 
 
 Note that you can also create a directory using an absolute path. For
@@ -192,24 +189,24 @@ instance you could have created the same directory with the following
 command from any directory:
 
 ```
-mkdir /lustre/medusa/username/linux_tutorial
+mkdir /lustre/haven/courses/EPP531-2019Su/USERNAME/linux_tutorial
 ```
 
 ### cp - Copy
-We have created a folder on the Beacon system that holds our class materials. Lets practice copying files from this location into your own space. We will use ```cp``` command to copy files from the course folder to the directory
+We have created a folder on the ACF system that holds our class materials. Lets practice copying files from this location into your own space. We will use ```cp``` command to copy files from the course folder to the directory
 we just created. The command usage is ```cp [OPTION] SOURCE DEST```. First,
 view the files in the linux_tutorial directory of the course folder
 using its *absolute path*.
 
 ```
-ls /lustre/medusa/proj/UT-TNEDU0031
+ls /lustre/haven/courses/FROM_REPLACE
 ```
 
 To **copy a single file** from one directory to the one we're in, using
 ```.``` tells cp to use the working directory as destination.
 
 ```
-cp /lustre/medusa/proj/UT-TNEDU0031/linux_tutorial/gene_counts.txt .
+cp /lustre/haven/courses/FROM_REPLACE/linux_tutorial/gene_counts.txt .
 ```
 
 To make a copy of a file in the **same directory**, type:
@@ -221,14 +218,14 @@ cp gene_counts.txt gene_counts_copy.txt
 To **copy a directory**, the command requires the recursive option ```-r```.
 
 ```
-cp -r /lustre/medusa/proj/UT-TNEDU0031/linux_tutorial/samples/ .
+cp -r /lustre/haven/courses/FROM_REPLACE/linux_tutorial/samples/ .
 ```
 
 To copy all the contents from the source directory at once, the
 [wildcard](https://github.com/statonlab/rnaseq_workshop/wiki/Linux-Review-Part---2#searching-and-wildcards "wikilink") character ```*``` selects all files and child directories in it.
 
 ```
-cp /lustre/medusa/proj/UT-TNEDU0031/linux_tutorial/samples/* .
+cp /lustre/haven/courses/FROM_REPLACE/linux_tutorial/samples/* .
 ```
 
 ### mv - Move
@@ -293,7 +290,7 @@ your input to the screen. **To get out of here you may press <Ctrl> + c**
 Using ```nano FILE``` will either open a text file for editing or create it
 if it didn't exist. Some things to consider about nano are:
 
--   The version installed on Beacon does not have undo/redo
+-   The version installed on ACF does not have undo/redo
     capabilities.
 -   The **“\^”** character in nano stands for the **“Ctrl”** key.
 -   Nano has a keyboard shortcut to cut **(\^K)** and paste **(\^U)**
@@ -511,7 +508,7 @@ cat mary_upper.txt
 
 ### Graphical Tools
 
-In order to transfer your files from Beacon to your local machine (or
+In order to transfer your files from ACF to your local machine (or
 vice versa), you can use **FileZilla**. Linux and OSX users also have
 the option of using a command. FileZilla is cross-platform - available
 for Windows, Linux, and OSX. FileZilla may be downloaded from this
@@ -528,14 +525,14 @@ following commands, scp, sftp, ftp, ftps. We will look at scp.
 
 This command is used much like the copy command, but instead of copying
 a file from one location on your computer to another location on your
-computer you will copy to and from Beacon. To copy a file from your
-computer to Beacon (while logged out) use the following syntax.
+computer you will copy to and from ACF. To copy a file from your
+computer to ACF (while logged out) use the following syntax.
 
 ```
 scp filename.tar.gz username@beacon.nics.utk.edu:/nics/d/home/username/linux_tutorial
 ```
 
-To copy a file from Beacon to your computer, use the following syntax.
+To copy a file from ACF to your computer, use the following syntax.
 
 ```
 scp username@beacon.nics.utk.edu:/nics/d/home/username/linux_tutorial/copy.txt .
@@ -839,10 +836,10 @@ The permission column defines permissions for 3 types of user:.
     of “ls -l”. In the example, members of group “staton” have read
     and/or execute permissions.
 -   The final three characters define permissions for all other users.
-    This includes everyone else on Beacon.
+    This includes everyone else on ACF.
 
 The following permissions are the default permissions when a file is
-created on Beacon. The file owner has read/write permissions on the file
+created on ACF. The file owner has read/write permissions on the file
 and everyone else (including the group) has read permission on the file.
 
 ```
@@ -968,7 +965,7 @@ The man page will provide syntax and an explanation of command line
 arguments. You may navigate up and down the man page with the arrow
 keys. To exit the man page type **q**.
 
-#### Google Fu
+#### Google
 
 Whenever you run into a problem, there is a good chance that someone
 else has already experienced the problem and solved it. Google is an
