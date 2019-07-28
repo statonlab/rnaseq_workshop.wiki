@@ -100,7 +100,7 @@ _--readFilesIn_ name(s) (with path) of the files containing the sequences to be 
 
 _--outFileNamePrefix_ specifies the output file location and name. 
 
-Let's see what you output you will get. 
+Let's see what output files you will get. 
 ```
 ls
 # 8-400.Aligned.out.sam
@@ -119,6 +119,7 @@ SJ.out.tab: each splicing is counted in the numbers of splices, which would corr
 Aligned.out.sam: alignments in standard SAM format.
 
 **Running all files on with a for loop**
+If you have many files to map to the same reference genome, you can write a loop to let the computer to run them for you at once. 
 ```bash
 for f in skewer/*fastq
 do
