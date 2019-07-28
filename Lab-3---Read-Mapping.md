@@ -59,20 +59,24 @@ STAR \
 --sjdbOverhang 49
 ```
 _--runMode_ genomeGenerate option directs STAR to run genome indices generation job. 
+
 _--genomeDir_ specifies path to the directory (henceforth called ”genome directory” where the
 genome indices are stored. This directory has to be created (with mkdir) before STAR run
 and needs to writing permissions. The file system needs to have at least 100GB of disk space
 available for a typical mammalian genome. It is recommended to remove all files from the
 genome directory before running the genome generation step. This directory path will have to
 be supplied at the mapping step to identify the reference genome.
+
 _--genomeFastaFiles_ specified one or more FASTA files with the genome reference sequences.
 Multiple reference sequences (henceforth called chromosomes) are allowed for each fasta file.            
 _--runThreadN_ option defines the number of threads to be used for genome generation, it has
-to be set to the number of available cores on the server node.       
+to be set to the number of available cores on the server node.     
+  
 _--sjdbGTFfile_ specifies the path to the file with annotated transcripts in the standard GTF
 format. STAR will extract splice junctions from this file and use them to greatly improve
 accuracy of the mapping. While this is optional, and STAR can be run without annotations,
-using annotations is highly recommended whenever they are available.            
+using annotations is highly recommended whenever they are available.   
+         
 _--sjdbOverhang_ specifies the length of the genomic sequence around the annotated junction
 to be used in constructing the splice junctions database. Ideally, this length should be equal
 to the ReadLength-1, where ReadLength is the length of the reads. For instance, for Illumina
