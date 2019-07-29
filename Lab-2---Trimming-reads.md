@@ -89,7 +89,7 @@ We can also look at the length of the reads in the original file and in the new 
 New trimmed file:
 
 ```
-awk 'NR%4 == 2 {lengths[length($0)]++} END {for (l in lengths) {print l, lengths[l]}}' 8-400.chr1-trimmed.fastq | sort -n
+awk 'NR%4 == 2 {lengths[length($0)]++} END {for (l in lengths) {print l, lengths[l]}}' 8-400-trimmed.fastq | sort -n
 ```
 Does it match the log file?
 
