@@ -92,12 +92,12 @@ Goals for Tuesday
 
 | Material | Instructor |
 | ---       | --- |
-| 9:00 - [[Lab 1 - Directory set up, quality assessment, transferring files]] | Meg Staton  |
-| 9:45 - [Slides - Workflow Overview, Quality Assessment, Read Trimming](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/3_workflow_QC_trimming.pdf) | Meg Staton |
+| 9:00 - Finish [[BLAST (Lab)]] | Meg Staton |
+| 9:20 - [Slides - Workflow Overview, Quality Assessment, Read Trimming](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/3_workflow_QC_trimming.pdf) | Meg Staton |
+| 9:50 - [[Lab 1 - Directory set up, quality assessment, transferring files]] | Meg Staton  |
 | 10 minute break | | 
-| 10:30 - [[Lab 2 - Trimming reads]] | Fang Liu |
-| 11:00 - [Slides - Read Mapping]() | Meg Staton | 
-| 11:30 - [Filesystem practice slides](https://github.com/statonlab/rnaseq_workshop/blob/master/filesystem.pdf) and [lab](https://github.com/statonlab/rnaseq_workshop/wiki/Filesystem-practice-lab-material.md) | Fang Liu |
+| 10:45 - [[Lab 2 - Trimming reads]] | Fang Liu |
+| 11:15 - [Filesystem practice slides](https://github.com/statonlab/rnaseq_workshop/blob/master/filesystem.pdf) and [lab](https://github.com/statonlab/rnaseq_workshop/wiki/Filesystem-practice-lab-material.md) | Fang Liu |
 
 HW: Email your 8-400 fastqc file to mstaton1@utk.edu.
 
@@ -105,6 +105,7 @@ HW: Email your 8-400 fastqc file to mstaton1@utk.edu.
 
 | Material | Instructor |
 | ---       | --- |
+| 9:00 - [Slides - Read Mapping]() | Meg Staton | 
 | [Slides - Transcriptome Project Design and Read Mapping](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/4_projectDesign.pdf) | Meg Staton |
 | [[Lab 3 - Read Mapping]] | Meg Staton |
 | [Slides - When Read Mapping Fails](https://github.com/statonlab/rnaseq_workshop/blob/master/RNASeqPowerpoint.pptx) | Matt Huff |
