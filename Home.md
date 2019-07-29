@@ -93,11 +93,12 @@ Goals for Tuesday
 | Material | Instructor |
 | ---       | --- |
 | 9:00 - Finish [[BLAST (Lab)]] | Meg Staton |
-| 9:20 - [Slides - Workflow Overview, Quality Assessment, Read Trimming](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/3_workflow_QC_trimming.pdf) | Meg Staton |
+| 9:20 - [Slides - Workflow Overview and Quality Assessment](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/3_workflow_QC.pdf) | Meg Staton |
 | 9:50 - [[Lab 1 - Directory set up, quality assessment, transferring files]] | Meg Staton  |
 | 10 minute break | | 
-| 10:45 - [[Lab 2 - Trimming reads]] | Fang Liu |
-| 11:15 - [Filesystem practice slides](https://github.com/statonlab/rnaseq_workshop/blob/master/filesystem.pdf) and [lab](https://github.com/statonlab/rnaseq_workshop/wiki/Filesystem-practice-lab-material.md) | Fang Liu |
+| 10:45 - [Slides - Trimming](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/3.5_trimming.pdf) | Meg Staton |
+| 11:00 - [[Lab 2 - Trimming reads]] | Fang Liu |
+| 11:30 - [Filesystem practice slides](https://github.com/statonlab/rnaseq_workshop/blob/master/filesystem.pdf) and [lab](https://github.com/statonlab/rnaseq_workshop/wiki/Filesystem-practice-lab-material.md) | Fang Liu |
 
 HW: Email your 8-400 fastqc file to mstaton1@utk.edu.
 
