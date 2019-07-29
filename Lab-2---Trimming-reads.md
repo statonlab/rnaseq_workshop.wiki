@@ -4,7 +4,7 @@ Trimming using skewer
 
 Author      |  Date
 ----------  |  ---------
-Fang Liu    |  07/26/2019
+Fang Liu and Meg Staton    |  07/26/2019
 
 
 ## Any thoughts? 
@@ -72,7 +72,7 @@ Run skewer with one sample. (You'll need a fasta file of your adapters for this.
 skewer \
 -x /lustre/haven/courses/EPP531-2019Su/raw_reads/adapters.fasta \
 -l 30 \
--o 8-400.chr1 \
+-o 8-400 \
 /lustre/haven/courses/EPP531-2019Su/raw_reads/8-400.chr1.fq 
 ```
 
@@ -81,7 +81,7 @@ skewer \
 Skewer puts out a log file, named trimmed.log by default. Lets look at it
 
 ```
-cat trimmed.log
+cat 8-400-trimmed.log
 ```
 
 We can also look at the length of the reads in the original file and in the new file, to see how it has changed. I found [this code on Biostars](https://www.biostars.org/p/72433/) and it works great! Biostars and [Seqanswers](http://seqanswers.com/) are both great resources for getting help.
