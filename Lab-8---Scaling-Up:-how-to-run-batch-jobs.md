@@ -3,7 +3,7 @@
 Go to your analysis directory, and create a new directory to hold your second FastQC results:
 
 ```
-cd /lustre/haven/courses/EPP531-2019Su/analysis
+cd /lustre/haven/courses/EPP531-2019Su/your_username
 mkdir fastQC_qsub
 ```
 
