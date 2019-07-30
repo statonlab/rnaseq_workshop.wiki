@@ -29,6 +29,7 @@ If it does not say "login" anywhere in the name, you are good. Otherwise, you ne
 ```
 mkdir skewer
 mv *trim* skewer
+mv *log skewer
 ls
 ```
 
@@ -36,10 +37,10 @@ ls
 Basic STAR workflow consists of 2 steps:
 
 1. Generating genome indexes files.       
-In this step user supplied the reference genome sequences (FASTA files) and annotations (GFF file), from which STAR generate genome indexes that are utilized in the 2nd (mapping) step. The genome indexes are saved to disk and need only be generated once for each genome/annotation combination. 
+In this step user supplied the reference genome sequences (FASTA files) and annotations (GFF file), from which STAR generates genome indexes that are utilized in the 2nd (mapping) step. The genome indexes are saved to the folder with the fasta file and need only be generated once for each genome/annotation combination. 
 
 2. Mapping reads to the genome.           
-In this step user supplies the genome files generated in the 1st step, as well as the RNA-seq reads (sequences) in the form of FASTA or FASTQ files. STAR maps the reads to the genome, and writes several output files, such as alignments (SAM/BAM), mapping summary statistics, splice junctions, unmapped reads, signal (wiggle) tracks etc.
+In this step the user supplies the genome files generated in the 1st step, as well as the RNA-seq reads (sequences) in the form of FASTA or FASTQ files. STAR maps the reads to the genome, and writes several output files, such as alignments (SAM/BAM), mapping summary statistics, splice junctions, unmapped reads, signal (wiggle) tracks etc.
 
 Now, let's start mapping. Load the STAR software into your working environment
 ```
@@ -78,7 +79,10 @@ _--sjdbOverhang_ specifies the length of the genomic sequence around the annotat
 In addition, for GFF3 formatted annotations you need to use
 --sjdbGTFtagExonParentTranscript Parent. In general, for --sjdbGTFfile files STAR only processes lines which have --sjdbGTFfeatureExon (=exon by default) in the 3rd field (column). The exons are assigned to the transcripts using parent-child relationship defined by the --sjdbGTFtagExonParentTranscript (=transcript id by default) GTF/GFF attribute.
 
-You can take a look at the gff file
+So many options! This is just the tip of the iceberg...
+[The Very Long STAR Manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf)
+
+Lets also take a look at the gff file
 ```
 head /lustre/haven/courses/EPP531-2019Su/genome/Ppersica_2.0_chr1.genes.gff3
 ```
