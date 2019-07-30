@@ -110,7 +110,7 @@ _--outSAMtype BAM SortedByCoordinate_ specifies to go ahead and get coordinate-s
 Let's see what output files you will get. 
 ```
 ls
-# 8-400.Aligned.out.sam
+# 8-400.Aligned.out.bam
 # 8-400.Log.final.out
 # 8-400.Log.out
 # 8-400.Log.progress.out
@@ -123,7 +123,7 @@ Log.progress.out: reports job progress statistics, such as the number of process
 Log.final.out: summary mapping statistics after mapping job is complete, very useful for quality control. The statistics are calculated for each read (single- or paired-end) and then summed or averaged over all reads. 
 SJ.out.tab: each splicing is counted in the numbers of splices, which would correspond to summing the counts in SJ.out.tab. 
 
-Aligned.out.sam: alignments in standard SAM format.
+Aligned.out.bam: alignments in coordinate-sorted BAM format.
 
 **Running all files on with a for loop**
 
