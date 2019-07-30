@@ -2,7 +2,7 @@ After running an alignment tool, you may be interested in visualizing how your r
 
 # Step 1: Index BAM files
 
-IGV requires that any BAM files loaded into IGV must be sorted and indexed. You have already completed the first step, as part of Jiali's segment on alignment, so we will focus on indexing a file.
+IGV requires that any BAM files loaded into IGV must be sorted and indexed. You have already completed the first step, by outputting sorted BAM files with STAR, so we will focus on indexing a file.
 
 A BAM Index file, or BAI for short, is an external table of contents for its respective BAM file. This file contains no actual sequence data, instead containing the chromosome names for your organism of interest. On its own, a BAI file is useless, but with a corresponding BAM file, it allows programs to jump to a specific point in the BAM file without having to go through every other sequence in the file.
 
