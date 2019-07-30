@@ -115,6 +115,7 @@ Goals for Wednesday
 | 9:00 [Slides - Read Mapping](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/4.5_readMapping.pdf) | Meg Staton | 
 | 9:30 [Slides - When Read Mapping Fails](https://github.com/statonlab/rnaseq_workshop/blob/master/RNASeqPowerpoint.pptx) | Matt Huff |
 | 9:40 [[Lab 3 - Read Mapping]] | Meg Staton |
+| while waiting for mapping [Slides - Sam, Bam, Cram Formats](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/5_sambamcram.pdf) | Meg Staton |
 | 10 minute break | | 
 | 10:30 [Slides - Transcriptome Project Design ](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/4_projectDesign.pdf) | Meg Staton |
 | 11:00 [Slides - Visualization](https://github.com/statonlab/rnaseq_workshop/blob/master/Lab4_Visualization.pptx) | Matt Huff |
