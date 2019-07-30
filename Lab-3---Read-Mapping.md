@@ -136,7 +136,7 @@ echo "sample $base"
 STAR \
 --genomeDir ./STAR_idx \
 --readFilesIn $f \
---runThreadN 1 \
+--runThreadN 4 \
 --outFileNamePrefix ./$base. \
 --outSAMtype BAM SortedByCoordinate
 done
