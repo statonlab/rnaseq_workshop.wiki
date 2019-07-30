@@ -16,7 +16,7 @@ For enrolled students, please read **[the syllabus](https://github.com/statonlab
 
 [Day 1 Linux Review](https://youtu.be/oTkpBQKkJAM)
 
-[Day 2 Video](coming soon)
+[Day 2](https://youtu.be/WJ3KSwy_Cw0)
 
 [Day 3 Video](coming soon)
 
