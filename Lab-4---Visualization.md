@@ -11,7 +11,7 @@ To index our bam files, run the following command:
 ```
 module load samtools
 
-for bam in /lustre/haven/courses/EPP531-2019Su/analysis/3_star/*.sorted.bam
+for bam in /lustre/haven/courses/EPP531-2019Su/your_username/3_star/*.sorted.bam
 do
  samtools index $bam
 done
@@ -57,7 +57,7 @@ scp your_username@duo.acf.tennessee.edu:/lustre/haven/courses/EPP531-2019Su/geno
 Finally, we will copy the BAM files, and their corresponding index files, to this directory:
 
 ```
-scp your_username@duo.acf.tennessee.edu:/lustre/haven/courses/EPP531-2019Su/analysis/3_star/*.bam*
+scp your_username@duo.acf.tennessee.edu:/lustre/haven/courses/EPP531-2019Su/your_username/3_star/*.bam*
 ```
 
 This command uses two wildcard characters (*) to copy every file that contains ".bam", including the index files.
