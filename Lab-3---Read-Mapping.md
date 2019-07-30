@@ -58,7 +58,7 @@ STAR \
 --runMode genomeGenerate \
 --genomeDir ./STAR_idx \
 --genomeFastaFiles /lustre/haven/courses/EPP531-2019Su/genome/Ppersica_v2.0_chr1.fa \
---runThreadN 1 \
+--runThreadN 4 \
 --sjdbGTFfile /lustre/haven/courses/EPP531-2019Su/genome/Ppersica_2.0_chr1.genes.gff3 \
 --sjdbGTFtagExonParentTranscript Parent \
 --sjdbOverhang 49
