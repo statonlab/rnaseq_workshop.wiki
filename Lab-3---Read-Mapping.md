@@ -96,13 +96,16 @@ STAR \
 --genomeDir ./STAR_idx \
 --readFilesIn skewer/8-400-trimmed.fastq\
 --runThreadN 1 \
---outFileNamePrefix ./8-400
+--outFileNamePrefix ./8-400 \
+--outSAMtype BAM SortedByCoordinate
 ```
 _--genomeDir_ specifies path to the genome directory where genome indices where generated.
 
 _--readFilesIn_ name(s) (with path) of the files containing the sequences to be mapped (e.g. RNA-seq FASTQ files). If using Illumina paired-end reads, the read1 and read2 files have to be supplied. If the read files are compressed, use the `--readFilesCommand UncompressionCommand` option, where UncompressionCommand is the un-compression command that takes the file name as input parameter, and sends the uncompressed output to stdout. For example, for gzipped files (*.gz) use `--readFilesCommand zcat` OR `--readFilesCommand gunzip -c.` For bzip2-compressed files, use `--readFilesCommand bunzip2 -c`.
 
 _--outFileNamePrefix_ specifies the output file location and name. 
+
+_--outSAMtype BAM SortedByCoordinate_ specifies to go ahead and get coordinate-sorted BAM files as output (saving us a few steps in creating these files from the sam files)
 
 Let's see what output files you will get. 
 ```
@@ -134,6 +137,7 @@ STAR \
 --genomeDir ./STAR_idx \
 --readFilesIn $f \
 --runThreadN 1 \
---outFileNamePrefix ./$base.
+--outFileNamePrefix ./$base. \
+--outSAMtype BAM SortedByCoordinate
 done
 ```
