@@ -105,10 +105,14 @@ Goals for Tuesday
 HW: Email your 8-400 fastqc file to mstaton1@utk.edu.
 
 ### Wednesday
+Goals for Wednesday
+* Understand the general algorithm behind read mapping and how to use a read mapping software program on the command line
+* Apply basic principles of experimental design to evaluate a transcriptome project
+* Visualize reads mapped to a genome and use that visualization to evaluate if read mapping was successful
 
 | Material | Instructor |
 | ---       | --- |
-| 9:00 - [Slides - Read Mapping](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/4.5_readMapping.pdf) | Meg Staton | 
+| 9:00 [Slides - Read Mapping](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/4.5_readMapping.pdf) | Meg Staton | 
 | 9:30 [Slides - When Read Mapping Fails](https://github.com/statonlab/rnaseq_workshop/blob/master/RNASeqPowerpoint.pptx) | Matt Huff |
 | 9:40 [[Lab 3 - Read Mapping]] | Meg Staton |
 | 10 minute break | | 
@@ -116,6 +120,7 @@ HW: Email your 8-400 fastqc file to mstaton1@utk.edu.
 | 11:00 [Slides - Visualization](https://github.com/statonlab/rnaseq_workshop/blob/master/Lab4_Visualization.pptx) | Matt Huff |
 | 11:30 [[Lab 4 - Visualization]] | Matt Huff |
 
+HW:
 
 _Enrolled students: Take a screen shot of a gene with mapped reads in IGV and email to mstaton1@utk.edu_
 
