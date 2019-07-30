@@ -108,12 +108,13 @@ HW: Email your 8-400 fastqc file to mstaton1@utk.edu.
 
 | Material | Instructor |
 | ---       | --- |
-| 9:00 - [Slides - Read Mapping]() | Meg Staton | 
-| [Slides - Transcriptome Project Design and Read Mapping](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/4_projectDesign.pdf) | Meg Staton |
-| [[Lab 3 - Read Mapping]] | Meg Staton |
-| [Slides - When Read Mapping Fails](https://github.com/statonlab/rnaseq_workshop/blob/master/RNASeqPowerpoint.pptx) | Matt Huff |
-| [[Lab 4 - Visualization]] | Matt Huff |
-| [Slides - Visualization](https://github.com/statonlab/rnaseq_workshop/blob/master/Lab4_Visualization.pptx) | Matt Huff |
+| 9:00 - [Slides - Read Mapping](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/4.5_readMapping.pdf) | Meg Staton | 
+| 9:30 [Slides - When Read Mapping Fails](https://github.com/statonlab/rnaseq_workshop/blob/master/RNASeqPowerpoint.pptx) | Matt Huff |
+| 9:40 [[Lab 3 - Read Mapping]] | Meg Staton |
+| 10 minute break | | 
+| 10:30 [Slides - Transcriptome Project Design ](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/4_projectDesign.pdf) | Meg Staton |
+| 11:00 [Slides - Visualization](https://github.com/statonlab/rnaseq_workshop/blob/master/Lab4_Visualization.pptx) | Matt Huff |
+| 11:30 [[Lab 4 - Visualization]] | Matt Huff |
 
 
 _Enrolled students: Take a screen shot of a gene with mapped reads in IGV and email to mstaton1@utk.edu_
