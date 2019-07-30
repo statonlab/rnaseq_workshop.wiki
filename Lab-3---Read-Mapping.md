@@ -94,7 +94,7 @@ The third column defines genomic regions of gene, mRNA, exon, five_prime_UTR, CD
 ```bash
 STAR \
 --genomeDir ./STAR_idx \
---readFilesIn skewer/8-400-trimmed.fastq\
+--readFilesIn ./skewer/8-400-trimmed.fastq \
 --runThreadN 4 \
 --outFileNamePrefix ./8-400 \
 --outSAMtype BAM SortedByCoordinate
