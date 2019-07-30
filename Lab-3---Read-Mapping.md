@@ -90,7 +90,7 @@ The third column defines genomic regions of gene, mRNA, exon, five_prime_UTR, CD
 `--sjdbGTFtagExonParentTranscript Parent` will only take the gene into account. 
 
 ### Mapping reads to the reference genome
-**STAR mapping on one file**
+**STAR mapping of one file**
 ```bash
 STAR \
 --genomeDir ./STAR_idx \
