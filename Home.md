@@ -125,6 +125,9 @@ HW:
 
 _Enrolled students: Take a screen shot of a gene with mapped reads in IGV and email to mstaton1@utk.edu_
 
+Paper from Class:
+[The fractured landscape of RNA-seq alignment: the default in our STARs](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6007662/)
+
 ### Thursday
 | Time     | Material | 
 | ---      | ---       | 
