@@ -17,7 +17,11 @@ do
 done
 ```
 
-This process takes only a few seconds. You will only get a message if there are any errors, so the job will simply stop running if everything runs smoothly.
+This process takes only a few seconds. You will only get a message if there are any errors, so the job will simply stop running if everything runs smoothly. If you only want to index a single file, run this instead:
+
+```
+samtools index 8-400.sorted.bam
+```
 
 # Step 2: Download IGV
 
