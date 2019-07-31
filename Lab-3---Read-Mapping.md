@@ -125,7 +125,26 @@ SJ.out.tab: each splicing is counted in the numbers of splices, which would corr
 
 Aligned.out.bam: alignments in coordinate-sorted BAM format.
 
-**Running all files on with a for loop**
+### Formats
+Bam files are binary, which make it computer readable only.  Lets try for fun anyway.
+```
+head 8-400.Aligned.out.bam
+```
+
+Yep, unreadable. Lets use samtools to convert this file to a sam file and see what it looks like in human-readable format.
+```
+module load samtools
+samtools view -h 8-400.Aligned.out.bam > 8-400.Aligned.out.sam
+```
+
+What if you had sam and needed to convert it to bam?
+```
+???
+```
+
+[Manual for the version of samtools on the acf is here](http://www.htslib.org/doc/samtools-1.3.1.html)
+
+### Running all files with a for loop
 
 If you have many files to map to the same reference genome, you can write a loop to let the computer to run them for you at once. (This takes about an hour so don't actually do this, its just an example).
 ```bash
