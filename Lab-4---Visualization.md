@@ -54,13 +54,13 @@ scp your_username@duo.acf.tennessee.edu:/lustre/haven/courses/EPP531-2019Su/geno
 
 ## Copy BAM files
 
-Finally, we will copy the BAM files, and their corresponding index files, to this directory:
+Finally, we will copy one of the BAM files, and its corresponding index files, to this directory:
 
 ```
-scp your_username@duo.acf.tennessee.edu:/lustre/haven/courses/EPP531-2019Su/your_username/3_star/*.bam*
+scp your_username@duo.acf.tennessee.edu:/lustre/haven/courses/EPP531-2019Su/your_username/3_star/8-400.sorted.bam*
 ```
 
-This command uses two wildcard characters (*) to copy every file that contains ".bam", including the index files.
+The wildcard `*` at the end allows you to copy both the BAM file and its index file.
 
 # Step 4: Load Data Onto IGV
 
