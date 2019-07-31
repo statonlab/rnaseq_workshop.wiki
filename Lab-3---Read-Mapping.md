@@ -137,12 +137,14 @@ module load samtools
 samtools view -h 8-400.Aligned.out.bam > 8-400.Aligned.out.sam
 ```
 
-What if you had sam and needed to convert it to bam?
+Look at the head of the sam file and see what you can interpret based on the sam format information you just learned.
+
+What if you had sam and needed to convert it to bam? Work with a partner to come up with a command to do this. [Manual for the version of samtools on the acf is here](http://www.htslib.org/doc/samtools-1.3.1.html)
+
 ```
 ???
 ```
 
-[Manual for the version of samtools on the acf is here](http://www.htslib.org/doc/samtools-1.3.1.html)
 
 ### Running all files with a for loop
 
