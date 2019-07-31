@@ -135,7 +135,7 @@ Paper from Class:
 | 10:15 [Slides - Transcriptome Project Design ](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/4_projectDesign.pdf) | Meg Staton |
 | Break | | 
 | [Slides - Differential Gene Expression](https://github.com/statonlab/rnaseq_workshop/blob/master/5_DEG.pdf) | Fang Liu | 
-| [Intro to R] | Meg Staton |
+| [[Intro to R]] | Meg Staton |
 
 _Enrolled students: Email the contents of peach10_vs_Araport11_results.e5best.tab to mstaton1@utk.edu_
 
