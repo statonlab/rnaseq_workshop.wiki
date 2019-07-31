@@ -48,15 +48,45 @@ ls
 
 ### To extract counts from one sorted bam file
 
+Load HTSeq.
 ```
 module load htseq
+```
 
-htseq-count --format=bam \
+And run the htseq-count script on one of your bam files:
+
+```
+htseq-count \
+--format=bam \
 --order=pos \
 --stranded=no \
 --type=gene \
---idattr=gene_id \
-../../RNASeq_lab_I/analysis/alignment_STAR/alignment_output/DRR016140_Aligned.sortedByCoord.out.bam \
-../../RNASeq_lab_I/raw_data/Arabidopsis_thaliana.TAIR10.28.gtf \
-> DRR016140.counts.txt
+--idattr=ID \
+8-400Aligned.sortedByCoord.out.bam \
+../genome/Ppersica_2.0_chr1.genes.gff3 \
+> 8-400.counts.txt
+```
+
+Lets look at the output:
+```
+head 8-400.counts.txt
+nano 8-400.counts.txt
+```
+
+
+### For Loop to do all the files!
+```
+for f in 3_star/*sam
+do
+base=$(basename $f | sed 's/.Aligned.out.sam//g')
+htseq-count \
+--format=sam \
+--order=pos \
+--stranded=no \
+--type=gene \
+--idattr=ID \
+$f \
+../genome/Ppersica_2.0_chr1.genes.gff3 \
+>4_htseq/$base.counts.txt 2> 4_htseq/$base.out
+done
 ```
