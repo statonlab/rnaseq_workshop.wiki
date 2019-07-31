@@ -11,7 +11,7 @@ To index our bam files, run the following command:
 ```
 module load samtools
 
-for bam in /lustre/haven/courses/EPP531-2019Su/your_username/3_star/*.sorted.bam
+for bam in /lustre/haven/courses/EPP531-2019Su/your_username/3_star/*.Aligned.sortedByCoord.out.bam
 do
  samtools index $bam
 done
@@ -20,7 +20,7 @@ done
 This process takes only a few seconds. You will only get a message if there are any errors, so the job will simply stop running if everything runs smoothly. If you only want to index a single file, run this instead:
 
 ```
-samtools index 8-400.sorted.bam
+samtools index 8-400.Aligned.sortedByCoord.out.bam
 ```
 
 # Step 2: Download IGV
@@ -61,7 +61,7 @@ scp your_username@datamover1.nics.utk.edu:/lustre/haven/courses/EPP531-2019Su/ge
 Finally, we will copy one of the BAM files, and its corresponding index files, to this directory:
 
 ```
-scp your_username@datamover1.nics.utk.edu:/lustre/haven/courses/EPP531-2019Su/your_username/3_star/8-400.sorted.bam*
+scp your_username@datamover1.nics.utk.edu:/lustre/haven/courses/EPP531-2019Su/your_username/3_star/8-400.Aligned.sortedByCoord.out.bam*
 ```
 
 The wildcard `*` at the end allows you to copy both the BAM file and its index file.
