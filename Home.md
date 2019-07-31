@@ -117,7 +117,6 @@ Goals for Wednesday
 | 9:40 [[Lab 3 - Read Mapping]] | Meg Staton |
 | while waiting for mapping [Slides - Sam, Bam, Cram Formats](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/5_sambamcram.pdf) | Meg Staton |
 | 10 minute break | | 
-| 10:30 [Slides - Transcriptome Project Design ](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/4_projectDesign.pdf) | Meg Staton |
 | 11:00 [Slides - Visualization](https://github.com/statonlab/rnaseq_workshop/blob/master/Lab4_Visualization.pptx) | Matt Huff |
 | 11:30 [[Lab 4 - Visualization]] | Matt Huff |
 
@@ -131,10 +130,12 @@ Paper from Class:
 ### Thursday
 | Time     | Material | 
 | ---      | ---       | 
-| [Slides - Counting Reads, Reproducibility and Bash Scripts](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/HTSeq%20Slides.pdf) | Meg Staton | 
-| [[Lab 5 - Counting Reads]] | Meg Staton | 
-| [[Lab 6 - Functional Annotation]] | Meg Staton | 
+| 9:00 - [Slides - Counting Reads, Reproducibility and Bash Scripts](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/HTSeq%20Slides.pdf) | Meg Staton | 
+| 9:30 - [[Lab 5 - Counting Reads]] | Meg Staton | 
+| 10:15 [Slides - Transcriptome Project Design ](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/4_projectDesign.pdf) | Meg Staton |
+| Break | | 
 | [Slides - Differential Gene Expression](https://github.com/statonlab/rnaseq_workshop/blob/master/5_DEG.pdf) | Fang Liu | 
+| [Intro to R] | Meg Staton |
 
 _Enrolled students: Email the contents of peach10_vs_Araport11_results.e5best.tab to mstaton1@utk.edu_
 
