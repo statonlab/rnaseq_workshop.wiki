@@ -141,3 +141,8 @@ STAR \
 --outSAMtype BAM SortedByCoordinate 
 done
 ```
+
+I've already pre-created all the files, so you can copy them into your directory.
+```
+cp /lustre/haven/courses/EPP531-2019Su/bam_files/*bam .
+```
