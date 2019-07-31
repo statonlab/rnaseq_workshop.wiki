@@ -127,9 +127,9 @@ Aligned.out.bam: alignments in coordinate-sorted BAM format.
 
 **Running all files on with a for loop**
 
-If you have many files to map to the same reference genome, you can write a loop to let the computer to run them for you at once. 
+If you have many files to map to the same reference genome, you can write a loop to let the computer to run them for you at once. (This takes about an hour so don't actually do this, its just an example).
 ```bash
-for f in skewer/*fastq
+for f in ./skewer/*fastq
 do
 base=$(basename $f | sed 's/-trimmed.fastq//g')
 echo "sample $base"
@@ -138,6 +138,6 @@ STAR \
 --readFilesIn $f \
 --runThreadN 4 \
 --outFileNamePrefix ./$base. \
---outSAMtype BAM SortedByCoordinate
+--outSAMtype BAM SortedByCoordinate 
 done
 ```
