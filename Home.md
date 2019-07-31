@@ -126,9 +126,9 @@ HW:
 _Enrolled students: Take a screen shot of a gene with mapped reads in IGV and email to mstaton1@utk.edu_
 
 ### Thursday
-| Time     | Material | Instructor |
-| ---      | ---       | --- |
-| [[Slides - Counting Reads, Reproducibility and Bash Scripts]] | Meg Staton | 
+| Time     | Material | 
+| ---      | ---       | 
+| [Slides - Counting Reads, Reproducibility and Bash Scripts](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/HTSeq%20Slides.pdf) | Meg Staton | 
 | [[Lab 5 - Counting Reads]] | Meg Staton | 
 | [[Lab 6 - Functional Annotation]] | Meg Staton | 
 | [Slides - Differential Gene Expression](https://github.com/statonlab/rnaseq_workshop/blob/master/5_DEG.pdf) | Fang Liu | 
