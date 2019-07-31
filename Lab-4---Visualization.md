@@ -45,7 +45,7 @@ Once you are within your Downloads folder, run the following commands:
 mkdir IGV_files
 cd IGV_files
 
-scp your_username@duo.acf.tennessee.edu:/lustre/haven/courses/EPP531-2019Su/genome/Ppersica_v2.0_chr1.fa .
+scp your_username@datamover1.nics.utk.edu:/lustre/haven/courses/EPP531-2019Su/genome/Ppersica_v2.0_chr1.fa .
 ```
 
 ## Copy Gene Annotation
@@ -53,7 +53,7 @@ scp your_username@duo.acf.tennessee.edu:/lustre/haven/courses/EPP531-2019Su/geno
 It is a good idea to copy your genome's annotation file, as a way to contextualize your expression data with the location of the coding sequences:
 
 ```
-scp your_username@duo.acf.tennessee.edu:/lustre/haven/courses/EPP531-2019Su/genome/Ppersica_2.0_chr1.genes.gff3 .
+scp your_username@datamover1.nics.utk.edu:/lustre/haven/courses/EPP531-2019Su/genome/Ppersica_2.0_chr1.genes.gff3 .
 ```
 
 ## Copy BAM files
@@ -61,7 +61,7 @@ scp your_username@duo.acf.tennessee.edu:/lustre/haven/courses/EPP531-2019Su/geno
 Finally, we will copy one of the BAM files, and its corresponding index files, to this directory:
 
 ```
-scp your_username@duo.acf.tennessee.edu:/lustre/haven/courses/EPP531-2019Su/your_username/3_star/8-400.sorted.bam*
+scp your_username@datamover1.nics.utk.edu:/lustre/haven/courses/EPP531-2019Su/your_username/3_star/8-400.sorted.bam*
 ```
 
 The wildcard `*` at the end allows you to copy both the BAM file and its index file.
