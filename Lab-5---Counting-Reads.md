@@ -72,7 +72,9 @@ Lets look at the output:
 head 8-400.counts.txt
 nano 8-400.counts.txt
 ```
+The reads that aren't mapped to features are in special categories listed at the end of the file. How many reads are not mapped to a feature?
 
+What reasons can you think of that reads map outside a gene feature?
 
 ### For Loop to do all the files!
 ```
