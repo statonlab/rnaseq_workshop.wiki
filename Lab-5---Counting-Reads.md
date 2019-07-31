@@ -33,7 +33,6 @@ mv *Log* STAR
 ls
 ```
 
-## 
 ### Required and optional arguments in htseq
 
 * Required: `htseq-count [options] alignment_file gff_file`
@@ -76,6 +75,47 @@ The reads that aren't mapped to features are in special categories listed at the
 
 What reasons can you think of that reads map outside a gene feature?
 
+
+### Turn it into a script
+
+We are going to open a file for editing with nano. Bash scripts usually have a .sh suffix. Lets do another of our sequence files.
+```
+nano htseq.sh
+```
+
+In this file we are going to put our command.
+```
+htseq-count \
+--format=bam \
+--order=pos \
+--stranded=no \
+--type=gene \
+--idattr=ID \
+8-800Aligned.sortedByCoord.out.bam \
+../genome/Ppersica_2.0_chr1.genes.gff3 \
+> 8-800.counts.txt
+```
+
+Save the file with Ctrl-O and then exit with Ctrl-X. To execute our script, we can use bash.
+```
+bash htseq.sh
+```
+
+Did you get the expected results?
+
+You can also put comments in a scripts. These are super useful! Its basically a note back to yourself or another person that the computer will ignore. Comments in bash shell scripts are denoted by putting a # at the front of the line. Lets add some comments to our script.
+
+```
+nano htseq.sh
+```
+
+Let's add this to the top of the file.
+```
+# This script runs htseq-count on the 8-800 file
+```
+
+Save and exit, then run again. Does it do anything differently?
+
 ### For Loop to do all the files!
 ```
 for f in 3_star/*sam
@@ -92,3 +132,5 @@ $f \
 >4_htseq/$base.counts.txt 2> 4_htseq/$base.out
 done
 ```
+
+For loops can also be put in files! Lets alter our htseq.sh script by replacing the single file htseq command with this for loop.
