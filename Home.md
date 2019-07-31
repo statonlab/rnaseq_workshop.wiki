@@ -130,6 +130,7 @@ Paper from Class:
 ### Thursday
 | Time     | Material | 
 | ---      | ---       | 
+| Possible answer to different bam size file riddle? | | 
 | 9:00 - [Slides - Counting Reads, Reproducibility and Bash Scripts](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/HTSeq%20Slides.pdf) | Meg Staton | 
 | 9:30 - [[Lab 5 - Counting Reads]] | Meg Staton | 
 | 10:15 [Slides - Transcriptome Project Design ](https://github.com/statonlab/rnaseq_workshop/blob/master/2019/4_projectDesign.pdf) | Meg Staton |
