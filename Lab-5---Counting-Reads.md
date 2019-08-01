@@ -51,6 +51,9 @@ Load HTSeq.
 ```
 module load htseq
 ```
+```
+module load pysam
+```
 
 And run the htseq-count script on one of your bam files:
 
