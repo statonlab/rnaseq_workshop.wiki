@@ -28,19 +28,43 @@ fileName <- list.files(path = "./counts/", pattern = "*.txt")
 fileName
 ```
 
-Next we need to get sample names.
+Next we need to get sample names into a character vector.
 ```
 sampleName <- sapply(strsplit(fileName, "[.]"), "[[", 1)
 sampleName
 ```
 
-# Generate a sample table, containing sample information
+This is a complex way to get the sample names out of the file names. If you are just learning R, here is a much easier way to set up a character vector of sample names:
+
+```
+sampleName <- c("10-400", "10-800", "8-400", "8-800", "9-400", "9-800")
+```
+
+If you do this, **it is very important that the sample names are in the same order as the file names in the fileName vector **.
+
+In our case, the fileName vector has this order:
+```
+[1] "10-400.counts.txt" "10-800.counts.txt" "8-400.counts.txt" 
+[4] "8-800.counts.txt"  "9-400.counts.txt"  "9-800.counts.txt" 
+```
+
+And the sampleName vector has the same order:
+```
+[1] "10-400" "10-800" "8-400"  "8-800"  "9-400"  "9-800"
+```
+
+
+Next, we will generate a sample table, containing sample information
+```
 mySampleTable <- data.frame(sampleName, fileName, timepoint = c( "400", "800","400","800","400","800"))
 mySampleTable
+```
+
+**Its important to make sure the columns all have consistent data all the way across!**
 
 ## Load deseq data
 dds <- DESeqDataSetFromHTSeqCount(sampleTable = mySampleTable, 
-                                          directory = './counts', design = ~timepoint)
+                                          directory = './counts', design = ~individual + timepoint)
 
 ## Filtering out low-count genes
 dim(dds)
