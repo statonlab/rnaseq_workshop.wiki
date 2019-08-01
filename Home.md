@@ -18,7 +18,7 @@ For enrolled students, please read **[the syllabus](https://github.com/statonlab
 
 [Day 2](https://youtu.be/WJ3KSwy_Cw0)
 
-[Day 3 Video](https://youtu.be/IHMR79XZsLc)
+[Day 3](https://youtu.be/IHMR79XZsLc)
 
 [Day 4 Video](coming soon)
 
