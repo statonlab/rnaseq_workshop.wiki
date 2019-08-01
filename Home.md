@@ -138,7 +138,7 @@ Paper from Class:
 | [Slides - Differential Gene Expression](https://github.com/statonlab/rnaseq_workshop/blob/master/5_DEG.pdf) | Fang Liu | 
 | [[Intro to R]] | Meg Staton |
 
-_Enrolled students: Email the contents of peach10_vs_Araport11_results.e5best.tab to mstaton1@utk.edu_
+_Enrolled students: Email a screenshot of RStudio.
 
 **Bonus Lessons:**
 * [Slides for Transcriptome Assembly](https://github.com/statonlab/rnaseq_workshop/blob/master/6_TranscriptomeAssembly.pdf)
