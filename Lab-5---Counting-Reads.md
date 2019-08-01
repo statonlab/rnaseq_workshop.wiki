@@ -121,18 +121,22 @@ Save and exit, then run again. Does it do anything differently?
 
 ### For Loop to do all the files!
 ```
-for f in 3_star/*sam
+module load htseq
+module load pysam
+
+for f in *bam
 do
-base=$(basename $f | sed 's/.Aligned.out.sam//g')
+base=$(basename $f | sed 's/Aligned.sortedByCorrd.out.bam//g')
+echo $base
 htseq-count \
---format=sam \
+--format=bam \
 --order=pos \
 --stranded=no \
 --type=gene \
 --idattr=ID \
 $f \
 ../genome/Ppersica_2.0_chr1.genes.gff3 \
->4_htseq/$base.counts.txt 2> 4_htseq/$base.out
+>$base.counts.out
 done
 ```
 
