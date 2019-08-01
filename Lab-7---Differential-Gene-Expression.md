@@ -22,64 +22,71 @@ BiocManager::install("DESeq2")
 library( "DESeq2" )
 ```
 
-Next we need to get the filenames. This function will return them as a character vector.
+Our first goal is to build a dataframe in R that looks like this:
 ```
-fileName <- list.files(path = "./counts/", pattern = "*.txt")
+      sampleName  fileName                timepoint
+1     10-400      10-400.counts.txt       400
+2     10-800      10-800.counts.txt       800
+3      8-400       8-400.counts.txt       400
+4      8-800       8-800.counts.txt       800
+5      9-400       9-400.counts.txt       400
+6      9-800       9-800.counts.txt       800
+```
+
+The dataframe should always contain the sampleNames, the filenames, and a column for each factor in the experimental design. (These columns define the factors for the generalized linear model).
+
+Our strategy is going to be to build a vector of elements for each column, then bind them together into a data frame. (You can think of a vector as a simple list).
+
+First, let's get the filenames as a character vector. We can read them in from the folder.
+```
+fileName <- list.files(pattern = "*.txt")
 fileName
 ```
 
-Next we need to get sample names into a character vector.
-```
-sampleName <- sapply(strsplit(fileName, "[.]"), "[[", 1)
-sampleName
-```
-
-This is a complex way to get the sample names out of the file names. If you are just learning R, here is a much easier way to set up a character vector of sample names:
+Next we need to get sample names into a character vector. **It is very important that the sample names are in the same order as the file names in the fileName vector **.
 
 ```
 sampleName <- c("10-400", "10-800", "8-400", "8-800", "9-400", "9-800")
 ```
 
-If you do this, **it is very important that the sample names are in the same order as the file names in the fileName vector **.
-
-In our case, the fileName vector has this order:
+Next, we will do the same for our timepoints, again making sure our rows are going to line up.
 ```
-[1] "10-400.counts.txt" "10-800.counts.txt" "8-400.counts.txt" 
-[4] "8-800.counts.txt"  "9-400.counts.txt"  "9-800.counts.txt" 
+timepoint = c( "400", "800","400","800","400","800")
 ```
 
-And the sampleName vector has the same order:
+Next, we bind the vectors together to generate our data frame, containing sample information
 ```
-[1] "10-400" "10-800" "8-400"  "8-800"  "9-400"  "9-800"
-```
-
-
-Next, we will generate a sample table, containing sample information
-```
-mySampleTable <- data.frame(sampleName, fileName, timepoint = c( "400", "800","400","800","400","800"))
+mySampleTable <- data.frame(sampleName, fileName, timepoint)
 mySampleTable
 ```
 
-**Its important to make sure the columns all have consistent data all the way across!**
+**Its important to make sure the factors have the correct data all the way across!**
 
-## Load deseq data
-dds <- DESeqDataSetFromHTSeqCount(sampleTable = mySampleTable, 
-                                          directory = './counts', design = ~individual + timepoint)
+Fortunately, DESeq comes with a method to use HTSeqCount output data. This one method reads in all the important information - the experimental design from our data frame, the counts from the files, and your GLM model - and creates a new large data object.
 
-## Filtering out low-count genes
-dim(dds)
-# 5883 genes and 6 samples
-dds <- dds[ rowSums(counts(dds)) > 1, ]
-dim(dds)
-# 5307 genes and 6 samples
-## Run DESeq function to identify differential expression genes
+```
+dds <- DESeqDataSetFromHTSeqCount(sampleTable = mySampleTable, design = ~timepoint)
+```
+
+Now, we can run DESeq function to identify differential expression genes.
+```
 dds = DESeq(dds)
+```
 
-# PCA plot
-# log transformation to the raw counts
+Lets look at our data a little bit. One interesting way to view our samples is to use a PCA plot. To do this, we need to follow the DESeq2 manual, which recommends to log transform the raw counts then use plotPCA.
+
+```
 rld <- rlog(dds, blind = FALSE)
+plotPCA(rld, intgroup = "timepoint")
+```
+
+What does this tell us about our experiment?
+
+Next, we can use ggplot to make a more attractive graph.
+```
 pcaData <- plotPCA(rld, intgroup = "timepoint", returnData=TRUE)
 percentVar <- round(100 * attr(pcaData, "percentVar"))
+```
 
 # Use ggplot to make a better looking graph
 ggplot(subset(pcaData), aes(PC1, PC2, color=timepoint)) +
@@ -108,3 +115,15 @@ res.anno <- merge(res_sig.df, annotat, by.x = "row.names", by.y = "locusName", a
 ## write annotated results to table
 write.table(res.anno, file="DEG_sig.txt", sep = "\t", row.names = F)
 
+
+## CHALLENGE
+
+Can you fix a possible problem with this code?
+
+1. We left out a factor that might be important. Thinking about the experiment, can you figure out what it is?
+
+2. Modify mySampleTable to include another column with values for this factor.
+
+3. Rerun DESeq, this time using the new factor in your experimental design.
+
+4. What is the difference in the total number of significant hits? Did the top 5 most significantly differentially expressed genes change?
