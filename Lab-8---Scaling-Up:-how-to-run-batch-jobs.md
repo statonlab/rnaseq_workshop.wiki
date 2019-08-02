@@ -14,23 +14,24 @@ Previously, you have created a simple loop to be run during an interactive sessi
 Create the following script, which we will save as `fastQC_queue.qsh`:
 
 ```
-#PBS –N qsub_example
-#PBS –S /bin/bash
+#PBS -N qsub_example
+#PBS -S /bin/bash
 #PBS -A ACF-UTK0011
-#PBS –l nodes=1, walltime=0:10:00
+#PBS –l nodes=1,walltime=0:10:00
 
 cd $PBS_O_WORKDIR
+./script
 
 module load fastqc
 
 for f in /lustre/haven/courses/EPP531-2019Su/raw_reads/*.fastq
 do
- BASE=$( basename $f |  sed ‘s/.fastq//g’)
- mkdir $BASE.fastQC
+        echo $f
+        BASE=$( basename $f |  sed ‘s/.fastq//g’)
+        mkdir $BASE.fastQC
 
- fastqc -o $base.fastQC $f >& $base.fastQC.out &
+        fastqc -o $base.fastQC $f >& $base.fastQC.out &
 done
-
 wait
 ```
 
