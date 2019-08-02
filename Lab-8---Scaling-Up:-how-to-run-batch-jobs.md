@@ -14,12 +14,10 @@ Previously, you have created a simple loop to be run during an interactive sessi
 Create the following script, which we will save as `fastQC_queue.qsh`:
 
 ```
-#!/bin/bash
 #PBS -N qsub_example
-#PBS -A ACF-UTK0085
-#PBS -j oe
-#PBS –l nodes=1
-#PBS -l walltime=0:10:00
+#PBS -S /bin/bash
+#PBS -A ACF-UTK0011
+#PBS –l nodes=1,walltime=0:10:00
 
 cd $PBS_O_WORKDIR
 ./script
