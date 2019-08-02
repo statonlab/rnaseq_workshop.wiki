@@ -86,17 +86,17 @@ plotPCA(rld, intgroup = "timepoint")
 
 What does this tell us about our experiment?
 
-Next lets look at the MA plot.
-```
-plotMA(res, ylim=c(-6,6))
-```
-
 Now that we have looked at some overall descriptive statistics about our dataset, let's look at the specific differentially expressed genes. 
 
 Lets get the results.
 ```
 res <- results(dds, alpha = 0.05, lfcThreshold = 1)
 summary(res)
+```
+
+Next lets look at the MA plot.
+```
+plotMA(res, ylim=c(-6,6))
 ```
 
 For easy access to the genes of interest, let's create a dataframe with only the genes with an adjusted p value less than 0.05.
