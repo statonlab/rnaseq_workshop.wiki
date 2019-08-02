@@ -82,38 +82,34 @@ plotPCA(rld, intgroup = "timepoint")
 
 What does this tell us about our experiment?
 
-Next, we can use ggplot to make a more attractive graph.
-```
-pcaData <- plotPCA(rld, intgroup = "timepoint", returnData=TRUE)
-percentVar <- round(100 * attr(pcaData, "percentVar"))
-```
+Now that we have looked at some overall descriptive statistics about our dataset, let's look at the specific differentially expressed genes. 
 
-# Use ggplot to make a better looking graph
-ggplot(subset(pcaData), aes(PC1, PC2, color=timepoint)) +
-  geom_point(size=3) +
-  xlab(paste0("PC1: ",percentVar[1],"% variance")) +
-  ylab(paste0("PC2: ",percentVar[2],"% variance")) + 
-  coord_fixed() +
-  theme_classic(base_size = 14)
-
-# Get DEGs
+Lets get the results.
+```
 res <- results(dds, alpha = 0.05, lfcThreshold = 1)
 summary(res)
-res_sig.df <- as.data.frame(res[ which(res$padj < 0.05),])
+```
 
-## Add gene annotation info
-# read annotation info file in
-annotat <- read.csv("../Apricot/Ppersica_298_v2.1.annotation_info.txt", header = TRUE, comment.char = '', sep='\t')
-# keep first row for each unique gene in locusName, removing transcript isoforms
-annotat <- annotat[!duplicated(annotat[,2]),]
-head(annotat)
-# remove '.v2.1' in the gene name to match the locus name in the annotation file
-rownames(res_sig.df) <- gsub('.v2.1','',rownames(res_sig.df))
+For easy access to the genes of interest, let's create a dataframe with only the genes with an adjusted p value less than 0.05.
+```
+res_sig <- as.data.frame(res[ which(res$padj < 0.05),])
+res_sig
+```
 
-# Merge annotation content to DEGs
-res.anno <- merge(res_sig.df, annotat, by.x = "row.names", by.y = "locusName", all.x = TRUE, all.y = FALSE)
-## write annotated results to table
-write.table(res.anno, file="DEG_sig.txt", sep = "\t", row.names = F)
+Lets sort the dataframe so we can see the most significant genes:
+```
+res_sig <- res_sig[order(res_sig$padj),]
+```
+
+To see the 6 most significant genes, we can do a head command:
+```
+head(res_sig)
+```
+
+To see the 10 most significant genes, we can do a head and request 10 lines:
+```
+head(res_sig, n=10)
+```
 
 
 ## CHALLENGE
@@ -127,3 +123,28 @@ Can you fix a possible problem with this code?
 3. Rerun DESeq, this time using the new factor in your experimental design.
 
 4. What is the difference in the total number of significant hits? Did the top 5 most significantly differentially expressed genes change?
+
+## BONUS CODE 
+
+You can add gene annotation to your data frame, making it easier to see what each gene is. You'll need to scp the annotation file from the acf:
+
+```
+???
+```
+
+Here's the code:
+```
+## Add gene annotation info
+# read annotation info file in
+annotat <- read.csv("Ppersica_298_v2.1.annotation_info.txt", header = TRUE, comment.char = '', sep='\t')
+# keep first row for each unique gene in locusName, removing transcript isoforms
+annotat <- annotat[!duplicated(annotat[,2]),]
+head(annotat)
+# remove '.v2.1' in the gene name to match the locus name in the annotation file
+rownames(res_sig) <- gsub('.v2.1','',rownames(res_sig))
+
+# Merge annotation content to DEGs
+res.anno <- merge(res_sig, annotat, by.x = "row.names", by.y = "locusName", all.x = TRUE, all.y = FALSE)
+## write annotated results to table
+write.table(res.anno, file="DEG_sig.txt", sep = "\t", row.names = F)
+```
