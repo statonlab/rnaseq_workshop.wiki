@@ -149,11 +149,11 @@ We have provided both the "query" fasta file - split into 200 smaller fasta file
 Write the following script, saving it as `blast.qsub`:
 
 ```
-#PBS –N blast_example
-#PBS –S /bin/bash
+#PBS -S /bin/bash
+#PBS -N blast_example
 #PBS -A ACF-UTK0011
 #PBS -t 1-200
-#PBS –l nodes=1, walltime=2:00:00
+#PBS -l nodes=1, walltime=2:00:00
 
 cd $PBS_O_WORKDIR
 
