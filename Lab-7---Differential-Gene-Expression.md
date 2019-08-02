@@ -135,11 +135,11 @@ Can you fix a possible problem with this code?
 
 ## BONUS CODE 
 
-You can add gene annotation to your data frame, making it easier to see what each gene is. You'll need to scp the annotation file from the acf:
+You can add gene annotation to your data frame, making it easier to see what each gene is. You'll need to download the annotation file:
 
-```
-???
-```
+https://raw.githubusercontent.com/statonlab/rnaseq_workshop/master/2019/Ppersica_298_v2.1.annotation_info.txt
+
+Save it into your working directory. 
 
 Here's the code:
 ```
