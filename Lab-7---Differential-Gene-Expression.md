@@ -1,3 +1,7 @@
+We are going to see the main functions of DESeq2 in this short lesson, but there is a lot more information to explore including how to deal with complex experimental designs and great ways to visualize the data.
+
+* [DESeq2 Manual](https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html#rich-visualization-and-reporting-of-results)
+
 First, we need to get the htseq files transferred over. Open a terminal and go to your Desktop. Create a folder called gene_counts and cd into it. Use scp to copy the htseq files over to your laptop.
 
 ```
@@ -81,6 +85,11 @@ plotPCA(rld, intgroup = "timepoint")
 ```
 
 What does this tell us about our experiment?
+
+Next lets look at the MA plot.
+```
+plotMA(res, ylim=c(-6,6))
+```
 
 Now that we have looked at some overall descriptive statistics about our dataset, let's look at the specific differentially expressed genes. 
 
