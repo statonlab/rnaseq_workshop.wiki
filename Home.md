@@ -2,8 +2,8 @@
 
 (Special material for EPP 531 Statistical Genomics 2019)
 
-* [Day 1] - differential gene expression
-* [Day 2] - sample level analysis and coexpression networks
+* [[RNASeq Statistics Day 1]] - differential gene expression
+* [RNASeq Statistics Day 2] - sample level analysis and coexpression networks
 
 
 
