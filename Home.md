@@ -1,3 +1,12 @@
+# Statistics Material
+
+(Special material for EPP 531 Statistical Genomics 2019)
+
+* [Day 1] - differential gene expression
+* [Day 2] - sample level analysis and coexpression networks
+
+
+
 # Welcome to the RNAseq short course!
 
 The purpose of this wiki page is to provide a resource for students and instructors in the RNASeq workshop. 
