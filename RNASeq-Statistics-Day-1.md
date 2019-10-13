@@ -37,17 +37,20 @@ normalization_factors <- c(1.32, 0.70, 1.04, 1.27, 1.11, 0.85)
 
 ### Exercise 2:
 
+We're going to process some data with DESeq2 in R. 
+
+Resources:
+
 * [DESeq2 Vignette](https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
+* [DESeq2 Manual](https://bioconductor.org/packages/release/bioc/manuals/DESeq2/man/DESeq2.pdf)
 
-First, download [the count file](https://github.com/statonlab/rnaseq_workshop/raw/master/EPP531_Stats_Lab/gene_count2.0.txt). 
+1. Download [the count file](https://github.com/statonlab/rnaseq_workshop/raw/master/EPP531_Stats_Lab/gene_count2.0.txt) and [the experimental design file](https://raw.githubusercontent.com/statonlab/rnaseq_workshop/master/EPP531_Stats_Lab/Peach_data_design.csv) (referred to as "colData" in vignette)
 
-Put this in a folder that you know the path to. 
+  Put these in a folder that you know the path to. 
 
-We'll be using R Studio.
+2. In R Studio, set up a new R script. Set the working directory to the folder with the counts file.
 
-1. Set the working directory to the folder with the counts file.
-
-2. Install DESeq2 from bioconductor if you don't have the package.
+3. Install DESeq2 from bioconductor if you don't have the package.
 ```
 if (!requireNamespace("BiocManager", quietly = TRUE))
   install.packages("BiocManager")
@@ -57,4 +60,19 @@ BiocManager::install("DESeq2")
 library( "DESeq2" )
 ```
 
-3. 
+4. Install pheatmap and RColorBrewer if you don't have them
+
+5. Read in the count file and file with the experimental details. Be sure to assign the first column as the rownames and the first row as the columnnames.
+
+6. Use the DESeqDataSetFromMatrix function to create a DESeq2 data object. Lets use the experimental design `~Genotype + Timepoint`
+
+7. Do the differential expression analysis (we'll learn more about this tomorrow, right now we just want the software to accept all the data so we can explore the data a bit).
+
+8. Now we actually need to transform the data again. From the vignette:
+"In order to test for differential expression, we operate on raw counts and use discrete distributions as described in the previous section on differential expression. However for other downstream analyses – e.g. for visualization or clustering – it might be useful to work with transformed versions of the count data."
+
+The authors present two methods for this, we'll use the faster since our data is so big, vst. 
+
+9. Calculate the sample to sample distances and display with pheatmap.
+
+10. Build a PCA plot with samples colored by genotype and another with samples colored by timepoint.
