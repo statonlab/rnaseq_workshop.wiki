@@ -11,8 +11,7 @@ Other Resources
 
 Stats Topics:
 
-* Normalization (FPKM, TPM)
-* Distributions (negative binomial)
-* Fishers exact test
-* Generalized linear model
-* Multiple testing correction
+* Replicates (biological and technical)
+* Blocking
+* Normalization 
+
