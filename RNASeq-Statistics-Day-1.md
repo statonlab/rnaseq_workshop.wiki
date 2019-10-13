@@ -34,3 +34,27 @@ PD1 <- t(PD1)
 normalization_factors <- c(1.32, 0.70, 1.04, 1.27, 1.11, 0.85)
 
 ```
+
+### Exercise 2:
+
+* [DESeq2 Manual](https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html#rich-visualization-and-reporting-of-results)
+
+First, download [the count file](https://github.com/statonlab/rnaseq_workshop/raw/master/EPP531_Stats_Lab/gene_count2.0.txt). 
+
+Put this in a folder that you know the path to. 
+
+We'll be using R Studio.
+
+1. Set the working directory to the folder with the counts file.
+
+2. Install DESeq2 from bioconductor if you don't have the package.
+```
+if (!requireNamespace("BiocManager", quietly = TRUE))
+  install.packages("BiocManager")
+
+BiocManager::install("DESeq2")
+# Load DESeq2 package
+library( "DESeq2" )
+```
+
+3. 
