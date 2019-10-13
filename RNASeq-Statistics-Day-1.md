@@ -37,7 +37,7 @@ normalization_factors <- c(1.32, 0.70, 1.04, 1.27, 1.11, 0.85)
 
 ### Exercise 2:
 
-* [DESeq2 Manual](https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html#rich-visualization-and-reporting-of-results)
+* [DESeq2 Vignette](https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
 
 First, download [the count file](https://github.com/statonlab/rnaseq_workshop/raw/master/EPP531_Stats_Lab/gene_count2.0.txt). 
 
