@@ -19,9 +19,9 @@ Stats Topics:
 
 ### Exercise 1:
 
-Determine the normalized counts for your gene of interest, PD1, given the raw counts and size factors below.
+Determine the normalized counts for your gene of interest, PD1, given the raw counts and normalization factors below. (Step 4 from median of ratios procedure described in the lecture)
 
-NOTE: You will need to run the code below to generate the raw counts dataframe (PD1) and the size factor vector (size_factors), then use these objects to determine the normalized counts values:
+NOTE: You will need to run the code below to generate the raw counts dataframe (PD1) and the normalization factor vector (normalization_factors), then use these objects to determine the normalized counts values:
 
 ```
 # Raw counts for PD1
@@ -31,6 +31,6 @@ PD1 <- data.frame(PD1)
 PD1 <- t(PD1)
 
 # Size factors for each sample
-size_factors <- c(1.32, 0.70, 1.04, 1.27, 1.11, 0.85)
+normalization_factors <- c(1.32, 0.70, 1.04, 1.27, 1.11, 0.85)
 
 ```
