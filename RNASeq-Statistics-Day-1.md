@@ -19,6 +19,8 @@ Stats Topics:
 * Replicates (biological and technical)
 * Blocking
 * Normalization 
+* Euclidean Distance
+* PCA 
 
 ## Lab
 
