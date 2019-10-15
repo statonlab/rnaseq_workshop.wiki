@@ -3,7 +3,7 @@
 (Special material for EPP 531 Statistical Genomics 2019)
 
 * [[RNASeq Statistics Day 1]] - project design, normalization, exploring data
-* [RNASeq Statistics Day 2] - testing for differential gene expression
+* [[RNASeq Statistics Day 2]] - testing for differential gene expression
 
 
 
