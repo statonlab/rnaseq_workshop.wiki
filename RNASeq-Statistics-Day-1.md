@@ -7,6 +7,8 @@
 Paper:
 
 * Li WV, Li JJ. [Modeling and analysis of RNA-seq data: a review from a statistical perspective.](https://link.springer.com/article/10.1007/s40484-018-0144-7) Quantitative Biology. 2018 Sep 1;6(3):195-209.
+* Maza E, Frasse P, Senin P, Bouzayen M, Zouine M. [Comparison of normalization methods for differential gene expression analysis in RNA-Seq experiments: a matter of relative size of studied transcriptomes.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3918003/) Communicative & integrative biology. 2013 Nov 9;6(6):e25849.
+
 
 Other Sites:
 * Harvard Chan Bioinformatics Core [RNASeq DEG Workshop](https://github.com/hbctraining/DGE_workshop)
