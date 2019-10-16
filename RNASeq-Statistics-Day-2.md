@@ -51,6 +51,48 @@ plotPCA(vsd, intgroup = "Genotype")
 Keeping on from above...
 
 ```
+# get results
+res <- results(dds, alpha = 0.05, lfcThreshold = 1)
+summary(res)
+
+
+# A plot that can be useful to exploring our results is the MA plot. 
+# The MA plot shows the mean of the normalized counts versus the log2 
+# foldchanges for all genes tested. The genes that are significantly 
+# DE are colored to be easily identified. This is also a great way to 
+# illustrate the effect of LFC shrinkage.
+plotMA(res, ylim=c(-6,6))
+
+# For easy access to the genes of interest, let's create a dataframe 
+# with only the genes with an adjusted p value less than 0.05.
+
+res_sig <- as.data.frame(res[ which(res$padj < 0.05),])
+
+# Lets sort the dataframe so we can see the most significant genes:
+
+res_sig <- res_sig[order(res_sig$padj),]
+
+# To see the 6 most significant genes, we can do a head command:
+
+head(res_sig)
+
+# To see the 10 most significant genes, we can do a head and request 10 lines:
+
+head(res_sig, n=10)
+
+
+# A great bit of code to print individual gene expression levels
+gene <-'Prupe.1G028500.v2.1'
+data <- plotCounts(dds, gene=gene,intgroup=c("Timepoint","Genotype"), returnData=TRUE)
+plot <-
+  ggplot(data, aes(x=Timepoint, y=count, color=Genotype, group=Genotype)) +
+  geom_point(size=2) + geom_smooth(se = FALSE, method = "loess") +
+  scale_y_continuous(limits = c(10,10000), trans = "log10") + 
+  theme(text = element_text(size=10), 
+        plot.margin = unit(c(2, 2, 2, 2), "cm")) + 
+  labs(title = gene) + scale_color_manual(values=c("#0033FF","#FF3333","#FF9999","#99CCFF"))
+print(plot)
+
 ```
 
 
