@@ -48,6 +48,10 @@ plotPCA(vsd, intgroup = "Genotype")
 ```
 
 ## Final Lab
+Keeping on from above...
+
+```
+```
 
 
 ## Reasonable Test Topics
