@@ -58,3 +58,9 @@ plotPCA(vsd, intgroup = "Genotype")
 * What is normalization? What are common experimental factors that need to be normalized in RNASeq data?
 * Why are sophisticated normalization methods (like those implemented in DESeq2 or EdgeR) generally preferred over more simple methods like TPM or FPKM?
 * What are statistical methods to explore and visualize how your RNASeq samples are related to each other? What is an eigenvector and an eigenvalue? What is a principle component?
+* What are the characteristics of RNASeq data that drive statistical decisions? (IE what makes it more difficult than a simple t-test?)
+* Why is the negative binomial the usual preferred distribution for RNASeq gene counts?
+* DESeq2 (along with many other gene expression packages) alter the dispersion estimates for genes. Why?
+* What is a generalized linear model? How is it different from linear regression?
+* What is homescedasticity?
+* What are the general steps in testing for gene expression differences? ( looking for 6 here...)
